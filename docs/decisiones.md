@@ -16,8 +16,10 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El nombre.** «lo primero es encontrar un nombre» (4 dic 2026). Se le
-  propone uno recomendado y dos de respaldo, revisados (`docs/plan.md` §3).
+- **El nombre.** «lo primero es encontrar un nombre» (4 dic 2026). La
+  propuesta está en `docs/nombre.md` (4 dic): **Probo**, recomendado, y
+  **Certo** y **Torka** de respaldo. Cuando decida, un abogado de marcas
+  confirma que se puede registrar, antes del logo.
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`

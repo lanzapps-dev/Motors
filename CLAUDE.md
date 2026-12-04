@@ -46,7 +46,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 
 1. El negocio — hecho el 4 dic: el plan y 16 respuestas. Lo que falta se
    pregunta en su etapa (`docs/plan.md` §12).
-2. **El nombre** — en curso («lo primero es encontrar un nombre»).
+2. **El nombre** — en curso («lo primero es encontrar un nombre»). La
+   propuesta, en `docs/nombre.md` (4 dic: Probo, recomendado; Certo y Torka
+   de respaldo), espera la decisión del dueño.
 3. El logo.
 4. El manual de marca.
 5. La página web.
@@ -115,4 +117,6 @@ etapa de la página web.
 
 - `docs/plan.md` — el plan, versión 1.2.
 - `docs/decisiones.md` — lo decidido, con lo que falta preguntar arriba.
+- `docs/nombre.md` — la etapa 2: la plataforma de marca, la propuesta del
+  nombre y cómo se revisaron los dominios, para repetirlo.
 - `README.md` — la portada del repositorio en GitHub.
