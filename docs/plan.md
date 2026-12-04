@@ -1,9 +1,10 @@
 # El plan de Motors.
 
-Versión 1, del 4 dic 2026. Está hecha con lo que el dueño contó ese día (sus
-palabras, enteras, en `docs/decisiones.md`), y sus respuestas a las preguntas
-del §12 la ajustan antes de empezar el nombre. «Motors» es el nombre de
-trabajo: el de verdad es la etapa 2.
+Versión 1.2, del 4 dic 2026: la 1, ajustada ese mismo día con las marquitas de
+cada motor, el foco en los talleres y las respuestas del dueño a 16 preguntas
+(sus palabras, enteras, en `docs/decisiones.md`). Lo que falta preguntar va en
+su etapa (§12). «Motors» es solo el nombre del repositorio: el de verdad es la
+etapa 2 (el dueño: «lo primero es encontrar un nombre»).
 
 ---
 
@@ -11,9 +12,20 @@ trabajo: el de verdad es la etapa 2.
 
 - Traen motores diésel importados de Estados Unidos, Europa y China: sobre
   todo Cummins de camión y también otras referencias, como los de los NKR y
-  NPR.
-- Venden motores usados y remanufacturados.
-- Les compran camioneros, talleres y mecánicos.
+  NPR. Venden también partes de motor, cajas y diferenciales, y después otras
+  cosas.
+- Cada motor llega distinto —encendido, sin encender o que no gira; completo
+  o incompleto; usado o remanufacturado— y no todos tienen garantía: cada uno
+  debe decir en qué estado está.
+- **El foco son los talleres y los mecánicos**, que ya tienen el contacto con
+  el cliente y su confianza. El taller compra con precio especial y le cobra a
+  su cliente. El camionero también puede usar la plataforma, pero no es el
+  foco.
+- Lo que los hace distintos: el precio, que tienen el motor, que lo prueban y
+  la atención. En palabras del dueño: «los precios que ofrecemos son
+  incalculables, pero necesitamos una plataorma que les de la confianza».
+- No son distribuidores autorizados de ninguna marca. Tienen empresa en
+  Colombia y en EE. UU.
 - Empiezan en Colombia y van a Latinoamérica: Panamá, Costa Rica, Nicaragua,
   Venezuela y a donde se pueda llevar.
 - Es un negocio de confianza que se mueve por el voz a voz del gremio, y esa
@@ -21,8 +33,11 @@ trabajo: el de verdad es la etapa 2.
 - Quieren que el cliente se registre, pague en línea y después vea la
   garantía, la prueba, el serial y por dónde va su motor si se lo envían.
 - Debe verse moderno y muy profesional, en un mercado lleno de nombres largos,
-  logos con camiones y páginas recargadas.
-- **Lo primero es la confianza.**
+  logos con camiones y páginas recargadas. Desde el diseño —cada botón, cada
+  color— y desde los textos —súper concretos y sinceros—, todo tiene que dar
+  confianza.
+- **Lo primero es la confianza.** Lo que un mecánico debe pensar al ver la
+  marca: **«con ellos no quedo mal»**.
 
 ---
 
@@ -44,17 +59,35 @@ el número del bloque— o escribiendo el serial. Dice todo lo que se sabe de é
 | Lo que muestra | Qué es |
 |---|---|
 | **Identidad** | Marca, modelo y serial, con la foto de la placa de fábrica y del número grabado en el bloque. En los Cummins, el serial se puede consultar en QuickServe Online, el sistema técnico de Cummins, con su suscripción para talleres: la hoja de vida dice lo que el serial confirma. |
+| **Las marquitas** | Cómo está el motor, dicho sin rodeos (abajo). |
 | **Origen** | De qué país viene y, si se sabe, de qué camión salió. |
 | **Importación** | Que entró legal, con la fecha de su declaración de importación. La copia se le entrega al comprador; en público no va, porque dice cuánto costó. |
-| **La prueba** | El video del motor encendido, sin cortes, con el serial en el mismo cuadro, y las lecturas que permita el banco de pruebas (compresión, presión de aceite, temperatura, fugas). En un remanufacturado, además, las piezas nuevas y el trabajo hecho. |
-| **Estado** | Disponible, apartado, vendido o instalado. |
-| **Garantía** | Qué cubre, en palabras simples, y desde la venta, hasta cuándo va. |
+| **La prueba** | El video del motor encendido, grabado por nosotros en la bodega, sin cortes y con el serial en el mismo cuadro, y las lecturas que permita el banco de pruebas (compresión, presión de aceite, temperatura, fugas). En un remanufacturado, además, las piezas nuevas y el trabajo hecho. |
+| **Garantía** | Si la tiene —solo los que se vieron encender, de 1 a 3 meses—, qué cubre en palabras simples y, desde la venta, hasta cuándo va. Si no la tiene, lo dice igual de claro. |
+| **Estado de la venta** | Disponible, apartado, vendido o instalado. |
 | **El viaje** | Después de la venta, cada paso del envío con su ubicación, hasta el taller o el cliente. |
-| **La instalación** | Qué taller lo instaló y cuándo. Ahí arranca la garantía. |
+| **La instalación** | Qué taller lo instaló y cuándo. Ahí arranca la garantía, si la tiene. |
+
+**Las marquitas.** No todos los motores llegan igual ni todos tienen garantía.
+Cada uno lo dice en seis datos, siempre en el mismo orden, con las mismas
+palabras y a la misma vista, lo bueno y lo malo:
+
+| Dato | Las marquitas |
+|---|---|
+| **Cómo arranca** | Encendido, con video · Gira, sin encender · No gira |
+| **Cómo viene** | Usado · Remanufacturado |
+| **Si está completo** | Completo · Incompleto (y qué le falta) |
+| **Garantía** | Con garantía, de 1 a 3 meses (solo los encendidos) · Sin garantía |
+| **Para qué sirve** | Para instalar · Para repuestos |
+| **Papeles** | Los que lleva: factura, declaración de importación, contrato de compraventa |
+
+El precio va con las marquitas: uno que no gira o que se vende para repuestos
+cuesta mucho menos, y quien lo compra sabe por qué. Decir lo malo con la misma
+claridad que lo bueno es lo que hace creíble todo lo demás.
 
 **Por qué funciona:**
 
-1. **Cambia «confíe en mí» por «compruébelo usted».** El comprador, su mecánico
+1. **Cambia «confíe en mí» por «compruébelo usted».** El mecánico, su cliente
    y quien le compre el camión dentro de cinco años pueden verificar el motor
    con su serial. Los datos de las personas nunca salen; los del motor, sí.
 2. **Resuelve un problema de verdad: los papeles.** En Colombia, cuando cambia
@@ -62,11 +95,11 @@ el número del bloque— o escribiendo el serial. Dice todo lo que se sabe de é
    en el RUNT, y piden, entre otros, la factura y la copia de la declaración de
    importación del motor; con uno usado, algunos municipios piden también el
    contrato de compraventa y el certificado de la DIJIN. Sin esos papeles, el
-   cambio no se registra. La hoja de vida dice cuáles trae cada motor.
+   cambio no se registra. Como no todos los motores llevan los mismos, la
+   marquita «Papeles» dice cuáles trae cada uno.
 3. **Cada motor vendido hace publicidad.** La placa se queda en el motor: el
-   mecánico que lo ve en su taller, o el camionero al que se lo enseñan,
-   escanea y llega a la hoja de vida y al inventario. Es el voz a voz del
-   gremio, con la prueba incluida.
+   mecánico que lo ve en otro taller escanea y llega a la hoja de vida y al
+   inventario. Es el voz a voz del gremio, con la prueba incluida.
 4. **Sube el valor del camión.** Un motor con historia comprobable y garantía
    vigente se vende mejor con el camión.
 5. **Cuesta copiarlo.** No es un diseño: es una forma de trabajar —probar,
@@ -76,87 +109,113 @@ el número del bloque— o escribiendo el serial. Dice todo lo que se sabe de é
 
 **Lo que la acompaña**, una pieza por cada miedo:
 
-- **Lo ve encender antes de pagar el saldo.** El cliente pide una videollamada
-  y ve SU motor arrancar, con el serial en pantalla. Para quien compra desde
-  Panamá o Costa Rica, es lo que cierra la venta.
+- **Lo ve encender antes de pagar el saldo.** En los que encienden, el
+  cliente pide una videollamada y ve SU motor arrancar, con el serial en
+  pantalla. Para quien compra desde Panamá o Costa Rica, es lo que cierra la
+  venta.
 - **Apartado con su nombre.** Al pagar el anticipo, la hoja de vida dice
   «Apartado» y al cliente le llega la foto de su motor con una etiqueta con su
   nombre y su ciudad.
 - **Pago por etapas.** Anticipo para apartarlo, saldo después de verlo probado
   y envío con seguimiento. Siempre con recibo.
-- **Garantía que se activa al instalarlo.** El taller sube la lista de la
-  instalación (fotos del radiador lavado, el aceite y los filtros nuevos…) y la
-  garantía queda activa con su fecha. Desde el primer día queda claro qué hizo
-  cada uno.
+- **Garantía que se activa al instalarlo**, en los motores que la tienen. El
+  taller sube la lista de la instalación (fotos del radiador lavado, el aceite
+  y los filtros nuevos…) y la garantía queda activa con su fecha. Desde el
+  primer día queda claro qué hizo cada uno.
 - **Talleres aliados.** Una red de talleres verificados en cada ciudad y país
   que instalan, atienden la garantía y recomiendan. Son la cara local de la
   marca sin abrir sedes, y le contestan a quien compra lejos la pregunta de
   siempre: «¿y si falla allá, quién me responde?».
-- **Opiniones solo de compradores.** Solo opina quien compró un motor, y su
-  opinión va atada a ese serial. Nada inventado: ni una opinión, ni una cifra,
-  ni una foto que no sea del motor de verdad.
+- **Opiniones solo de compradores.** Solo opina quien compró, y su opinión va
+  atada a ese serial. Nada inventado: ni una opinión, ni una cifra, ni una foto
+  que no sea del motor de verdad.
 
 ---
 
 ## 2 · Para quién, y por qué se registraría.
 
-Nadie se registra por llenar un formulario: se registra porque recibe algo que
-quiere ya. Y el registro es por WhatsApp, con el número —sin contraseñas ni
-formularios largos—, porque ahí es donde ya hablan camioneros y mecánicos.
+**El foco son los talleres y los mecánicos** (el dueño, 4 dic: «son los que
+ya tienen el contacto con el cliente y la confianza»). El taller compra con
+precio especial y le cobra a su cliente. El camionero también puede usar la
+plataforma, pero no es a quien se le habla primero.
 
-| Quién | Qué quiere | Por qué se registra |
-|---|---|---|
-| **El camionero** (el dueño de uno o pocos camiones) | Su camión parado no produce: necesita el motor correcto pronto, a un precio justo, con papeles y garantía. | **Mi camión**: guarda su camión y ve qué motores le sirven. **Avísame cuando llegue**: le escribimos primero cuando entra el motor que busca. **Mi motor**: su pedido, su envío y su garantía en el celular. |
-| **El taller y el mecánico** | Un proveedor que no lo deje mal con su cliente: motores que sirven, información técnica, garantías que se resuelven rápido y ganar con lo que recomienda. | **Precio taller**, después de verificarlo. **Lo primero que llega**, antes que nadie. **Sus referidos**: cada venta que trae queda apuntada y se le paga. **Taller aliado**: sale en el mapa y le llegan clientes. |
-| **La empresa con flota** | Varios camiones, factura, crédito y un solo contacto. | Su flota guardada, su historial y sus facturas. Va después del camionero y el taller. |
+**Los cuatro miedos del mecánico**, los que el dueño marcó, y lo que responde a
+cada uno:
 
-**Cómo se llena el registro:**
+| Su miedo | Lo que lo responde |
+|---|---|
+| Quedar mal con su cliente | Las marquitas y la hoja de vida: sabe exactamente lo que recomienda, y su cliente lo puede comprobar con el serial. |
+| Que no respondan la garantía | La garantía escrita, con su fecha, en la hoja de vida: se activa al instalar el motor y se reclama desde la cuenta del taller. |
+| Que no sea el de la foto | El video grabado en nuestra bodega con el serial en el cuadro, y la placa con su QR: el que llega es el del video. |
+| Que no llegue a tiempo | «Apartado con su nombre» y el viaje paso a paso, con su ubicación. |
 
-1. **Por los talleres primero.** Si el mecánico pesa en la decisión tanto como
-   parece (la pregunta 7 lo dirá), es el canal de confianza que ya existe
-   en el gremio. Cada taller aliado recibe su placa de «Taller aliado» para la
-   puerta, su enlace propio y su comisión por cada venta que trae.
-2. **La placa en cada motor.** Cada motor instalado lleva su QR a la vista:
-   escanearlo lleva a su hoja de vida y a «¿Necesita uno?».
-3. **El contenido es la prueba.** Cada motor que se prueba deja su video, y ese
+**Por qué se registra.** Nadie se registra por llenar un formulario: se
+registra porque recibe algo que quiere ya. El registro es por WhatsApp, con el
+número —sin contraseñas ni formularios largos—, porque ahí es donde ya hablan
+los mecánicos.
+
+| Quién | Qué recibe al registrarse |
+|---|---|
+| **El taller y el mecánico** (el foco) | **El precio taller**: los precios solo los ven los talleres registrados (4 dic), después de verificarlos. **Lo primero que llega**, antes que nadie. **Avísame cuando llegue** el motor o la pieza que espera un cliente suyo. **Taller aliado**: sale en el mapa y le llegan clientes. |
+| **El camionero** (también puede usarla) | Ve los motores con sus marquitas y su hoja de vida, sin el precio. «Pedir precio» lo pone en contacto con el equipo o con un taller aliado de su ciudad. **Mi motor**: su pedido, su envío y su garantía en el celular. |
+
+**Cómo se llena el registro**, todo pensado para los talleres:
+
+1. **El taller aliado.** Cada taller verificado recibe su placa de «Taller
+   aliado» para la puerta, su enlace propio y su precio especial. Es el canal
+   de confianza que ya existe en el gremio, con una razón para recomendar.
+2. **Las marquitas le ahorran la pregunta.** El mecánico ve en un segundo si el
+   motor enciende, si está completo, si tiene garantía y qué papeles lleva,
+   sin llamar a preguntar.
+3. **La placa en cada motor.** Cada motor instalado lleva su QR a la vista: el
+   mecánico que lo ve en otro taller escanea y llega a su hoja de vida y al
+   inventario.
+4. **El contenido es la prueba.** Cada motor que se prueba deja su video, y ese
    video se publica: TikTok, Instagram, YouTube y un canal de WhatsApp de
-   «Llegadas de la semana». No es contenido inventado para las redes: es el
-   trabajo de cada día, con su serial.
-4. **Avísame cuando llegue.** Quien espera un motor que no hay se registra para
-   enterarse primero.
-5. **Google, con fichas útiles.** Una página por modelo de motor y por camión
-   («Qué motor le sirve a un Kenworth T800») y el perfil de la empresa en
-   Google con opiniones reales.
-6. **Referidos del gremio.** El camionero que trae a otro gana algo que se
-   decide con el dueño: meses más de garantía o un descuento en el próximo.
-7. **Pauta pequeña y medida** en Meta y Google, para camioneros y talleres de
-   cada ciudad, cuando la página ya esté.
+   «Llegadas de la semana» para talleres. Es el trabajo de cada día, con su
+   serial.
+5. **Avísame cuando llegue.** El mecánico que tiene un cliente esperando un
+   motor o una pieza se registra para enterarse primero.
+6. **Google, con fichas útiles para el mecánico.** Una página por modelo de
+   motor y por camión («Qué motor le sirve a un Kenworth T800») y el perfil de
+   la empresa en Google con opiniones reales.
+7. **Pauta pequeña y medida** en Meta y Google, dirigida a talleres y mecánicos
+   de cada ciudad, cuando la página ya esté.
 
 ---
 
 ## 3 · Etapa 2 · El nombre.
 
+Es lo primero (el dueño, 4 dic: «lo primero es encontrar un nombre»).
+
 **Lo que debe tener:**
 
-- **Corto.** Una o dos sílabas, que se diga igual por teléfono y en una nota de
-  voz, y que se escriba sin dudas en WhatsApp.
-- **Igual en todos los países**, y con un buen significado (o ninguno) en el
-  habla de cada uno.
-- **Propio.** Las marcas ajenas (Cummins, Isuzu…) son registradas: se nombran
-  solo para decir qué motor es o a qué camión le sirve. Un nombre con ellas
-  parece imitación y puede traer un reclamo.
-- **Que pueda crecer** a otros países y, si un día venden cajas, turbos o
-  repuestos, a otros productos.
+- **Fácil de pronunciar y de recordar** (el dueño). Corto: una o dos sílabas,
+  que se diga igual por teléfono y en una nota de voz, y que se escriba sin
+  dudas en WhatsApp.
+- **Igual en español e inglés** (4 dic, la recomendada): una palabra corta,
+  propia o inventada, que se dice igual en los dos idiomas, para Colombia,
+  Latinoamérica y la empresa de EE. UU.
+- **Que no diga «motor».** También venden partes, cajas y diferenciales, y
+  después más: el nombre tiene que caberles a todos.
+- **Que prometa «con ellos no quedo mal»**, lo primero que debe pensar el
+  mecánico (4 dic, la recomendada).
+- **Con el filo del gremio.** Los mecánicos llaman a cada motor por su
+  referencia —«el ISX», «el N14»—: palabras cortas, técnicas y exactas. El
+  nombre puede sonar igual de exacto.
+- **Propio.** No son distribuidores autorizados: Cummins, Isuzu y las demás
+  marcas quedan fuera del nombre y del logo.
 - **Libre**: el dominio, las redes, y que se pueda registrar como marca en
-  Colombia (la SIC, Superintendencia de Industria y Comercio) y en cada país.
+  Colombia (la SIC, Superintendencia de Industria y Comercio), en EE. UU. y en
+  cada país.
 - **Serio y moderno**: que suene a empresa de ingeniería y logística.
 
 **Cómo se hace:**
 
-1. Con tus respuestas, una página con la plataforma de marca: qué prometemos, a
-   quién y cómo hablamos.
-2. Exploro sobre todo lo que nos hace distintos —la prueba, la identidad de
-   cada motor, su viaje— y descarto lo que no pase los criterios.
+1. La plataforma de marca, en una página: qué prometemos, a quién y cómo
+   hablamos.
+2. Exploro sobre todo lo que nos hace distintos —la prueba, la honradez, la
+   identidad de cada motor— y descarto lo que no pase los criterios.
 3. Te traigo **un nombre recomendado y dos de respaldo**, cada uno con su
    porqué, cómo suena, si el dominio está libre y las marcas parecidas que
    encuentre.
@@ -187,7 +246,9 @@ formularios largos—, porque ahí es donde ya hablan camioneros y mecánicos.
 ## 5 · Etapa 4 · El manual de marca.
 
 Un documento, en la web y en PDF, que dice cómo se usa todo, para que la marca
-se vea igual la haga quien la haga:
+se vea igual la haga quien la haga. Su vara es la del dueño: «que desde el
+diseño y cada boton o color genere confianza, los textos super concretos,
+sinceros y generando confianza tambien». Lleva:
 
 - La promesa y la historia, en pocas líneas.
 - El nombre y el logo: versiones, tamaños, espacio alrededor y fondos.
@@ -196,6 +257,8 @@ se vea igual la haga quien la haga:
 - La fotografía: siempre el motor de verdad, bien iluminado, con el serial a la
   vista.
 - La placa y la hoja de vida: cómo se ven.
+- Las marquitas: su orden, sus palabras, su color y su ícono, iguales en la
+  web, la app, la placa y los mensajes.
 - La voz. Recomiendo hablarle al cliente **de usted**: en el gremio es respeto,
   en Colombia y en Centroamérica.
 - Las plantillas: mensajes de WhatsApp, cotización, factura, certificado de
@@ -213,8 +276,11 @@ donde la van a abrir.
   origen a su camión —llega, se prueba frente a la cámara, recibe su placa,
   viaja y se instala—, contado al bajar por la página y con sus datos de
   verdad.
-- **Los motores**: el inventario con filtros (marca, modelo, usado o
-  remanufacturado, precio, dónde está) y el video de su prueba.
+- **Los motores y las piezas**: el inventario, con las marquitas de cada uno a
+  la vista y filtros por ellas (encendido, con garantía, para repuestos…), por
+  marca, modelo y dónde está, y el video de su prueba.
+- **Los precios** los ven solo los talleres registrados (4 dic). Los demás ven
+  el motor, sus marquitas y su hoja de vida, y piden el precio.
 - **La hoja de vida** de cada motor, a la que lleva su QR.
 - **¿Qué camión tiene?**: marca, modelo y año, y los motores que le sirven.
 - **Talleres aliados**: el mapa, y «Hágase aliado».
@@ -222,17 +288,12 @@ donde la van a abrir.
   garantía en palabras simples; los envíos por país.
 - **La empresa**: su razón social, su NIT, su dirección y la bodega que se puede
   visitar.
-- **Mi cuenta**, entrando con WhatsApp: mi camión, mis alertas, mis pedidos, mis
-  garantías y mis referidos.
+- **Mi cuenta**, entrando con WhatsApp: mi taller o mi camión, mis alertas, mis
+  pedidos y mis garantías.
 - **Pagar** el anticipo y el saldo de un motor: PSE, tarjetas, Nequi o Bre-B en
   Colombia, y en dólares para afuera. La pasarela de pagos (el servicio que
   cobra) se elige en esta etapa.
 - Una página por modelo de motor y por camión, para salir en Google.
-
-**Por decidir en esta etapa:** ¿precios a la vista o por cotización? Mi
-recomendación: a la vista. Si en el mercado el precio se da «por interno»,
-publicarlo es la señal de confianza más fuerte, y el precio taller sigue siendo
-para los registrados.
 
 **Con qué:** Next.js (las páginas), Supabase (los datos, las cuentas y los
 archivos) y Vercel (la publicación), como se decidió, con el diseño del manual.
@@ -243,13 +304,13 @@ archivos) y Vercel (la publicación), como se decidió, con el diseño del manua
 
 El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 
-- **Inventario y pruebas**: el alta de cada motor (serial, fotos, origen,
-  importación), su prueba (video y lecturas), su precio y su estado; y la placa
-  con su QR, lista para grabar o imprimir.
-- **Clientes y talleres**: quién se registró, con su camión o su taller; la
-  verificación de los talleres; los referidos y sus comisiones.
+- **Inventario y pruebas**: el alta de cada motor o pieza (serial, fotos,
+  origen, importación), sus marquitas, su prueba (video y lecturas), su precio
+  taller y su estado; y la placa con su QR, lista para grabar o imprimir.
+- **Talleres y clientes**: quién se registró, con su taller o su camión; la
+  verificación de los talleres, que les abre el precio.
 - **Ventas**, una por motor: cotización → apartado (anticipo) → lo ve encender
-  → saldo → despacho → entrega → instalación → garantía activa.
+  → saldo → despacho → entrega → instalación → garantía activa, si la tiene.
 - **WhatsApp**, en el mismo sistema: las conversaciones y los avisos de cada
   paso («llegó su motor», «está apartado», «va en camino», «su garantía está
   activa»).
@@ -264,13 +325,13 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 
 ## 8 · Etapa 7 · La app.
 
-- **Para el camionero y el taller**: lo de su cuenta, con avisos en el celular
-  («llegó el motor que busca»), escanear la placa de cualquier motor, la
-  garantía a la mano y el taller aliado más cercano.
+- **Para el taller (y el camionero)**: lo de su cuenta, con avisos en el
+  celular («llegó el motor que busca»), escanear la placa de cualquier motor,
+  la garantía a la mano y el taller aliado más cercano.
 - **Para el equipo, el modo bodega**: escanear la placa, grabar la prueba con el
-  celular —el serial en el cuadro—, subir las lecturas y marcar cada paso del
-  envío con foto y ubicación. Así la hoja de vida se llena desde el banco de
-  pruebas.
+  celular —el serial en el cuadro—, poner las marquitas, subir las lecturas y
+  marcar cada paso del envío con foto y ubicación. Así la hoja de vida se llena
+  desde el banco de pruebas.
 - Usa los mismos datos y el mismo diseño de la web.
 - Sale en App Store y Google Play con el nombre de la empresa. Las dos tiendas
   piden el **D-U-N-S** de la empresa (un número internacional que identifica a
@@ -297,42 +358,46 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
-| 1 | El negocio | Las respuestas del §12. |
+| 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Elegir entre los que te traiga. |
 | 3 | El logo | Aprobarlo. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
-| 5 | La página web | Los motores de verdad (fotos, videos, seriales), la garantía y los precios. |
+| 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |
 | 7 | La app | Las cuentas de Apple y Google de la empresa. |
 | 8 | Publicar todo | Las cuentas de los servicios a nombre de la empresa. |
 
-**Lo que tarda y conviene empezar en cuanto haya nombre y empresa:** el
-registro de la marca, el D-U-N-S, la verificación del negocio en Meta para
-WhatsApp y la cuenta de la pasarela de pagos. Son trámites que van de días a
-meses y no dependen del código.
+**Lo que tarda y conviene empezar en cuanto haya nombre:** el registro de la
+marca, el D-U-N-S, la verificación del negocio en Meta para WhatsApp y la
+cuenta de la pasarela de pagos. Son trámites que van de días a meses y no
+dependen del código.
 
 ---
 
-## 11 · Lo que hay que confirmar con un abogado o un agente de aduanas.
+## 11 · Lo que hay que confirmar con un abogado, un contador o un agente de aduanas.
 
 El código no lo resuelve, y todo cambia lo que la página puede prometer:
 
 - **La importación.** Los usados entran con licencia previa (Decreto 925 de
   2013, art. 14) y los remanufacturados, según el tratado comercial con el país
   de origen. Lo confirma su agente de aduanas para cada tipo de motor.
-- **Los papeles para el tránsito.** Qué se entrega con cada motor (factura,
-  copia de la declaración de importación, contrato de compraventa, certificado
-  de la DIJIN) para que el cliente registre el cambio de motor. Varía por
-  municipio.
+- **Los papeles para el tránsito.** No todos los motores llevan los mismos (4
+  dic: «Depende del motor»): qué hace falta en cada caso (factura, copia de la
+  declaración de importación, contrato de compraventa, certificado de la
+  DIJIN) para que el cliente registre el cambio de motor. Varía por municipio.
+- **Las dos empresas.** Hay una en Colombia y otra en EE. UU. (4 dic): cuál
+  vende, cobra y factura en cada país.
 - **La venta en línea.** El Estatuto del Consumidor (Ley 1480 de 2011): el
   derecho de retracto en las ventas a distancia (art. 47: cinco días hábiles
   desde la entrega; lo modificó la Ley 2439 de 2024), la reversión del pago y
-  la garantía de los usados y los remanufacturados.
+  la garantía de los usados, los remanufacturados y los que se venden sin
+  garantía o para repuestos.
 - **Los datos personales.** La autorización al registrarse y la política de
   tratamiento de datos (Ley 1581 de 2012).
 - **La factura electrónica** de la DIAN.
-- **Las marcas ajenas.** Cómo nombrar Cummins, Isuzu y las demás sin parecer
-  distribuidor autorizado, si no lo son.
+- **Las marcas ajenas.** No son distribuidores autorizados (4 dic): cómo
+  nombrar Cummins, Isuzu y las demás para decir qué motor es, sin que parezca
+  que lo son.
 - **Cada país nuevo**: su aduana, su ley del consumidor y quién responde la
   garantía allá. En Venezuela, además, las sanciones de EE. UU. sobre lo que es
   de origen estadounidense y sobre los pagos.
@@ -341,54 +406,27 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
 
 ---
 
-## 12 · Preguntas para ti.
+## 12 · Preguntas.
 
-Contesta en el orden que quieras, en uno o en varios mensajes; lo que no sepas,
-déjalo. **Las que más necesito para el nombre: 2, 9, 11, 13, 14 y 15.**
+Se hacen por tandas en el chat, con opciones (el dueño, 4 dic: «las preguntas
+me las puedes ir lanzando aca como hacemos siempre»). Lo contestado queda en
+`docs/decisiones.md` y en este plan.
 
-**El negocio hoy**
+**Contestadas el 4 dic** (16): los estados de un motor, quién graba el video,
+qué motores llevan garantía y cuánto dura, qué más venden, dónde está
+registrada la empresa, los papeles, si son distribuidores autorizados, qué
+gana el taller, qué le preocupa al mecánico, quién ve los precios, qué los
+hace distintos, si «Motors» es el nombre, cómo debe sonar el nombre, cómo le
+dicen al motor en el gremio y qué debe pensar el mecánico al ver la marca.
 
-1. ¿Desde cuándo traen motores, desde qué ciudad trabajan y la empresa está
-   registrada en Colombia, en otro país o en los dos?
-2. ¿Qué venden exactamente: motor completo, medio motor o también partes?
-   ¿Usados, remanufacturados, nuevos? ¿Cuáles se mueven más? ¿Y qué más
-   querrían vender después (cajas, turbos, repuestos)?
-3. ¿Cómo prueban cada motor antes de venderlo? ¿Tienen banco de pruebas? ¿Lo
-   graban?
-4. ¿Qué garantía dan hoy, qué cubre y qué la anula?
-5. ¿Qué papeles entregan con cada motor: factura, copia de la declaración de
-   importación, contrato? ¿Le alcanzan al cliente para registrar el cambio de
-   motor ante el tránsito?
-6. ¿Son distribuidores autorizados de alguna marca?
+**Por preguntar, en su etapa:**
 
-**Los clientes**
-
-7. ¿Quién les compra más hoy: el dueño del camión, las empresas con flota o los
-   talleres? ¿Y quién decide de verdad: el dueño o su mecánico?
-8. ¿Cómo llegan hoy los clientes a ustedes?
-9. ¿Qué miedo tiene un camionero cuando va a comprar un motor? Lo que ha visto
-   salir mal en el gremio.
-10. ¿Reciben el motor viejo como parte de pago?
-
-**Lo que los hace distintos**
-
-11. ¿Por qué deberían comprarles a ustedes y no a otro? Lo que hacen que los
-    demás no.
-12. ¿Qué dicen de ustedes los que ya les compraron? Las palabras que usan.
-
-**El nombre y la marca**
-
-13. ¿«Motors» es un nombre de trabajo o ya es el nombre? ¿Tienen dominio, redes
-    o algún nombre en uso?
-14. ¿Cómo le dicen al motor en el gremio? Las palabras propias de camioneros y
-    mecánicos.
-15. Tres palabras que quieres que la gente piense al ver la marca, y una marca
-    de cualquier rubro que admires por cómo se ve.
-
-**Hacia dónde va**
-
-16. ¿Hoy envían a otras ciudades o países? ¿En qué orden quieres llegar a los
-    demás?
+- Desde cuándo traen motores (la página y el manual).
+- De dónde salen: subastas, proveedores de usados, fábricas (la hoja de vida).
+- A qué países envían hoy y en qué orden se llega a los demás (la página).
+- Si reciben el motor viejo como parte de pago (la página y el CRM).
+- Cómo llegan hoy los clientes (el mercadeo).
+- Una marca, de cualquier rubro, que el dueño admire por cómo se ve (el logo).
 
 ---
 

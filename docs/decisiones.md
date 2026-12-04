@@ -16,9 +16,12 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El negocio, en detalle.** Las 16 preguntas de `docs/plan.md` §12 (4 dic
-  2026), esperando sus respuestas. Con ellas se ajusta el plan y empieza el
-  nombre.
+- **El nombre.** «lo primero es encontrar un nombre» (4 dic 2026). Se le
+  propone uno recomendado y dos de respaldo, revisados (`docs/plan.md` §3).
+- **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
+  traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
+  viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`
+  §12).
 - **El repositorio, privado.** Eligió hacerlo privado y después dijo que lo
   cambia él (abajo, 4 dic). Se hace en GitHub: Settings → General → Change
   repository visibility. La sesión no puede.
@@ -76,3 +79,56 @@ repositorios del dueño son privados. Eligió **«Hacerlo privado»** (la
 recomendada), pero GitHub no deja cambiarlo desde la sesión. Después:
 «dejalo publico mientras no hay problema luego lo cambio». Afecta a:
 `CLAUDE.md` §4 (ninguna llave ni dato de un cliente entra al repositorio).
+
+---
+
+## 4 dic 2026 · Las marquitas, el foco en los talleres y las preguntas del negocio
+
+**Lo que dijo** después de leer el plan:
+
+> «las preguntas me las puedes ir lanzando aca como hacemos siempre, para ir
+> definiendo todo lo que necesitas, hay algo importante y es que no todos los
+> motores tienen garantias asi que deben de haber algunas marquitas o los
+> diferencien como pasa en coopart que dice si esta encendido y pueden ver el
+> video o si se vende pero sin garantia, algunos lo compran por repuestos y
+> tienen un costo mucho menor o incluso algunos se pone que no estan girando,
+> y ya saben que es mas economico, la estrategia luego de marketing debe ser
+> para los talleres y mecanicos en especial que son los  que ya tienen el
+> contacto con el cliente y la confianza, aunq ue los camioneros igual les
+> puede servir, no es nuestro foco, los precios que ofrecemos son
+> incalculables, pero necesitamos una plataorma que les de la confianza, que
+> sea facil de pronunciar y de recordar y que desde el diseño y cada boton o
+> color genere confianza, los textos super concretos, sinceros y generando
+> confianza tambien. inicia con las preguntas»
+
+Afecta a: las marquitas (`docs/plan.md` §1), el foco del mercadeo (§2), el
+nombre (§3), la vara del diseño y los textos (§5 y `CLAUDE.md` §4) y cómo se
+pregunta: en el chat, por tandas y con opciones. «coopart» se entiende como
+Copart, la subasta de vehículos de EE. UU.: en las preguntas se nombró así y
+no lo corrigió.
+
+**Sus respuestas**, en cuatro tandas de preguntas con opciones:
+
+| Pregunta | Respuesta |
+|---|---|
+| Además de encendido con video, sin garantía, para repuestos y no gira, ¿qué otros estados puede tener un motor? | «Remanufacturado», «Gira, sin encender» e «Incompleto» |
+| ¿Quién graba el video de «encendido»? | «Nosotros, en la bodega» |
+| ¿Qué motores salen con garantía? | «Solo los probados encendidos» |
+| ¿Cuánto dura la garantía? | «De 1 a 3 meses» |
+| Además de motores, ¿qué venden hoy o querrían vender después? | «Partes de motor», «Cajas y diferenciales» y «Otros, más adelante» |
+| ¿Dónde está registrada la empresa? | «En los dos países» (Colombia y EE. UU.) |
+| ¿Qué papeles se le entregan al comprador con cada motor? | «Depende del motor» |
+| ¿Son distribuidores autorizados de alguna marca? | «No» |
+| Cuando un taller les trae un cliente, ¿qué gana él? | «Un precio especial» |
+| ¿Qué le preocupa a un mecánico cuando le recomienda un motor a su cliente? | Las cuatro: «Quedar mal con su cliente», «Que no respondan la garantía», «Que no sea el de la foto» y «Que no llegue a tiempo» |
+| ¿Quién ve los precios en la plataforma? | «Solo talleres registrados» (la recomendada) |
+| ¿Qué los hace distintos de los demás? | Las cuatro: «El precio», «Tenemos el motor», «Lo probamos» y «La atención» |
+| ¿«Motors» es el nombre del negocio? | «No lo primero es encontrar un nombre, le puse así para el repo» |
+| ¿Cómo debe sonar el nombre? | «Igual en español e inglés» (la recomendada) |
+| ¿Cómo le dicen al motor en el gremio? | «Por su referencia» («el ISX», «el N14»…) |
+| ¿Qué debe pensar un mecánico al ver la marca por primera vez? | «Con ellos no quedo mal» (la recomendada) |
+
+Afecta a: las marquitas, la garantía y los papeles (`docs/plan.md` §1); los
+talleres, su precio especial y quién ve los precios (§2 y §6); el nombre, que
+no dice «motor», suena igual en español e inglés y promete «con ellos no
+quedo mal» (§3); las dos empresas y las marcas ajenas (§11 y `CLAUDE.md` §4).

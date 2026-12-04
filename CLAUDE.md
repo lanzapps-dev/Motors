@@ -18,14 +18,19 @@ Lanzapps y de Migrando, que se construye desde cero (4 dic 2026: «no tiene
 nada todo lo vamos a empezar a construir»). El nombre de verdad es la etapa 2.
 
 Trae motores diésel importados de Estados Unidos, Europa y China —sobre todo
-Cummins de camión, también otras referencias como los de los NKR y NPR—,
-usados y remanufacturados, y los vende a camioneros, talleres y mecánicos de
-Colombia y de Latinoamérica (Panamá, Costa Rica, Nicaragua, Venezuela…). Sus
-palabras, enteras, en `docs/decisiones.md`.
+Cummins de camión, también otras referencias como los de los NKR y NPR—, y
+vende también partes de motor, cajas y diferenciales, en Colombia y en
+Latinoamérica (Panamá, Costa Rica, Nicaragua, Venezuela…). **El foco son los
+talleres y los mecánicos**, que ya tienen el contacto con el cliente y su
+confianza y compran con precio especial; el camionero también puede usar la
+plataforma, pero no es el foco. No son distribuidores autorizados de ninguna
+marca, y tienen empresa en Colombia y en EE. UU. Sus palabras, enteras, en
+`docs/decisiones.md`.
 
 **Lo primero es la confianza** (el dueño: «lo maximo que debemos priorizar es
 la confianza, por eso se debe de ver como algo muy profesional»). Todo lo que
-se construya se mide con esa vara.
+se construya se mide con esa vara, y con lo que un mecánico debe pensar al ver
+la marca: **«con ellos no quedo mal»** (4 dic 2026).
 
 **El plan está en `docs/plan.md`**: la idea central —cada motor llega con su
 hoja de vida, comprobable con su serial o el QR de su placa—, para quién, cómo
@@ -39,9 +44,9 @@ idea suelta que lo contradiga; lo que cambie, se cambia ahí.
 crearlo desde el nombre, luego el logo, el manual de marca, luego la pagina web
 muy dinamica y moderna, el crm, luego la app y publicar todo»:
 
-1. **El negocio** — en curso: el plan está escrito y esperan sus respuestas a
-   las preguntas de `docs/plan.md` §12.
-2. El nombre.
+1. El negocio — hecho el 4 dic: el plan y 16 respuestas. Lo que falta se
+   pregunta en su etapa (`docs/plan.md` §12).
+2. **El nombre** — en curso («lo primero es encontrar un nombre»).
 3. El logo.
 4. El manual de marca.
 5. La página web.
@@ -52,9 +57,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 ## 3 · Cómo se trabaja con el dueño
 
 - **Las decisiones se preguntan y se apuntan.** Lo que es suyo decidir se le
-  pregunta con opciones, la recomendada primero; nunca se decide por él. Cada
-  respuesta va el mismo día, con sus palabras, a `docs/decisiones.md`, y se
-  publica en `main`.
+  pregunta en el chat, por tandas y con opciones, la recomendada primero (4
+  dic: «las preguntas me las puedes ir lanzando aca como hacemos siempre»);
+  nunca se decide por él. Cada respuesta va el mismo día, con sus palabras, a
+  `docs/decisiones.md`, y se publica en `main`.
 - **En lo creativo** (el nombre, el logo, los textos, el diseño), lo que dice
   son ideas y objeciones, no un texto para montar tal cual. Ante una objeción
   se mira el conjunto, se le propone **una** solución pensada —en texto, sin
@@ -78,10 +84,19 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 - **Nada inventado.** Ni opiniones, ni cifras, ni certificaciones, ni fotos que
   no sean del motor de verdad: la confianza es el producto, y una sola mentira
   la rompe.
-- **Las marcas ajenas solo describen.** Cummins, Isuzu y las demás se nombran
-  para decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el
-  logo, ni como si fuéramos su distribuidor autorizado, mientras el dueño no
-  confirme que lo son (`docs/plan.md` §12, pregunta 6).
+- **Lo malo se dice igual de claro que lo bueno.** Cada motor lleva sus
+  marquitas —cómo arranca, cómo viene, si está completo, si tiene garantía,
+  para qué sirve y qué papeles lleva— en el mismo orden, con las mismas
+  palabras y a la misma vista (`docs/plan.md` §1). Ninguna se esconde.
+- **Los textos, súper concretos y sinceros** (el dueño, 4 dic: «que desde el
+  diseño y cada boton o color genere confianza, los textos super concretos,
+  sinceros y generando confianza tambien»).
+- **El precio, solo para los talleres registrados** (4 dic). Los demás ven el
+  motor, sus marquitas y su hoja de vida.
+- **Las marcas ajenas solo describen.** No son distribuidores autorizados de
+  ninguna marca (4 dic: «No»): Cummins, Isuzu y las demás se nombran para
+  decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el
+  logo, ni como si fuéramos su distribuidor.
 
 ## 5 · Tecnología (4 dic 2026)
 
@@ -98,6 +113,6 @@ etapa de la página web.
 
 ## 7 · Mapa
 
-- `docs/plan.md` — el plan, versión 1.
+- `docs/plan.md` — el plan, versión 1.2.
 - `docs/decisiones.md` — lo decidido, con lo que falta preguntar arriba.
 - `README.md` — la portada del repositorio en GitHub.
