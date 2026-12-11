@@ -140,6 +140,9 @@ etapa de la página web.
   cómo se revisaron los dominios, para repetirlo.
 - `docs/logo.md` — la etapa 3: el logo propuesto, sus versiones y sus usos,
   cómo está hecho, lo que se descartó y por qué, y lo que sigue.
+- `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
+  desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
+  seriedad (11 dic).
 - `marca/` — los archivos del logo: `propuesta/` (los SVG y los siete usos,
   mientras el dueño no apruebe), `herramientas/` (los programas que los
   dibujan), `letras/` (Barlow, con su licencia) y `LEEME.md` (cómo volver a

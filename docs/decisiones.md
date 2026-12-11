@@ -430,8 +430,13 @@ Y, mientras se dibujaba:
   página—, y ahí lo dice el texto de la misma pantalla (`docs/logo.md`).
 - Qué hacemos, sin pistones: el nombre empieza por MOTOR, el descriptor dice
   el resto y la placa es la del propio motor.
-- La investigación del cliente sigue en curso: se apunta cuando termine.
+- **El cliente**, investigado (`docs/cliente.md`): cotiza por WhatsApp, teme
+  el motor robado, pagar por adelantado y los perfiles falsos, y para
+  instalar un motor usado el tránsito le pide probar su procedencia. Los
+  logos del gremio dibujan la máquina, y ninguno la procedencia
+  (`docs/logo.md`).
 
-Afecta a: `docs/logo.md` (el descriptor, las versiones, los usos y cómo está
-hecho), `marca/` (los archivos de la propuesta y los programas que la
-dibujan), `docs/plan.md` §4 y §10, `CLAUDE.md` y `README.md`.
+Afecta a: `docs/logo.md` (el descriptor, las versiones, los usos, cómo está
+hecho y los logos del gremio), `marca/` (los archivos de la propuesta y los
+programas que la dibujan), `docs/cliente.md` (el cliente), `docs/plan.md`
+§2, §4, §10 y §11, `CLAUDE.md` y `README.md`.

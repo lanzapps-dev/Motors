@@ -83,7 +83,7 @@ nombre ya cuenta las tres lecturas.
 | En un solo color, grabado con láser en metal | Formas llenas, sin degradados ni líneas finas. |
 | Bordado en una camisa | Formas grandes, sin detalles chicos. |
 | Sobre fondo claro u oscuro | Oscuro sobre claro y claro sobre oscuro, sin cambiar nada. |
-| Que se sepa qué hacemos, sin pistones, ruedas ni camiones (el dueño, 11 dic) | El nombre empieza por MOTOR, el descriptor dice el resto y la placa es la del propio motor. |
+| Que se sepa qué hacemos, sin pistones, ruedas ni camiones (el dueño, 11 dic) | El nombre empieza por MOTOR, el descriptor dice el resto y la placa es la del propio motor. De diez logos del gremio, ninguno dibuja la procedencia (abajo). |
 | Que no se lea como una marca de motos (el dueño, 11 dic) | «MOTORES DIÉSEL IMPORTADOS», siempre al lado del nombre. |
 | Que se vea profesional y serio (el dueño, 11 dic) | Una letra de placa, un solo color, mucho aire y ningún adorno, con las mismas medidas en todos los usos. |
 
@@ -146,6 +146,38 @@ garantía —de 1 a 3 meses, solo en los que se vieron encender— salen de
 
 ---
 
+## Los logos del gremio (11 dic 2026).
+
+Diez vendedores de motores y repuestos diésel de Colombia, Chile, Honduras y
+EE. UU., según la investigación del cliente (`docs/cliente.md`):
+
+| Vendedor | Su logo |
+|---|---|
+| [Venta Motores Diesel](https://ventamotoresdiesel.com/) (Bogotá) | Letras cromadas |
+| [Distribuidora Kafer](https://www.distribuidorakafer.com.co/) (Bogotá) | Una excavadora, en línea amarilla |
+| [Multi-Diesel](https://multidieselbogota.com.co/) (Bogotá) | Un óvalo con un mapamundi y líneas de velocidad |
+| [Tractomulas & Trailers](https://tractomulasytrailers.com/) (Bogotá) | Una tractomula de frente, en diagonal |
+| [Heavy Parts Colombia](https://heavypartscolombia.com/) | Una V cromada, como el emblema de un capó |
+| [ACC](https://www.accrepuestos.com/) (Mosquera) | Trazos de vía y letras rojas inclinadas |
+| [Venta de Motores](https://www.ventademotores.cl/) (Chile) | Un motor amarillo sobre un engranaje |
+| [Hondumotores](https://www.hondumotores.com/) (Tegucigalpa) | La foto de un motor Cummins, con su marca |
+| [USA Auto Parts Export](https://usaautopartsexport.com/) (Miami) | Un engranaje y el mapa de Latinoamérica |
+| [Capital Reman](https://www.capitalremanexchange.com/) (Colorado) | Un engranaje naranja que forma la C |
+
+**Lo que se repite:** casi todos dibujan el objeto —el motor, el engranaje,
+el camión, la máquina— o la velocidad, en cromo o en colores cálidos. Ninguno
+dibuja la procedencia.
+
+**Lo que le dice al logo:** la placa de origen está donde no hay nadie. Es lo
+que pide la ley para instalar un motor usado —que se pruebe su procedencia
+(`docs/cliente.md` §3)— y lo que nadie del gremio dibuja. No cambia nada del
+logo. Lo que sí deja: un logo se copia —así empiezan las estafas con perfiles
+falsos (`docs/cliente.md` §2)—, así que la confianza va al lado, en datos que
+se comprueban: el NIT, el RUES, una sola página oficial y los pagos a cuentas
+de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
+
+---
+
 ## Lo que se pensó y se descartó, y por qué.
 
 - **Una M como monograma.** El logo de Migrando, del mismo dueño, es una M con
@@ -191,3 +223,5 @@ Consultadas el 11 dic 2026:
   state's car plates, highway signs, busses, and trains») y
   [su ficha en Google Fonts](https://github.com/google/fonts/tree/main/ofl/barlow),
   con [su licencia, la SIL Open Font License 1.1](https://github.com/google/fonts/blob/main/ofl/barlow/OFL.txt).
+- Los logos del gremio: el sitio de cada vendedor, enlazado en su tabla, y la
+  investigación del cliente, con sus fuentes (`docs/cliente.md`).

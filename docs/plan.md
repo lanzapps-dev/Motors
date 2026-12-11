@@ -141,7 +141,8 @@ claridad que lo bueno es lo que hace creíble todo lo demás.
 **El foco son los talleres y los mecánicos** (el dueño, 4 dic: «son los que
 ya tienen el contacto con el cliente y la confianza»). El taller compra con
 precio especial y le cobra a su cliente. El camionero también puede usar la
-plataforma, pero no es a quien se le habla primero.
+plataforma, pero no es a quien se le habla primero. Dónde busca, de qué
+desconfía y qué le da seriedad, investigado el 11 dic: `docs/cliente.md`.
 
 **Los cuatro miedos del mecánico**, los que el dueño marcó, y lo que responde a
 cada uno:
@@ -438,6 +439,8 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
   dic: «Depende del motor»): qué hace falta en cada caso (factura, copia de la
   declaración de importación, contrato de compraventa, certificado de la
   DIJIN) para que el cliente registre el cambio de motor. Varía por municipio.
+  La norma es la Resolución 12379 de 2012, art. 20, num. 4
+  (`docs/cliente.md` §3).
 - **Las dos empresas.** Hay una en Colombia y otra en EE. UU. (4 dic): cuál
   vende, cobra y factura en cada país.
 - **La venta en línea.** El Estatuto del Consumidor (Ley 1480 de 2011): el
@@ -445,6 +448,11 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
   desde la entrega; lo modificó la Ley 2439 de 2024), la reversión del pago y
   la garantía de los usados, los remanufacturados y los que se venden sin
   garantía o para repuestos.
+- **La garantía de los usados** (Ley 1480, art. 8): un usado se vende sin
+  garantía solo si el comprador lo acepta por escrito; si no, se entiende de
+  tres meses. Toca «Sin garantía» y la garantía de 1 mes (§1). Y falta saber
+  si el taller que compra para instalar es «consumidor» (art. 5, num. 3) o
+  no (`docs/cliente.md` §4).
 - **Los datos personales.** La autorización al registrarse y la política de
   tratamiento de datos (Ley 1581 de 2012).
 - **La factura electrónica** de la DIAN.
