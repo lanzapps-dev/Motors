@@ -8,6 +8,16 @@ La idea es del dueño, el 11 dic 2026 (`docs/decisiones.md`):
 > poder revisar ganariamos, piensalo bien ya hay programas por marcas, seria
 > buscar esas bases de datos solo para dar informacion de consultas»
 
+Y su segunda pregunta, el mismo día, después de leer la primera respuesta
+(§6):
+
+> «a mi si me gustaria si la informacion es puiblica, pues tener las bases
+> guardadas la menos de la informacion basica la potencia o lo que tengan en
+> la pagina ellos, revisa si podemos acceder a eso o si podemos hacer un
+> puente y darles la respuesta dentro de nuestra plataforma, solo revisa si
+> tecnicamente se puede hacer, son empresas gigantes esto ayuda a que nadie
+> compre motores robados y muchas mas cosas»
+
 **Estado: propuesta; espera la decisión del dueño.** Se construye en la etapa
 de la página web (`docs/plan.md` §6), y antes de lanzarlo lo revisa el abogado
 (§11 del plan).
@@ -96,7 +106,55 @@ conviene traer.
 
 Con el buscador, **Miramotor** deja de ser solo una promesa y se vuelve lo que
 la gente hace en la página: «Mire su motor: escriba el serial»
-(`docs/nombre.md` §0).
+(`docs/nombre.md` §0a).
+
+---
+
+## 6 · ¿Se pueden guardar las bases, o hacer un puente?
+
+Un **puente** es un programa en nuestro servidor que recibe el serial,
+pregunta en la página de la marca y devuelve la respuesta dentro de nuestra
+plataforma. **Guardar** es bajar la información una vez y tenerla en nuestra
+base. Técnicamente, las dos cosas se pueden con cualquier página; lo que
+decide es de quién es la información.
+
+| Fuente | Qué da | ¿Es pública? | ¿Guardarla? | ¿Puente? |
+|---|---|---|---|---|
+| **EPA**, la agencia ambiental de EE. UU. | Cada motor pesado certificado allá, de 1982 a hoy: fabricante, año, familia, modelo, cilindrada, **potencia y torque** y, en los Cummins, su CPL. Desde 2015 son 7.077 versiones: 2.879 de Cummins, 945 de Volvo y Mack, 901 de Detroit, 832 de International y 321 de PACCAR. | **Sí**, gratis y sin cuenta. | **Sí**: se bajó y se leyó en esta revisión (dos archivos de 24 y 21 MB); se pone al día cada tres meses. | No hace falta: se guarda. |
+| **vPIC**, de NHTSA, la agencia de seguridad vial de EE. UU. | Por el VIN: marca, modelo, año y motor. Probado desde nuestro servidor: un VIN de Freightliner Cascadia 2017 contestó «Detroit Diesel DD15, 14,8 litros, diésel, 6 cilindros». | **Sí**, gratis, sin cuenta. | **Sí**: se baja entera. | **Sí**, y está probado. |
+| **QuickServe Online**, de Cummins | Por el serial: la placa, con la fecha de fabricación, el CPL, el modelo y la potencia. | **No**: es un producto que Cummins vende. Cuenta gratis con límites, y planes de 50 dólares la semana, 200 el mes o 1.200 el año (la captura que mandó el dueño de su tienda). | No: es lo que venden. | Técnicamente sí, entrando con nuestra cuenta; pero sería regalar lo que Cummins cobra. Solo con su permiso por escrito. |
+| **Caterpillar** | En parts.cat.com se busca por serial para comprar partes; la información técnica completa (SIS) pide cuenta. | En parte. | No. | Solo con su permiso. |
+| **Detroit, Isuzu** | No tienen consulta pública por serial: van por sus distribuidores. | No. | No. | No. |
+| **RUNT**, en Colombia | Con la placa y la cédula del propietario: el número de motor registrado, el chasis, el VIN, y si el motor fue regrabado o repotenciado. | Sí, por placa. | No. | Técnicamente sí, con los datos y el permiso del propietario; sus condiciones se revisan antes. |
+
+**La potencia, que pidió el dueño, sí se puede tener guardada y es nuestra**:
+la EPA da la potencia y el torque de cada versión de cada motor, y su
+información, por ser del gobierno de EE. UU., se puede usar. Junta con vPIC y
+con los motores que pasan por nuestra bodega, es la base de motores más
+completa en español que se puede armar sin pedirle permiso a nadie. Tiene
+dos límites, dichos claro: cubre lo certificado para EE. UU. —un motor hecho
+para Europa o China no sale—, y en el archivo histórico faltan los años 1990
+a 1995.
+
+**El año de un serial Cummins sigue siendo de Cummins.** Lo que sí: pagar el
+plan anual para el equipo y llenar con él la hoja de vida de cada motor que
+traemos, si sus condiciones dejan enseñarle esos datos al comprador (lo lee
+el abogado); y, con el tiempo, proponerle un acuerdo a Cummins.
+
+**Que la página de Cummins se vea vieja es la oportunidad** (el dueño: «ni se
+lee bien es super obsoleta, con algo tan importante»): la información existe,
+pero nadie la presenta bien. La nuestra puede ser la que un mecánico entiende
+en su celular, en español.
+
+**Contra los motores robados.** En Colombia, lo robado se consulta por placa
+—en el RUNT y en la Policía—, no por número de motor: el motor suelto lo
+verifica la DIJIN, en persona. En EE. UU., VINCheck, de NICB (la asociación
+de las aseguradoras contra el fraude), revisa un VIN contra los robos que
+reportaron las aseguradoras, con cinco consultas al día. Así que el buscador
+ayuda, pero no certifica que un motor no sea robado. Lo que sí hace:
+enseñar, de cada motor nuestro, sus papeles (la declaración de importación,
+la factura, la revisión de la DIJIN) y que su serial cuadra con ellos; y,
+con la placa, comparar el motor con lo que dice el RUNT.
 
 ---
 
@@ -120,3 +178,13 @@ Consultadas el 11 dic 2026:
 - La etiqueta de emisiones: [40 CFR 86.095-35](https://www.law.cornell.edu/cfr/text/40/86.095-35),
   párrafo (a)(3)(iii)(D).
 - TecAlliance, con camiones: [Tyrepress](https://tyrepress.com/2018/07/tecalliance-additions-make-it-ultimate-in-technical-data).
+- La EPA: [los datos de certificación](https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment),
+  con la [hoja de 2015 a hoy](https://www.epa.gov/system/files/documents/2026-03/heavy-duty-gas-and-diesel-engines-2015-present.xlsx)
+  y el [archivo de 1982 a 2016](https://www.epa.gov/sites/default/files/2018-11/heavy-duty-gas-and-diesel-engines-archive1982-2016.zip).
+- vPIC: [la API](https://vpic.nhtsa.dot.gov/api/), probada el 11 dic con un
+  VIN de Freightliner.
+- Caterpillar: [buscar partes por serial (blog de Cat)](https://www.cat.com/en_US/blog/top-tips-to-finding-the-right-parts.html)
+  y [SIS 2.0, con cuenta (guía de Toromont)](https://toromontcat.com/docs/default-source/toromont-solutions-toolbox/pcc/pcc_how-to-use-sis_en_guide.pdf).
+- El RUNT: [su instructivo de la consulta de automotores](https://www.runt.gov.co/sites/default/files/RUNT.I.541%20Instructivo%20Consulta%20Automotores%20V2_CIUDADANOS.pdf)
+  y [cómo saber si un carro tiene reporte de robo (Alcaldía de Bogotá)](https://bogota.gov.co/mi-ciudad/seguridad/como-saber-si-un-carro-o-moto-tiene-reporte-de-robo-en-bogota).
+- VINCheck: [NICB](https://www.nicb.org/node/16).

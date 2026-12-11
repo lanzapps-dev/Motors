@@ -24,11 +24,15 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   Impronta, Franca y Torka** (abajo). Después pidió el .com sí o sí y una
   sola palabra al estilo Lanzapps (abajo): tercera vuelta, con **Miramotor**
   («Mira tu motor») recomendada. El mismo día: «me gusta miramor», y nombró
-  también Motorigen y Compramotores (abajo). Cuando decida, un abogado de
-  marcas confirma que se puede registrar, antes del logo.
+  también Motorigen y Compramotores (abajo). Después abrió la puerta al
+  inglés: cuarta vuelta, con Miramotor y su versión en inglés, Mira Motors.
+  Cuando decida, un abogado de marcas confirma que se puede registrar, antes
+  del logo.
 - **El buscador de seriales**, idea suya del 11 dic (abajo): que con el
-  serial se vea el año del motor. La propuesta, con lo que dice el número de
-  cada marca y lo que no se puede, está en `docs/buscador-de-seriales.md`.
+  serial se vea el año del motor, y guardar lo público o hacer un puente a
+  las bases de las marcas. La propuesta, con lo que dice el número de cada
+  marca, lo que se puede guardar y lo que no, está en
+  `docs/buscador-de-seriales.md`.
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`
@@ -196,7 +200,7 @@ y «La prueba primero»); escribió, en cuatro mensajes seguidos:
   «apps» juntas, con su frase, «lanza tu app»), y puede llevar un complemento
   que la termine.
 
-Afecta a: la tercera vuelta del nombre (`docs/nombre.md` §0), con
+Afecta a: la tercera vuelta del nombre (`docs/nombre.md` §0a), con
 **Miramotor** («Mira tu motor») recomendada, y Pidemotor y Motorigen; y, de su
 lista corta, Impronta Motors.
 
@@ -216,6 +220,31 @@ opciones» y los cuatro del .com), y añadió:
 
 «miramor» se entiende como Miramotor, y «motoorigen» como Motorigen.
 
-Afecta a: el nombre, que todavía no decide (`docs/nombre.md` §0), y el plan:
-el buscador de seriales, que se le propone en `docs/buscador-de-seriales.md`
-y entra a la página web (`docs/plan.md` §6).
+Afecta a: el nombre, que todavía no decide (`docs/nombre.md` §0a), y el
+plan: el buscador de seriales, que se le propone en
+`docs/buscador-de-seriales.md` y entra a la página web (`docs/plan.md` §6).
+
+---
+
+## 11 dic 2026 · En inglés también, y el puente a las bases de las marcas
+
+**Lo que dijo** después de leer la propuesta del buscador. Volvió a mandar
+los mensajes de arriba, con las mismas palabras, y añadió:
+
+> «puede tambien ser un nombre en ingles, el latino ama y respeta lo
+> americano o ingles, asi que es buena idea, tambien vendemos nkr npr, pero a
+> mi si me gustaria si la informacion es puiblica, pues tener las bases
+> guardadas la menos de la informacion basica la potencia o lo que tengan en
+> la pagina ellos, revisa si podemos acceder a eso o si podemos hacer un
+> puente y darles la respuesta dentro de nuestra plataforma, solo revisa si
+> tecnicamente se puede hacer, son empresas gigantes esto ayuda a que nadie
+> compre motores robados y muchas mas cosas»
+
+Y, con una captura de la tienda de Cummins —QuickServe Online, gratis con
+límites, 50 dólares la semana, 200 el mes y 1.200 el año; y Guidanz, su
+diagnóstico, de 29 a 840 dólares—: «mira en esa pagina lo que venden ni se
+lee bien es super obsoleta, con algo tan importante».
+
+Afecta a: el nombre, que puede ser en inglés (cuarta vuelta,
+`docs/nombre.md` §0), y el buscador: qué se puede guardar y qué puente se
+puede hacer, fuente por fuente (`docs/buscador-de-seriales.md` §6).

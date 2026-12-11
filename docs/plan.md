@@ -194,8 +194,9 @@ dominios y los negocios que se llaman parecido. Primera vuelta (4 dic):
 (11 dic, el dueño: «aun no se el nombre, piensa mas opciones»): siete nombres
 más en tres direcciones, con **Impronta** recomendada; de ahí marcó Impronta,
 Franca y Torka. Tercera vuelta (11 dic, con la vara nueva de abajo): una sola
-palabra al estilo Lanzapps, con **Miramotor** recomendada. Espera la decisión
-del dueño.
+palabra al estilo Lanzapps, con **Miramotor** recomendada. Cuarta vuelta (11
+dic: «puede tambien ser un nombre en ingles»): sigue Miramotor, con su
+versión en inglés, Mira Motors. Espera la decisión del dueño.
 
 **Lo que debe tener:**
 
@@ -210,7 +211,8 @@ del dueño.
   solo para Colombia.
 - **Igual en español e inglés** (4 dic, la recomendada): una palabra corta,
   propia o inventada, que se dice igual en los dos idiomas, para Colombia,
-  Latinoamérica y la empresa de EE. UU.
+  Latinoamérica y la empresa de EE. UU. Y puede ser en inglés (11 dic: «el
+  latino ama y respeta lo americano o ingles»).
 - ~~**Que no diga «motor».** También venden partes, cajas y diferenciales, y
   después más: el nombre tiene que caberles a todos.~~ **Cambió el 11 dic:**
   puede llevar «motor» («puede ser algo con la palabra motor»). Lo que no
@@ -382,7 +384,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
-| 2 | El nombre | Elegirlo (`docs/nombre.md`): la tercera vuelta, con Miramotor recomendada, o uno de la lista corta con su .com. |
+| 2 | El nombre | Elegirlo (`docs/nombre.md`): Miramotor, recomendada, o su versión en inglés, Mira Motors; o uno de las otras vueltas. |
 | 3 | El logo | Aprobarlo. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |

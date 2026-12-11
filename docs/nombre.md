@@ -12,15 +12,62 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
 - **Tercera vuelta, 11 dic 2026:** el dueño cambió la vara: el .com sí o sí,
   que no amarre el negocio al diésel, que puede llevar «motor» y, mejor, una
   sola palabra que lo diga todo, como Lanzapps. La recomendada es
-  **Miramotor**, «Mira tu motor» (§0). El dueño, el mismo día: «me gusta
+  **Miramotor**, «Mira tu motor» (§0a). El dueño, el mismo día: «me gusta
   miramor», y propuso un buscador de seriales (`docs/buscador-de-seriales.md`).
+- **Cuarta vuelta, 11 dic 2026:** el dueño abrió la puerta al inglés. Casi
+  todo lo corto ya tiene dueño; la recomendación sigue siendo **Miramotor**,
+  con su versión en inglés, **Mira Motors** (§0).
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
 
 ---
 
-## 0 · La tercera vuelta: una sola palabra, al estilo Lanzapps.
+## 0 · La cuarta vuelta: también en inglés.
+
+El 11 dic, después de leer la tercera vuelta, el dueño abrió la puerta al
+inglés (`docs/decisiones.md`):
+
+> «puede tambien ser un nombre en ingles, el latino ama y respeta lo
+> americano o ingles, asi que es buena idea, tambien vendemos nkr npr»
+
+**Lo que se encontró.** Casi todo lo corto en inglés con «motor» ya tiene
+dueño: de 44 revisados, 40 están ocupados —checkmotor, truemotor, realmotor,
+motorid, motortrust, motorcheck, motorpass, motortag, honestmotor y los demás
+(§10)—. Quedaron libres cuatro, y ninguno es mejor que Miramotor.
+
+### La recomendación sigue siendo Miramotor, y tiene su versión en inglés: Mira Motors.
+
+- **Se arma igual que Lanzapps**: un verbo en español y una palabra en inglés
+  en plural, como «apps». Y «Motors» es la palabra más americana del ramo,
+  la de General Motors.
+- **Se lee bien en los dos idiomas**: «Mira» también es un nombre en inglés,
+  y «motor» se escribe igual.
+- **Sirve igual para un Cummins que para un NKR, un NPR o un Toyota**: no
+  dice ni la marca ni el diésel.
+- **El dominio**: miramotor.com está libre; miramotors.com, en plural, está
+  en venta en HugeDomains, y el precio está en su página. Se puede empezar
+  como Miramotor, con el .com libre, o comprar el plural para llamarse Mira
+  Motors.
+
+### Las de inglés que quedaron libres.
+
+- **Verimotors** — «veri», de *verified* (verificado) y de verídico, y
+  «Motors». Dice lo que hace el buscador de seriales. verimotors.com, libre.
+  En contra: verimotor.com, en singular, lo registró alguien en octubre de
+  2025 (no se ve qué es), y mucha gente escribiría el singular.
+- **Vermotors** — «ver» y «Motors». vermotors.com, libre; vermotor.com,
+  ocupado. Dice menos que «mira», que invita.
+- **Provenmotor** — *proven* es comprobado. provenmotor.com, libre. En
+  contra: promete que el motor está probado, y se venden motores que no giran
+  (§2).
+- **Motorlegit** — *legit* es legítimo, de verdad: contra los robados.
+  motorlegit.com, libre. En contra: es jerga, y al revés sonaría mejor
+  (legitmotor.com, ocupado).
+
+---
+
+## 0a · La tercera vuelta: una sola palabra, al estilo Lanzapps.
 
 El 11 dic, después de ver la lista corta frente a frente, el dueño cambió la
 vara (`docs/decisiones.md`):
@@ -209,14 +256,14 @@ traigo». Ninguno de los tres tiene libre el .com solo. Las salidas:
 3. **Comprar el .com solo**: de los tres, solo torka.com parece en venta; el
    precio se negocia y puede ser alto.
 4. **Un nombre nuevo con el .com libre**: las palabras cortas ya tienen
-   dueño, así que se juntan dos. Es la tercera vuelta (§0), al estilo
+   dueño, así que se juntan dos. Es la tercera vuelta (§0a), al estilo
    Lanzapps.
 
 Un .com cuesta unos 10 a 20 dólares al año. Este repositorio es público: el
 que se elija conviene comprarlo apenas se decida.
 
 **Lo que tienen en común:** los tres terminan en «a» y llevan una erre fuerte
-antes del golpe (im-PRON-ta, FRAN-ka, TOR-ka). La tercera vuelta (§0)
+antes del golpe (im-PRON-ta, FRAN-ka, TOR-ka). La tercera vuelta (§0a)
 siguió otra música, la que pidió el dueño: la de Lanzapps.
 
 **La prueba con el gremio** (§9), lista para mandar en nota de voz a cinco
@@ -497,7 +544,7 @@ torkadiesel.co y torka.lat.
    vehículos), la 7 (partes de motor, y motores que no son de vehículos), la
    35 (la venta y la tienda en línea) y la 37 (la instalación y la
    reparación). Con Miramotor, lo primero es «Mira» en la clase 12, por
-   HORIBA MIRA y el Mira de Daihatsu (§0). Lo de aquí es una búsqueda en
+   HORIBA MIRA y el Mira de Daihatsu (§0a). Lo de aquí es una búsqueda en
    internet: no reemplaza la suya.
 2. **Los dominios, al comprarlos.** «Libre» es lo que contestó el DNS el día
    de la revisión (§10); se confirma en el registrador. Si el corto está
@@ -617,6 +664,16 @@ torkadiesel.co y torka.lat.
 | compramotor.com | Ocupado |
 | serialmotor.com, motorserial.com, seriemotor.com, checamotor.com | Libres |
 | consultamotor.com, lupamotor.com | Ocupados |
+
+**Cuarta vuelta, 11 dic** (en inglés):
+
+| Dominio | Estado |
+|---|---|
+| verimotors.com, vermotors.com, provenmotor.com, motorlegit.com | Libres |
+| verimotor.com | Ocupado: registrado en GoDaddy el 26 oct 2025, con la página cerrada |
+| checkmotor.com, checkmotors.com, motorcheck.com, truemotor.com, truemotors.com, realmotor.com, realmotors.com, motorid.com, provenmotors.com, clearmotor.com, openmotor.com | Ocupados |
+| motortrust.com, trustmotor.com, motorproof.com, gomotor.com, motorbase.com, motorindex.com, motorpedia.com, motorfile.com, motorpass.com, motortag.com, motorlens.com, motorscan.com, scanmotor.com | Ocupados |
+| okmotor.com, idmotor.com, motorvin.com, vinmotor.com, motorvault.com, motorsure.com, suremotor.com, honestmotor.com, honestmotors.com, legitmotor.com, veritor.com, vermotor.com, seemotor.com, lookmotor.com, motorvia.com | Ocupados |
 
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas
