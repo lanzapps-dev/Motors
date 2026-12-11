@@ -46,9 +46,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 
 1. El negocio — hecho el 4 dic: el plan y 16 respuestas. Lo que falta se
    pregunta en su etapa (`docs/plan.md` §12).
-2. **El nombre** — en curso («lo primero es encontrar un nombre»). La
-   propuesta, en `docs/nombre.md` (4 dic: Probo, recomendado; Certo y Torka
-   de respaldo), espera la decisión del dueño.
+2. **El nombre** — en curso («lo primero es encontrar un nombre»). Dos
+   vueltas en `docs/nombre.md` (4 dic: Probo, con Certo y Torka; 11 dic,
+   siete más, con Impronta recomendada) esperan la decisión del dueño.
 3. El logo.
 4. El manual de marca.
 5. La página web.

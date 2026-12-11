@@ -188,10 +188,12 @@ los mecánicos.
 
 Es lo primero (el dueño, 4 dic: «lo primero es encontrar un nombre»).
 
-**La propuesta está en `docs/nombre.md`** (4 dic): **Probo**, recomendado
-—significa honrado y suena a «probó»—, y **Certo** y **Torka** de respaldo,
-con la plataforma de marca, sus dominios y los negocios que se llaman
-parecido. Espera la decisión del dueño.
+**La propuesta está en `docs/nombre.md`**, con la plataforma de marca, los
+dominios y los negocios que se llaman parecido. Primera vuelta (4 dic):
+**Probo**, recomendado, y **Certo** y **Torka** de respaldo. Segunda vuelta
+(11 dic, el dueño: «aun no se el nombre, piensa mas opciones»): siete nombres
+más en tres direcciones, con **Impronta** recomendada. Espera la decisión del
+dueño.
 
 **Lo que debe tener:**
 
@@ -364,7 +366,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
-| 2 | El nombre | Elegir entre Probo, Certo y Torka (`docs/nombre.md`). |
+| 2 | El nombre | Elegir entre los de las dos vueltas (`docs/nombre.md`). |
 | 3 | El logo | Aprobarlo. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |

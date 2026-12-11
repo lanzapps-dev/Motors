@@ -1,10 +1,15 @@
 # El nombre.
 
-Etapa 2 del plan (`docs/plan.md` §3). **Propuesta del 4 dic 2026, esperando
-la decisión del dueño:** un nombre recomendado, **Probo**, y dos de respaldo,
-**Certo** y **Torka**, cada uno con su porqué, cómo suena, sus dominios y los
-negocios que ya se llaman parecido. Cuando el dueño decida, su respuesta va a
-`docs/decisiones.md` y este archivo dice cuál quedó.
+Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
+
+- **Primera vuelta, 4 dic 2026:** Probo, recomendado, y Certo y Torka de
+  respaldo (§5 a §7).
+- **Segunda vuelta, 11 dic 2026:** el dueño pidió más («aun no se el nombre,
+  piensa mas opciones»). Siete nombres nuevos en tres direcciones (§3); la
+  recomendada de esta vuelta es **Impronta** (§4).
+
+Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
+dice cuál quedó.
 
 ---
 
@@ -22,36 +27,131 @@ Lo que el nombre tiene que cargar. Sale de lo que dijo el dueño el 4 dic
 | **Cómo hablamos** | De usted, corto y concreto. Lo que es, como es: si un motor no gira, dice «No gira». |
 | **Cómo nos vemos** | Profesional y moderno, con pocos elementos y mucho aire: lo contrario de lo que hay en el ramo, «nombres largos logos con camiones y un monton de cosas». |
 
----
-
-## 2 · Los tres, frente a lo que debe tener.
-
-Los criterios son los de `docs/plan.md` §3.
-
-| Lo que debe tener | Probo | Certo | Torka |
-|---|---|---|---|
-| Fácil de pronunciar y de recordar | PRO-bo, dos sílabas. Se escribe como «probar». | SER-to, dos sílabas. Al oírlo, se puede escribir «Serto». | TOR-ka, dos sílabas. Al oírlo, se puede escribir «Torca». |
-| Igual en español e inglés | Sí | Sí | Sí |
-| Que no diga «motor» | Sí | Sí | Sí |
-| Que prometa «con ellos no quedo mal» | **Sí: significa honrado.** | A medias: suena a «cierto». | No: promete fuerza. |
-| Con el filo del gremio | Suena a «probó» y a «prueba». | Poco. | **Mucho: viene de torque.** |
-| Libre: el dominio | El corto, no. **probodiesel.com**, sí. | El corto, no. certodiesel.com, sí. | El corto, no. torkadiesel.com, sí. |
-| Libre: la marca | Lo confirma el abogado. No encontré otro «Probo» en motores ni repuestos. | Lo confirma el abogado. Certo es una pectina de Kraft Heinz. | Lo confirma el abogado. Tork, de Essity, es una marca mundial de higiene. |
-| Serio y moderno | Sí | Sí | Más técnico que serio. |
+Una frase que sirve con cualquier nombre, anotada para el manual: «Damos fe
+de cada motor» (dar fe es asegurar lo que uno ha visto).
 
 ---
 
-## 3 · La recomendación: Probo.
+## 2 · La vara.
+
+Los criterios son los de `docs/plan.md` §3: fácil de pronunciar y de
+recordar, igual en español e inglés, que no diga «motor», que prometa «con
+ellos no quedo mal», con el filo del gremio, propio, libre, serio y moderno.
+En la segunda vuelta salió uno más:
+
+**El nombre promete honradez, no estado.** Se venden motores que no giran,
+incompletos y para repuestos. Un nombre que prometa que el motor está bueno
+—«Sano», «Duro», «Fuerte»— queda mal con el primero que diga «No gira». Uno
+que prometa la verdad les sirve a todos.
+
+---
+
+## 3 · La segunda vuelta: tres direcciones.
+
+### El número cuadra: la identidad del motor.
+
+- **Impronta** — la recomendada de esta vuelta (§4).
+- **Folio** — la hoja numerada de un registro: suena a papeles en orden. Igual
+  en los dos idiomas. En contra: es frío, de oficina, y lo usan muchas
+  empresas de programas y editoriales. folio.com, .co y .lat, ocupados;
+  libres foliodiesel.com, foliodiesel.co y folio.com.co.
+
+### La verdad, a la vista.
+
+- **Probo** — de la primera vuelta: significa honrado (§5).
+- **Neto** — «limpio, puro, claro y bien definido» (DLE): como deben ser los
+  textos y las marquitas. Es también el «precio neto», el del taller, y en
+  México «la neta» es la verdad. Dos sílabas, igual en los dos idiomas (en
+  inglés, *net*), y suena a persona, como el apodo de Ernesto: «Pídalo donde
+  Neto». En contra: neto.com, .co y .lat, ocupados; es palabra de
+  contabilidad, difícil de encontrar sola en Google; y en México Tiendas Neto
+  es una cadena de descuento de más de 1.500 tiendas: «lo barato» no es lo
+  que conviene que recuerde. Libres: netodiesel.com, netodiesel.co y
+  neto.com.co.
+- **Lupa** — «revisar con lupa»: cada motor se puede mirar hasta el último
+  detalle, el serial, el video y los papeles. Dos sílabas, igual en los dos
+  idiomas (en inglés, *loupe* es la lupa del joyero). En contra: la lupa es el
+  ícono de «buscar» en todas las páginas, y en Colombia ya hay una empresa
+  LUPA, de contabilidad (lupa.com.co). Libres: lupadiesel.com, lupadiesel.co
+  y lupa.lat.
+- **Franca** — sincera, que dice las cosas sin rodeos; «zona franca» es una
+  palabra de la importación, y la *lingua franca* es la lengua que todos
+  entienden. Dos sílabas, igual en los dos idiomas. En contra: suena a nombre
+  de mujer, y la promesa se pierde entre tres lecturas. Libres:
+  francadiesel.com, francadiesel.co, franca.lat y franca.com.co.
+- **Certo** — de la primera vuelta (§6).
+
+### El respaldo.
+
+- **Firme** — lo que no se mueve: mantenerse firme con lo que se dijo; «en
+  firme» es lo que ya no se echa atrás (una oferta en firme), y en Perú «a la
+  firme» es «de verdad». Dos sílabas. **firme.co está libre**, y también
+  firme.lat, firme.com.co y firmediesel.com. En contra: en inglés se lee
+  *firm* y se pronuncia distinto, y una palabra de elogio es más difícil de
+  registrar como marca.
+- **Socio** — con quien se hace el negocio y se responde junto, y el taller
+  registrado lo es: «Hágase socio y vea los precios». Igual en los dos
+  idiomas. En contra: es muy común, difícil de hacer propia, y «Pídalo en
+  Socio» suena raro. Libres: sociodiesel.com, sociodiesel.co y socio.com.co.
+- **Mano** — dar una mano, el trato de mano, «de mano en mano» (el voz a voz)
+  y, en muchos países, «mano» es hermano. Igual en los dos idiomas. En contra:
+  muy informal para una empresa que vende motores caros, y en Europa ManoMano
+  es un mercado en línea de ferretería, con una línea para profesionales.
+  Libres: manodiesel.com, manodiesel.co y mano.lat.
+- **Torka** — de la primera vuelta (§7).
+
+---
+
+## 4 · La recomendada de esta vuelta: Impronta.
+
+**Qué significa.** Impronta es la «marca o huella que, en el orden moral,
+deja una cosa en otra», y también la reproducción de un relieve sobre una
+materia blanda (DLE). En Colombia, además, las improntas son los números que
+identifican un vehículo —el del motor, el del chasis y el de serie—, y el
+tránsito las pide en cada trámite: para registrar un cambio de motor, el
+formulario lleva pegadas las improntas del motor nuevo.
+
+**Por qué es la que recomiendo:**
+
+1. **Nombra el momento en que el mecánico queda bien o mal.** Un cambio de
+   motor que no se registra puede terminar con el vehículo inmovilizado, y si
+   el número del motor no coincide con lo registrado, hasta investigado. Para
+   un motor importado, sin la declaración de importación el tránsito no
+   procesa el cambio. Impronta promete justo eso: el número de su motor cuadra
+   con sus papeles.
+2. **Es del gremio.** Mecánicos y tramitadores conocen las improntas, y en
+   todo el idioma «dejar su impronta» es dejar su marca.
+3. **Une la idea entera:** la placa, el serial, la hoja de vida y los papeles
+   son la impronta de cada motor.
+4. **Se dice igual en los dos idiomas** (im-PRON-ta), y en inglés recuerda a
+   *imprint* (marca, huella).
+5. **Puede ser suya.** No encontré otra Impronta en motores ni repuestos, y
+   **impronta.co está libre** —el dominio corto, el de Colombia—, igual que
+   impronta.lat, impronta.com.co e improntadiesel.com.
+
+**Lo que hay que saber, dicho igual de claro:**
+
+- **Tiene tres sílabas**: es más larga que Probo o Neto.
+- **Suena a trámite.** Para algunos, las improntas son la fila del tránsito;
+  para el que compra un motor, son lo que deja los papeles en regla.
+- **Promete identidad, no honradez de frente.** La honradez la ponen las
+  marquitas.
+- **Fuera de Colombia**, «improntas» no se dice de los vehículos: queda el
+  sentido de siempre, la marca que se deja.
+- impronta.com está ocupado.
+
+---
+
+## 5 · Primera vuelta: Probo.
 
 **Qué significa.** «Probo» es una palabra del español: «Que tiene probidad»,
-y la probidad es «rectitud de ánimo, integridad en el obrar» (Diccionario de
-la lengua española). Dicho corto: **honrado**. Viene del latín *probus*
-(bueno, recto, honrado), la misma raíz de **probar**, **prueba** y
-**aprobar**: en latín, *probare* era poner algo a prueba para ver si es
-bueno. Por eso en inglés suena a *prove* (demostrar), *probe* (examinar) y
-*approve* (aprobar).
+y la probidad es «rectitud de ánimo, integridad en el obrar» (DLE). Dicho
+corto: **honrado**. Viene del latín *probus* (bueno, recto, honrado), la
+misma raíz de **probar**, **prueba** y **aprobar**: en latín, *probare* era
+poner algo a prueba para ver si es bueno. Por eso en inglés suena a *prove*
+(demostrar), *probe* (examinar) y *approve* (aprobar).
 
-**Por qué es el que recomiendo:**
+**Por qué se recomendó:**
 
 1. **Dice la promesa.** Un negocio probo es uno con el que no se queda mal.
 2. **Suena a lo que hacemos.** Se oye «probó» y «prueba»: «Lo probamos» es una
@@ -61,43 +161,35 @@ bueno. Por eso en inglés suena a *prove* (demostrar), *probe* (examinar) y
    y sin la v, que el inglés pronuncia distinto.
 4. **Les cabe a todos los productos.** No dice «motor»: sirve para las partes,
    las cajas, los diferenciales y lo que venga.
-5. **Se cuenta en una frase.** «Se llama Probo porque significa honrado.» Que
-   no todo el mundo conozca la palabra juega a favor: la marca la explica una
-   vez y queda.
+5. **Se cuenta en una frase.** «Se llama Probo porque significa honrado.»
 
 **Calza con las marquitas.** Probo promete honradez, no que todo motor
-arranque. Un motor que «No gira», dicho así de claro, también es probo. El
-nombre obliga a decir la verdad de cada motor, y esa es la regla de las
-marquitas (`docs/plan.md` §1).
+arranque: un motor que «No gira», dicho así de claro, también es probo.
 
-**Cómo suena en boca del gremio:**
+**Cómo suena en boca del gremio:** «Ese N14 lo traje de Probo.» «Búsquelo en
+Probo: ahí dice cómo viene cada motor.»
 
-- «Ese N14 lo traje de Probo.»
-- «Búsquelo en Probo: ahí dice cómo viene cada motor.»
-
-**Lo que hay que saber, dicho igual de claro:**
+**Lo que hay que saber:**
 
 - **El dominio corto no está.** probo.com es de Probo, una plataforma que
   ayuda a las empresas a certificarse en seguridad de la información (SOC 2,
   ISO); probo.co y probo.lat ya están registrados. Libres:
   **probodiesel.com**, probodiesel.co y probodiesel.lat, y en cada país
-  probo.com.co, probo.com.pa, probo.cr, probo.com.ni y probo.com.ve. «Probo
-  Diesel» dice, además, qué se vende: todo es diésel.
+  probo.com.co, probo.com.pa, probo.cr, probo.com.ni y probo.com.ve.
 - **Hay otros «Probo», ninguno en motores:** la plataforma de probo.com;
   Probo Medical, en EE. UU., que repara y vende equipos médicos
   reacondicionados; y Probo, una aplicación de India donde se compra «sí» o
-  «no» sobre lo que va a pasar. No venden motores ni repuestos, pero salen en
-  Google: la marca se buscará como «Probo Diesel».
+  «no» sobre lo que va a pasar. Salen en Google: la marca se buscaría como
+  «Probo Diesel».
 - **Es una palabra culta.** Mucha gente no sabe que significa honrado y la
   oye como «probó». Las dos lecturas sirven.
 - **Al oírlo, alguien puede escribir «Provo»**, porque en Latinoamérica la b
-  y la v suenan igual. Ayuda que suene a «probar», que todos escriben con b;
-  lo mide la prueba con el gremio (§7).
-- **En inglés rima con *hobo*** (vagabundo). Es leve: no se confunden.
+  y la v suenan igual; lo mide la prueba con el gremio (§9).
+- **En inglés rima con *hobo*** (vagabundo). Es leve.
 
 ---
 
-## 4 · Respaldo 1: Certo.
+## 6 · Primera vuelta, respaldo: Certo.
 
 **Qué es.** Suena a «cierto» y a «certeza»; en portugués y en italiano,
 *certo* es «cierto, correcto», y en inglés recuerda a *certify* (certificar).
@@ -113,15 +205,15 @@ certodiesel.co y certo.lat.
 
 ---
 
-## 5 · Respaldo 2: Torka.
+## 7 · Primera vuelta, respaldo: Torka.
 
 **Qué es.** Viene de *torque*, la fuerza de giro que da el motor y que pasan
 la caja y el diferencial: lo que tiene en común todo lo que se vende.
 
-**A favor:** el más del gremio de los tres. Corto, con fuerza, igual en los
-dos idiomas, y les cabe a todos los productos.
+**A favor:** el más del gremio de las dos vueltas. Corto, con fuerza, igual
+en los dos idiomas, y les cabe a todos los productos.
 
-**En contra:** promete fuerza, no confianza. *Torque* viene del latín
+**En contra:** promete fuerza, no confianza (§2). *Torque* viene del latín
 *torquere*, torcer, y para una marca que vive de no hacer quedar mal a nadie,
 «torcido» es la palabra que menos le conviene. Al oírlo se puede escribir
 «Torca». Y Tork, de Essity, es una marca mundial de productos de higiene.
@@ -131,7 +223,9 @@ torkadiesel.co y torka.lat.
 
 ---
 
-## 6 · Los que se descartaron, y por qué.
+## 8 · Los que se descartaron, y por qué.
+
+**En la primera vuelta:**
 
 - **Aval, Avala:** el Grupo Aval, uno de los grupos financieros más grandes de
   Colombia.
@@ -144,15 +238,30 @@ torkadiesel.co y torka.lat.
 - **Visto, Prova, Vero:** la v se dice distinto en inglés; visto.com y
   prova.com están ocupados.
 - **Serio:** en inglés se pronuncia distinto.
-- **Neto, Trato:** neto.com y trato.com, ocupados; Neto es además una cadena
-  de tiendas de México.
+- **Neto, Trato:** neto.com y trato.com, ocupados. (Neto volvió en la
+  segunda vuelta con un dominio con «diesel».)
 - **Fido:** suena a nombre de perro.
 - **Cabal:** en español es «honrado y exacto», pero en inglés *cabal* es un
   grupo que conspira.
 
+**En la segunda:**
+
+- **Sano, Duro, Fuerte:** prometen que el motor está bueno, y se venden
+  motores que no giran (§2).
+- **Pana:** amigo en Venezuela, pero en Chile «quedar en pana» es quedarse
+  varado por una avería.
+- **Tal Cual:** dice justo la idea —el motor, tal cual es—, pero es el nombre
+  de un diario de Venezuela.
+- **Maestro:** así se le dice al mecánico, pero es una marca de tarjetas de
+  Mastercard.
+- **Credo** («creo», en latín): en países tan católicos, suena a la oración.
+- **Leal:** en inglés no se dice igual.
+- **Blok**, el bloque del motor: suena a «bloqueado».
+- **Faro, Kardan:** también está ocupado el dominio con «diesel».
+
 ---
 
-## 7 · Lo que falta comprobar antes del logo.
+## 9 · Lo que falta comprobar antes del logo.
 
 1. **La marca, con un abogado de marcas.** Que el nombre elegido se pueda
    registrar en Colombia (la SIC), en EE. UU. (la USPTO, su oficina de
@@ -162,11 +271,11 @@ torkadiesel.co y torka.lat.
    vehículos), la 7 (partes de motor, y motores que no son de vehículos), la
    35 (la venta y la tienda en línea) y la 37 (la instalación y la
    reparación). Lo de aquí es una búsqueda en internet: no reemplaza la suya.
-2. **Los dominios, al comprarlos.** «Libre» es lo que contestó el DNS el 4 dic
-   (§8); se confirma en el registrador al comprarlo. Y se puede averiguar si
-   el dueño de probo.co lo vende: está registrado, pero no responde.
-3. **Las redes.** @probo y @probodiesel en Instagram, Facebook, TikTok y
-   YouTube no se pueden revisar desde aquí.
+2. **Los dominios, al comprarlos.** «Libre» es lo que contestó el DNS el día
+   de la revisión (§10); se confirma en el registrador. Si el corto está
+   ocupado y sin uso, como probo.co, se puede averiguar si lo venden.
+3. **Las redes.** El nombre en Instagram, Facebook, TikTok y YouTube no se
+   puede revisar desde aquí.
 4. **Que no signifique otra cosa en la calle** de Panamá, Costa Rica,
    Nicaragua y Venezuela: lo confirma alguien de allá.
 5. **Una prueba con el gremio**, si el dueño quiere: decirle el nombre a cinco
@@ -176,9 +285,7 @@ torkadiesel.co y torka.lat.
 
 ---
 
-## 8 · Cómo se revisó, para repetirlo.
-
-El 4 dic 2026:
+## 10 · Cómo se revisó, para repetirlo.
 
 - **Los .com**: el RDAP de Verisign (el registro público de los dominios
   .com), `https://rdap.verisign.com/com/v1/domain/<nombre>.com`. Si contesta,
@@ -191,7 +298,9 @@ El 4 dic 2026:
 - **Los negocios parecidos**: búsquedas en internet por el nombre y el ramo
   (motores, diésel, repuestos, marcas registradas), en español y en inglés.
 
-| Dominio | Estado el 4 dic |
+**Primera vuelta, 4 dic:**
+
+| Dominio | Estado |
 |---|---|
 | probo.com | Ocupado: Probo, certificaciones de seguridad para empresas |
 | probo.co | Registrado, sin responder |
@@ -207,11 +316,34 @@ El 4 dic 2026:
 | torka.com, torka.co | Ocupados |
 | torkadiesel.com, torkadiesel.co, torka.lat | Libres |
 
+**Segunda vuelta, 11 dic:**
+
+| Dominio | Estado |
+|---|---|
+| impronta.com | Ocupado |
+| **impronta.co**, impronta.lat, impronta.com.co, improntadiesel.com, improntadiesel.co | **Libres** |
+| firme.com | Ocupado |
+| **firme.co**, firme.lat, firme.com.co, firmediesel.com, firmediesel.co | **Libres** |
+| neto.com, neto.co, neto.lat | Ocupados |
+| neto.com.co, netodiesel.com, netodiesel.co | Libres |
+| lupa.com, lupa.co, lupa.com.co | Ocupados (lupa.com.co: LUPA, contabilidad, en Colombia) |
+| lupa.lat, lupadiesel.com, lupadiesel.co | Libres |
+| franca.com, franca.co | Ocupados |
+| franca.lat, franca.com.co, francadiesel.com, francadiesel.co | Libres |
+| socio.com, socio.co, socio.lat | Ocupados |
+| socio.com.co, sociodiesel.com, sociodiesel.co | Libres |
+| mano.com, mano.co, mano.com.co | Ocupados |
+| mano.lat, manodiesel.com, manodiesel.co | Libres |
+| folio.com, folio.co, folio.lat | Ocupados |
+| folio.com.co, foliodiesel.com, foliodiesel.co | Libres |
+| faro.com, faro.co, farodiesel.com | Ocupados |
+| kardan.com, kardan.co, kardandiesel.com | Ocupados |
+
 ---
 
 ## Fuentes.
 
-Consultadas el 4 dic 2026.
+**Primera vuelta**, consultadas el 4 dic 2026:
 
 - Qué significa: [DLE, «probo»](https://dle.rae.es/probo) y
   [DLE, «probidad»](https://dle.rae.es/probidad).
@@ -224,3 +356,20 @@ Consultadas el 4 dic 2026.
 - Certo: [Kraft Heinz, Certo](https://smartlabelcanada.kraftheinz.com/en-CA/certo/products/00066188029707-liquid-pectin).
 - Tork: [Tork, de Essity](https://www.torkglobal.com/us/en/about/our-story).
 - Las clases de marca: [OMPI, la Clasificación de Niza](https://www.wipo.int/classifications/nice/es/).
+
+**Segunda vuelta**, consultadas el 11 dic 2026:
+
+- Impronta: [DLE, «impronta»](https://dle.rae.es/impronta). Las improntas de
+  un vehículo: [Grupo R5](https://www.grupor5.com/blog/movilidad/improntas-de-carro?hs_amp=true)
+  y [Carroya, el cambio de motor](https://www.carroya.com/noticias/guia-para-conductores/guia-de-tramites-cambio-de-motor-1666).
+  El cambio sin registrar y la inmovilización: [El Espectador](https://www.elespectador.com/autos/es-legar-repotenciar-una-moto-en-colombia-y-que-dice-la-norma/).
+  El número que no coincide y la declaración de importación:
+  [Colombia Trámita](https://colombiatramita.co/vehiculos/cambio-motor-vehiculo/)
+  (un sitio de trámites, no oficial).
+- Neto: [DLE, «neto»](https://dle.rae.es/neto),
+  [«la neta» en México (Mexico News Daily)](https://mexiconewsdaily.com/mexico-living/get-la-neta-with-our-guide-to-mexican-slang)
+  y [Tiendas Neto (El Financiero)](https://www.elfinanciero.com.mx/millonarios/2023/10/07/quien-es-el-dueno-de-las-tiendas-neto-con-mas-de-1500-sucursales-en-mexico/).
+- Firme, en Perú: [Speaking Latino, «a la firme»](https://www.speakinglatino.com/word/a-la-firme).
+- LUPA, en Colombia: [lupa.com.co](https://lupa.com.co/).
+- ManoMano: [Lengow](https://www.lengow.com/es/integrations/manomano).
+- Pana, en Chile: [Academia X-Ray](https://academiaxray.cl/blog/vehiculo-en-panne/).
