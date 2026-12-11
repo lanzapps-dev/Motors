@@ -8,10 +8,49 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
   piensa mas opciones»). Siete nombres nuevos en tres direcciones (§3); la
   recomendada de esta vuelta es **Impronta** (§4).
 - **Lista corta, 11 dic 2026:** el dueño marcó **Impronta, Franca y Torka**
-  (`docs/decisiones.md`). La vuelta final es entre esos tres.
+  (`docs/decisiones.md`). La vuelta final es entre esos tres (§0), con
+  Impronta recomendada.
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
+
+---
+
+## 0 · La vuelta final: Impronta, Franca y Torka.
+
+Los tres que marcó el dueño el 11 dic, frente a frente.
+
+| | Impronta | Franca | Torka |
+|---|---|---|---|
+| Qué dice | La huella de cada motor; en Colombia, los números que pide el tránsito. | Sincera, como en «le voy a ser franco»; y «zona franca». | Torque: la fuerza que da el motor y pasan la caja y el diferencial. |
+| Cómo suena | im-PRON-ta: tres sílabas. | FRAN-ka: dos. | TOR-ka: dos. Al oírlo, se puede escribir «Torca». |
+| Lo que promete | **El número de su motor cuadra con sus papeles.** | **Le decimos las cosas como son.** | Fuerza. No promete confianza. |
+| Del gremio | Sí: mecánicos y tramitadores conocen las improntas. | Poco. | Mucho. |
+| Dominios | **impronta.co** libre, y también impronta.lat, impronta.com.co y los de Panamá, Costa Rica, Venezuela, Nicaragua y EE. UU. Solo impronta.com está ocupado. | franca.com, franca.co, franca.com.ve y franca.us, ocupados. Libres: franca.lat, franca.com.co y francadiesel.com. | torka.com y torka.co, ocupados; torka.us está en venta. Libres: torka.com.co, torka.lat y torkadiesel.com. |
+| Como marca | No describe un motor: se puede hacer propia. | Palabra común, pero no describe un motor. | **Puede costar registrarla para motores:** suena a torque, que describe al producto, y las oficinas de marcas suelen negar esas. Y se parece a Tork, de Essity. |
+| Ya se llama así | Ninguna en motores ni repuestos, de lo que encontré. | Ninguna en repuestos ni importación. | Ninguna en repuestos ni herramientas. |
+
+**La recomendación sigue siendo Impronta.** Es la única de las tres que
+nombra el momento en que el mecánico queda bien o mal, la más fácil de hacer
+propia, y tiene libre el dominio corto en cada país, menos el .com. **Franca**
+es la otra buena: dos sílabas y promete la verdad de frente, pero el dominio
+corto no está y se lee como nombre de mujer. **Torka** suena a taller, pero no
+promete confianza y puede ser la más difícil de registrar.
+
+**Lo que tienen en común:** los tres terminan en «a» y llevan una erre fuerte
+antes del golpe (im-PRON-ta, FRAN-ka, TOR-ka). Si ninguno convence, una
+tercera vuelta buscaría esa misma música.
+
+**La prueba con el gremio** (§9), lista para mandar en nota de voz a cinco
+mecánicos:
+
+> «Buenas, maestro. Estoy montando un negocio de motores diésel importados y
+> estoy escogiendo el nombre. Le digo tres: Impronta, Franca y Torka. Hágame
+> un favor: escríbamelos como usted los escribiría, y dígame cuál le daría
+> más confianza para comprarle un motor.»
+
+Al día siguiente: «¿De cuál de los tres nombres se acuerda?». Gana el que más
+recuerden, el que más confianza dé y el que escriban bien.
 
 ---
 
@@ -340,6 +379,21 @@ torkadiesel.co y torka.lat.
 | folio.com.co, foliodiesel.com, foliodiesel.co | Libres |
 | faro.com, faro.co, farodiesel.com | Ocupados |
 | kardan.com, kardan.co, kardandiesel.com | Ocupados |
+
+**La vuelta final, 11 dic** (los de cada país):
+
+| Dominio | Estado |
+|---|---|
+| impronta.com.pa, impronta.cr, impronta.com.ve, impronta.com.ni, impronta.us, improntadiesel.lat | Libres |
+| franca.com.ve, franca.us | Ocupados |
+| franca.com.pa, franca.cr, franca.com.ni, francadiesel.lat | Libres |
+| torka.us | En venta (Afternic) |
+| torka.co | Ocupado, con una página privada |
+| torka.com.co, torka.com.pa, torka.cr, torka.com.ve, torka.com.ni, torkadiesel.lat | Libres |
+
+Los registros de marcas no se pudieron consultar desde aquí: TMview, el
+buscador europeo que reúne varias oficinas, rechaza las consultas
+automáticas. Lo hace el abogado (§9).
 
 ---
 
