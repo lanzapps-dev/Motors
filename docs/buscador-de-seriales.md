@@ -105,9 +105,9 @@ conviene traer.
 ## 5 · Por qué le sirve al nombre.
 
 Con el buscador, el nombre deja de ser solo una promesa y se vuelve lo que la
-gente hace en la página. Con **Motorigen**, la recomendada de la sexta
-vuelta: «Sepa de dónde viene su motor: escriba el serial» (`docs/nombre.md`,
-«La sexta vuelta»). Con Mira Motors o Miramotor, de las vueltas anteriores:
+gente hace en la página. Con **Motorigen**, el nombre elegido el 11 dic:
+«Sepa de dónde viene su motor: escriba el serial» (`docs/nombre.md`, «El
+elegido»). Con Mira Motors o Miramotor, de las vueltas anteriores:
 «Mire su motor: escriba el serial».
 
 ---

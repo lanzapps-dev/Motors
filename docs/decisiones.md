@@ -16,26 +16,14 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El nombre.** «lo primero es encontrar un nombre» (4 dic 2026). Primera
-  vuelta en `docs/nombre.md` (4 dic): **Probo**, recomendado, y **Certo** y
-  **Torka** de respaldo. El 11 dic: «aun no se el nombre, piensa mas
-  opciones». Segunda vuelta, en el mismo archivo: siete nombres nuevos en tres
-  direcciones, con **Impronta** recomendada. **Lista corta, el mismo 11 dic:
-  Impronta, Franca y Torka** (abajo). Después pidió el .com sí o sí y una
-  sola palabra al estilo Lanzapps (abajo): tercera vuelta, con **Miramotor**
-  («Mira tu motor») recomendada. El mismo día: «me gusta miramor», y nombró
-  también Motorigen y Compramotores (abajo). Después abrió la puerta al
-  inglés: cuarta vuelta, con Miramotor y su versión en inglés, Mira Motors.
-  Antes de seguir, pidió parar y pensar el nombre simple con todo el
-  contexto (abajo): **Mira Motors**, escrito Miramotors, si se compra
-  miramotors.com, que está en venta; si no, **Miramotor**, con su .com libre
-  (`docs/nombre.md`, «Con todo el contexto»). Después buscó ocho dominios
-  en GoDaddy —miramotors.com cuesta 7.295 dólares— y pidió hablar primero
-  (abajo). Después: el .com al precio normal, el diésel sí, una palabra de la
-  importación y «un nombre muy creativo» (abajo). Sexta vuelta, con
-  **Motorigen** recomendada, y Franca Diesel e Importamotor de respaldo
-  (`docs/nombre.md`, «La sexta vuelta»). Cuando decida, un abogado de marcas
-  confirma que se puede registrar, antes del logo.
+- **El logo.** La dirección, propuesta en texto el 11 dic: **la placa de
+  origen** (`docs/logo.md`). Espera su sí, o lo que quiera cambiarle, antes de
+  dibujarlo. Y la frase de la marca, **«Original desde su origen.»**
+  (`docs/nombre.md`, «El elegido»).
+- **El nombre: elegido el 11 dic, Motorigen** (abajo), después de seis
+  vueltas, desde Probo el 4 dic (`docs/nombre.md`). Lo que queda: que un
+  abogado de marcas confirme que se puede registrar, en Colombia y en EE. UU.,
+  y apartar los dominios y las redes (`docs/nombre.md`, «El elegido»).
 - **El buscador de seriales**, idea suya del 11 dic (abajo): que con el
   serial se vea el año del motor, y guardar lo público o hacer un puente a
   las bases de las marcas. La propuesta, con lo que dice el número de cada
@@ -45,10 +33,14 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago, cómo llegan hoy los clientes y si siguen los
   remanufacturados: el 4 dic marcó «Remanufacturado» como un estado de los
-  motores, y el 11 dic dijo «son usados todos» (`docs/plan.md` §12).
+  motores, y el 11 dic dijo «son usados todos» (`docs/plan.md` §12). La
+  respuesta toca también la frase de la marca, «Original desde su origen.»
+  (`docs/nombre.md`).
 - **El repositorio, privado.** Eligió hacerlo privado y después dijo que lo
   cambia él (abajo, 4 dic). Se hace en GitHub: Settings → General → Change
-  repository visibility. La sesión no puede.
+  repository visibility. La sesión no puede. Desde el 11 dic importa más: el
+  nombre elegido ya está escrito aquí, a la vista de cualquiera, así que
+  conviene registrar los dominios cuanto antes.
 
 ---
 
@@ -355,3 +347,39 @@ Sigue sin contestar si el camionero pasa a ser cliente igual que el taller
 
 Afecta a: la sexta vuelta (`docs/nombre.md`, «La sexta vuelta»), con
 **Motorigen** recomendada, y Franca Diesel e Importamotor de respaldo.
+
+---
+
+## 11 dic 2026 · Motorigen, y lo que el dueño ve en el nombre
+
+**Lo que dijo** después de leer la sexta vuelta:
+
+> «Motorigen me gusta, ahora pensemos bien, lo que constinua y pasamos al
+> logo. me gusta por que suena a original y eso tambien es verdad no son
+> replicas son originales, desde su origen y motores, de hay saca algo muy
+> creativo y seguimos con el logo»
+
+Y, mientras se guardaba:
+
+> «ademas en ingles de origin y original suena parecido tambien puede leerse
+> motor y gen y suena a generacion y los motores tiensn sus generaciones, hay
+> mucho que crear eso si guarda todo esto en donde estabas guardando»
+
+**Lo que decidió:**
+
+- **El nombre es Motorigen**: motor y origen, la recomendada de la sexta
+  vuelta. El repositorio sigue llamándose Motors, su nombre de trabajo.
+- **Por qué le gusta**: suena a original, «y eso tambien es verdad no son
+  replicas son originales, desde su origen».
+- **Lo que ve en el nombre**: en inglés, *origin* y *original* también suenan
+  parecido; y se puede leer «motor» y «gen», que suena a generación, porque
+  los motores tienen sus generaciones. Y: «hay mucho que crear».
+- **Que se guarde todo y se siga con el logo.**
+
+Afecta a: `docs/nombre.md` («El elegido: Motorigen»: las tres lecturas, la
+frase y lo que sigue con el nombre), `docs/logo.md` (la dirección del logo),
+`docs/plan.md` §3, §4, §10 y §12, `docs/buscador-de-seriales.md` §5,
+`CLAUDE.md` y `README.md`.
+
+Lo que se le propone con esto, y espera su respuesta: la frase **«Original
+desde su origen.»** y la dirección del logo, **la placa de origen**.

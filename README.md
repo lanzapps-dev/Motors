@@ -1,11 +1,13 @@
-# Motors
+# Motorigen
 
-Nombre de trabajo de un negocio de motores diésel importados —sobre todo
-Cummins de camión— para camioneros, talleres y mecánicos de Colombia y
-Latinoamérica. Se construye desde cero.
+**Motorigen** —motor y origen— es el nombre, elegido el 11 dic 2026, de un
+negocio de motores diésel importados y usados —sobre todo Cummins de camión—
+para talleres, mecánicos y camioneros de Colombia, Latinoamérica y EE. UU. El
+repositorio conserva su nombre de trabajo, Motors. Se construye desde cero.
 
 - **El plan**: [`docs/plan.md`](docs/plan.md)
 - **Lo decidido**: [`docs/decisiones.md`](docs/decisiones.md)
-- **El nombre, en propuesta**: [`docs/nombre.md`](docs/nombre.md)
+- **El nombre, elegido**: [`docs/nombre.md`](docs/nombre.md)
+- **El logo, en propuesta**: [`docs/logo.md`](docs/logo.md)
 - **El buscador de seriales, en propuesta**: [`docs/buscador-de-seriales.md`](docs/buscador-de-seriales.md)
 - **La guía para las sesiones de Claude Code**: [`CLAUDE.md`](CLAUDE.md)

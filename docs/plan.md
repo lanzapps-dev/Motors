@@ -205,7 +205,10 @@ el nombre simple que necesitamos»): **Mira Motors**, escrito Miramotors, si
 se compra miramotors.com, que está en venta; si no, Miramotor, con su .com
 libre. Sexta vuelta (11 dic: el .com al precio normal, el diésel sí, la
 importación y «un nombre muy creativo»): **Motorigen** recomendada, con
-Franca Diesel e Importamotor de respaldo. Espera la decisión del dueño.
+Franca Diesel e Importamotor de respaldo. **Elegido el 11 dic: Motorigen**
+(«Motorigen me gusta… suena a original»), con su frase, «Original desde su
+origen.» (`docs/nombre.md`, «El elegido»). Falta que un abogado de marcas
+confirme que se puede registrar.
 
 **Lo que debe tener:**
 
@@ -263,6 +266,11 @@ Franca Diesel e Importamotor de respaldo. Espera la decisión del dueño.
 ---
 
 ## 4 · Etapa 3 · El logo.
+
+**La dirección propuesta está en `docs/logo.md`** (11 dic 2026): **la placa de
+origen**. El nombre en mayúsculas, con la letra Barlow; la segunda O —donde
+empieza «origen»— con su esquina de arriba a la izquierda cortada; la placa,
+con la misma esquina, y el símbolo: la placa con esa O. Espera al dueño.
 
 - **Un símbolo que nazca del negocio: la placa.** La placa del motor, la que
   lleva su serial, une el producto con la marca: el logo vive en la placa de
@@ -402,18 +410,18 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
-| 2 | El nombre | Elegirlo (`docs/nombre.md`): Motorigen, recomendada, o Franca Diesel o Importamotor, de respaldo; o uno de las otras vueltas. |
-| 3 | El logo | Aprobarlo. |
+| 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
+| 3 | El logo | Aprobar la dirección (`docs/logo.md`) y, después, el logo dibujado. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |
 | 7 | La app | Las cuentas de Apple y Google de la empresa. |
 | 8 | Publicar todo | Las cuentas de los servicios a nombre de la empresa. |
 
-**Lo que tarda y conviene empezar en cuanto haya nombre:** el registro de la
-marca, el D-U-N-S, la verificación del negocio en Meta para WhatsApp y la
-cuenta de la pasarela de pagos. Son trámites que van de días a meses y no
-dependen del código.
+**Lo que tarda y conviene empezar ya, porque hay nombre (11 dic):** el
+registro de la marca, el D-U-N-S, la verificación del negocio en Meta para
+WhatsApp y la cuenta de la pasarela de pagos. Son trámites que van de días a
+meses y no dependen del código.
 
 ---
 
@@ -472,8 +480,8 @@ dicen al motor en el gremio y qué debe pensar el mecánico al ver la marca.
 - Cómo llegan hoy los clientes (el mercadeo).
 - Una marca, de cualquier rubro, que el dueño admire por cómo se ve (el logo).
 - Si siguen los remanufacturados: el 4 dic marcó «Remanufacturado» como un
-  estado y el 11 dic dijo «son usados todos» (las marquitas y la hoja de
-  vida).
+  estado y el 11 dic dijo «son usados todos» (las marquitas, la hoja de
+  vida y la frase de la marca, «Original desde su origen.»).
 
 ---
 

@@ -13,9 +13,11 @@ esto se corrige.
 
 ## 1 · Qué es esto
 
-**Motors es el nombre de trabajo** de un negocio propio del dueño, aparte de
-Lanzapps y de Migrando, que se construye desde cero (4 dic 2026: «no tiene
-nada todo lo vamos a empezar a construir»). El nombre de verdad es la etapa 2.
+**El nombre es Motorigen**, motor y origen (elegido el 11 dic 2026; falta que
+un abogado de marcas confirme que se puede registrar). El repositorio sigue
+llamándose Motors, su nombre de trabajo. Es un negocio propio del dueño,
+aparte de Lanzapps y de Migrando, que se construye desde cero (4 dic 2026:
+«no tiene nada todo lo vamos a empezar a construir»).
 
 Trae motores diésel importados de Estados Unidos, Europa y China —sobre todo
 Cummins de camión, también otras referencias como los de los NKR y NPR—, y
@@ -48,8 +50,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 
 1. El negocio — hecho el 4 dic: el plan y 16 respuestas. Lo que falta se
    pregunta en su etapa (`docs/plan.md` §12).
-2. **El nombre** — en curso («lo primero es encontrar un nombre»). Seis
-   vueltas en `docs/nombre.md`: 4 dic, Probo, con Certo y Torka; 11 dic,
+2. El nombre — hecho el 11 dic: **Motorigen** («Motorigen me gusta… suena a
+   original»), con su frase, «Original desde su origen.», y lo que sigue: los
+   dominios, las redes y el abogado (`docs/nombre.md`, «El elegido»). Seis
+   vueltas antes, en el mismo archivo: 4 dic, Probo, con Certo y Torka; 11 dic,
    siete más, con Impronta recomendada, de las que marcó Impronta, Franca y
    Torka; el mismo 11 dic, con el .com sí o sí y al estilo Lanzapps,
    Miramotor recomendada («Mira tu motor»), que le gustó; y, también en
@@ -60,7 +64,8 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    normal, el diésel sí y «un nombre muy creativo»: **Motorigen** (motor y
    origen), con Franca Diesel e Importamotor de respaldo. Con el buscador de
    seriales (`docs/buscador-de-seriales.md`).
-3. El logo.
+3. **El logo** — en curso: la dirección, **la placa de origen**, en
+   `docs/logo.md`, espera al dueño.
 4. El manual de marca.
 5. La página web.
 6. El CRM.
@@ -128,8 +133,11 @@ etapa de la página web.
 
 - `docs/plan.md` — el plan, versión 1.2.
 - `docs/decisiones.md` — lo decidido, con lo que falta preguntar arriba.
-- `docs/nombre.md` — la etapa 2: la plataforma de marca, la propuesta del
-  nombre y cómo se revisaron los dominios, para repetirlo.
+- `docs/nombre.md` — la etapa 2: el nombre elegido, Motorigen, lo que dice y
+  su frase, lo que sigue con él, la plataforma de marca, las seis vueltas y
+  cómo se revisaron los dominios, para repetirlo.
+- `docs/logo.md` — la etapa 3: la dirección del logo, lo que se descartó y
+  por qué, y lo que sigue.
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
   serial de cada marca, de dónde sale cada dato y qué se puede montar.
 - `README.md` — la portada del repositorio en GitHub.

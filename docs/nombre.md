@@ -1,6 +1,7 @@
 # El nombre.
 
-Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
+Etapa 2 del plan (`docs/plan.md` §3). **Elegido el 11 dic 2026: Motorigen.**
+Falta que un abogado de marcas confirme que se puede registrar (§9).
 
 - **Primera vuelta, 4 dic 2026:** Probo, recomendado, y Certo y Torka de
   respaldo (§5 a §7).
@@ -30,11 +31,116 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
 - **Sexta vuelta, 11 dic 2026:** el .com al precio normal, el diésel sí
   («mejor un solo nicho»), una palabra de la importación y «un nombre muy
   creativo» con las palabras ya probadas. La recomendada es **Motorigen**
-  —motor y origen—, con Franca Diesel e Importamotor de respaldo (la sección
-  de abajo).
+  —motor y origen—, con Franca Diesel e Importamotor de respaldo («La sexta
+  vuelta»).
+- **El elegido, 11 dic 2026: Motorigen.** «Motorigen me gusta… me gusta por
+  que suena a original» (la sección de abajo).
 
-Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
-dice cuál quedó.
+Sus palabras están en `docs/decisiones.md`; lo que dice el nombre, la frase y
+lo que sigue, en «El elegido», aquí abajo.
+
+---
+
+## El elegido: Motorigen.
+
+El 11 dic 2026 el dueño eligió la recomendada de la sexta vuelta
+(`docs/decisiones.md`):
+
+> «Motorigen me gusta, ahora pensemos bien, lo que constinua y pasamos al
+> logo. me gusta por que suena a original y eso tambien es verdad no son
+> replicas son originales, desde su origen y motores, de hay saca algo muy
+> creativo y seguimos con el logo»
+>
+> «ademas en ingles de origin y original suena parecido tambien puede leerse
+> motor y gen y suena a generacion y los motores tiensn sus generaciones, hay
+> mucho que crear eso si guarda todo esto en donde estabas guardando»
+
+### Lo que dice el nombre: una palabra, tres lecturas.
+
+Las vio el dueño, y las tres son verdad:
+
+1. **Motor y origen.** De dónde viene cada motor: lo que dicen el buscador, la
+   hoja de vida y la placa. Y «origen» es palabra de la importación: país de
+   origen, certificado de origen.
+2. **Motor y original.** «suena a original y eso tambien es verdad no son
+   replicas son originales, desde su origen». En inglés pasa igual: *origin* y
+   *original* suenan parecido, así que la idea le sirve también a la empresa
+   de EE. UU. Y origen, original y, en inglés, *origin* empiezan por la misma
+   O: el logo la usa (`docs/logo.md`).
+3. **Motor y gen.** También se lee «motor-i-gen», y la «i» del medio suena
+   como «y»: motor y gen. «Gen» suena a generación, y los motores tienen sus
+   generaciones, como dijo el dueño. El gremio habla así: a los Cummins de las
+   camionetas Ram los nombra por generación —primera, segunda, tercera…—,
+   aunque no todas las fuentes las cuentan igual (Fuentes). Y un gen es lo que
+   se hereda: el serial es como el ADN de cada motor.
+
+**Y en otros idiomas, nada malo:** en sueco y en danés, «igen» quiere decir
+«otra vez», y en húngaro, «sí». Lo de la calle en Panamá, Costa Rica,
+Nicaragua y Venezuela lo confirma alguien de allá (§9).
+
+### La frase.
+
+**«Original desde su origen.»**
+
+- Junta dos palabras de la misma raíz, original y origen, como el nombre junta
+  motor y origen, y dice lo que dijo el dueño: no son réplicas.
+- Se dice fácil y suena: o-ri-gi-NAL des-de su o-RI-gen.
+- No encontré a nadie que la use como lema (búsqueda del 11 dic 2026).
+- «Sepa de dónde viene su motor.» se queda para el buscador
+  (`docs/buscador-de-seriales.md` §5).
+
+**Lo que hay que saber:**
+
+- **«Original» se prueba motor por motor**, con su serial, la foto de su placa
+  y su hoja de vida. Y depende de una pregunta abierta: si siguen los
+  remanufacturados (`docs/plan.md` §12). Un motor reconstruido con piezas que
+  no son de fábrica no se puede llamar original.
+- **En Colombia, una frase así se registra como «lema comercial»**, siempre
+  unida a una marca (Decisión 486, arts. 175 y 176). Lo confirma el abogado
+  (§9).
+- **En inglés** se define en el manual (etapa 4): *origin* y *original*
+  comparten la raíz, y la frase se puede decir casi igual.
+
+### Lo que se puede crear después.
+
+Ideas para el manual, la página y la publicidad; todavía no son propuestas (el
+dueño: «hay mucho que crear»):
+
+- **El buscador**: «Si es original, tiene origen. Escriba el serial.»
+- **La placa de cada motor, la placa de origen**: el serial, el modelo, de
+  dónde viene, el año cuando se sabe y el QR que abre su hoja de vida
+  (`docs/plan.md` §1).
+- **La palabra partida de dos maneras**, una por pieza: MOTOR·ORIGEN, para
+  contar de dónde viene cada motor, y MOTOR·I·GEN, para contar su
+  generación.
+- **Una línea para las generaciones**: «Cada generación, con su origen.»
+- **Con una condición**: la generación se dice solo cuando se sabe, como el
+  año (`docs/buscador-de-seriales.md` §1).
+
+### Lo que sigue con el nombre.
+
+1. **Registrar hoy los dominios, al precio normal.** Revisados otra vez el 11
+   dic, al elegirlo, y libres: motorigen.com, el principal; motororigen.com y
+   motoorigen.com, para que lleven al mismo sitio a quien lo escriba así; y
+   motorigen.co y motorigen.com.co, para Colombia. Si quiere, también
+   motorigen.us (pide presencia en EE. UU., y la empresa de allá la tiene),
+   motorigen.lat y motorigen.com.mx. Corre prisa: el repositorio es público y
+   el nombre ya está escrito aquí.
+2. **Apartar el nombre en las redes**: @motorigen en Instagram, Facebook,
+   TikTok, YouTube y LinkedIn, y el nombre en WhatsApp Business. Desde aquí no
+   se puede revisar (§9). Si una ya tiene dueño, se elige una sola variante
+   para todas.
+3. **El abogado de marcas** (§9): busca y radica en Colombia (la SIC) y en EE.
+   UU. (la USPTO). Lo usual es radicar primero el nombre solo —la marca
+   «nominativa», solo la palabra— y el logo cuando esté aprobado; y, si
+   quiere, la frase como lema comercial. Lo decide el abogado. Corre en
+   paralelo con el logo, antes de publicar nada.
+4. **Lo que tarda**, que ya se puede empezar porque hay nombre
+   (`docs/plan.md` §10): el D-U-N-S, la verificación del negocio en Meta para
+   WhatsApp y la cuenta de la pasarela de pagos.
+5. **Si quiere, la prueba con el gremio** (§9): decirles el nombre a cinco
+   mecánicos en una nota de voz y, al día siguiente, preguntarles si se
+   acuerdan.
 
 ---
 
@@ -120,7 +226,9 @@ vi de dónde venía.» «Pídalo en Motorigen.»
 - **Tiene cuatro sílabas**, como Miramotor.
 - **No dice diésel.** Va en la frase de al lado, y así el nombre no se queda
   corto si un día entran los de gasolina.
-- **En inglés se entiende a medias**: *origin* se parece a «origen».
+- **En inglés se entiende a medias**: *origin* se parece a «origen». El
+  dueño, al elegirla, vio más: *origin* y *original* también suenan parecido
+  («El elegido»).
 - **Alguno escribirá «Motororigen»:** por eso se registra también ese.
 
 ### Las de respaldo.
@@ -973,6 +1081,9 @@ registrado):
 | motorigin.com, dieselect.com, dieselo.com, motorecord.com, motorvida.com, veradiesel.com, dieselia.com, rediesel.com | Ocupados |
 | mdi.com, imd.com, imdi.com, dimo.com, modi.com, impo.com, dimot.com, diemo.com | Ocupados |
 
+**Al elegirlo, 11 dic**: los ocho de Motorigen, revisados otra vez, siguen
+libres.
+
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas
 automáticas. Lo hace el abogado (§9).
@@ -1051,3 +1162,15 @@ automáticas. Lo hace el abogado (§9).
 - Lo que no se puede registrar como marca:
   [Decisión 486 de la Comunidad Andina, art. 135](https://www.comunidadandina.org/StaticFiles/DocOf/DEC486.pdf)
   y [15 U.S.C. §1052 (Cornell LII)](https://www.law.cornell.edu/uscode/text/15/1052).
+
+**El elegido**, consultadas el 11 dic 2026:
+
+- Las generaciones de los Cummins de las Ram:
+  [Dodge-Cummins FAQ (Diesel Hub)](https://www.dieselhub.com/cummins/cummins-faq.html),
+  [«What You NEED to Know About All Generations of Dodge Cummins» (Diesel Army)](https://www.dieselarmy.com/?p=229586)
+  y [«The evolution of the Ram Cummins powered pickups» (Hot Shot Secret)](https://www.hotshotsecret.com/the-evolution-of-the-ram-cummins-powered-pickups/).
+- El lema comercial:
+  [Decisión 486 de la Comunidad Andina, arts. 175 a 179](https://www.comunidadandina.org/StaticFiles/DocOf/DEC486.pdf).
+- «Original desde su origen»: una búsqueda en internet de la frase exacta, sin
+  ningún resultado que la use.
+- Los dominios: el RDAP de Verisign y el DNS de Google (§10).
