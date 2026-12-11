@@ -104,9 +104,9 @@ conviene traer.
 
 ## 5 · Por qué le sirve al nombre.
 
-Con el buscador, **Miramotor** deja de ser solo una promesa y se vuelve lo que
-la gente hace en la página: «Mire su motor: escriba el serial»
-(`docs/nombre.md` §0a).
+Con el buscador, **Mira Motors** (o Miramotor) deja de ser solo una promesa
+y se vuelve lo que la gente hace en la página: «Mire su motor: escriba el
+serial» (`docs/nombre.md`, «Con todo el contexto», y §0a).
 
 ---
 

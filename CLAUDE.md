@@ -19,8 +19,10 @@ nada todo lo vamos a empezar a construir»). El nombre de verdad es la etapa 2.
 
 Trae motores diésel importados de Estados Unidos, Europa y China —sobre todo
 Cummins de camión, también otras referencias como los de los NKR y NPR—, y
-vende también partes de motor, cajas y diferenciales, en Colombia y en
-Latinoamérica (Panamá, Costa Rica, Nicaragua, Venezuela…). **El foco son los
+vende también partes de motor, cajas y diferenciales cuando los hay, en
+Colombia, en Latinoamérica (Panamá, Costa Rica, Nicaragua, Venezuela…) y
+también en EE. UU. Todo es usado; por ahora, diésel, y más adelante pueden
+entrar repuestos de gasolina (11 dic). **El foco son los
 talleres y los mecánicos**, que ya tienen el contacto con el cliente y su
 confianza y compran con precio especial; el camionero también puede usar la
 plataforma, pero no es el foco. No son distribuidores autorizados de ninguna
@@ -51,7 +53,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    siete más, con Impronta recomendada, de las que marcó Impronta, Franca y
    Torka; el mismo 11 dic, con el .com sí o sí y al estilo Lanzapps,
    Miramotor recomendada («Mira tu motor»), que le gustó; y, también en
-   inglés, Miramotor con su versión Mira Motors. Con el buscador de seriales
+   inglés, Miramotor con su versión Mira Motors. Después pidió pensarlo con
+   todo el contexto (EE. UU., los repuestos, la gasolina después, todo usado
+   y el buscador): **Mira Motors**, escrito Miramotors, si se compra
+   miramotors.com; si no, Miramotor. Con el buscador de seriales
    (`docs/buscador-de-seriales.md`).
 3. El logo.
 4. El manual de marca.

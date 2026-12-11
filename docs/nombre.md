@@ -17,9 +17,135 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
 - **Cuarta vuelta, 11 dic 2026:** el dueño abrió la puerta al inglés. Casi
   todo lo corto ya tiene dueño; la recomendación sigue siendo **Miramotor**,
   con su versión en inglés, **Mira Motors** (§0).
+- **Con todo el contexto, 11 dic 2026:** el dueño pidió parar y pensar el
+  nombre simple con todo lo que ya se sabe: también compran en EE. UU., se
+  venden repuestos cuando los hay, hoy es diésel y mañana gasolina, todo es
+  usado, y el buscador por VIN o por serial. La respuesta: **Mira Motors**,
+  escrito Miramotors, si se compra miramotors.com; si no, **Miramotor**, con
+  su .com libre (la sección de abajo).
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
+
+---
+
+## Con todo el contexto: el nombre simple.
+
+El 11 dic, antes de seguir, el dueño pidió parar y pensar el nombre con todo
+lo que ya se sabe (`docs/decisiones.md`):
+
+> «para un momento antes de continuar, con el nombre piensa en que tambien
+> compran en eeuu y aparte tambien se venden repuestos, si lo necesitan, y lo
+> tenemos disponible por ahora solo hay diesel pero se puede meter repuestos
+> para vehiculos de gasolina mas adelante, tambien tener en cuenta que son
+> usados todos, con todo esto y el buscador por vin o por serial. analiza
+> mejor el nombre simple que necesitamos, ya tienes un contexto mas grande de
+> todo»
+
+### Lo que el nombre tiene que cargar.
+
+| Lo que se sabe | Lo que le pide al nombre |
+|---|---|
+| También compran en EE. UU. | Que allá se diga y se escriba igual que en Colombia. |
+| Se venden repuestos, cuando los hay. | Que no se quede en «un motor». |
+| Hoy es diésel; mañana, también gasolina. | Que no diga diésel ni ninguna marca. |
+| Todo es usado. | Que prometa ver cómo está cada cosa, no que esté nueva ni perfecta. |
+| El buscador, por VIN o por serial. | Que diga lo que hace el buscador: mirar antes de comprar. |
+
+Y lo de antes: fácil de pronunciar y de recordar, una sola palabra al estilo
+Lanzapps, con su .com, y puede ser en inglés (§2 y `docs/plan.md` §3).
+
+Simple, aquí, quiere decir **dos palabras que todos conocen, cada una con un
+solo trabajo**: una dice qué prometemos; la otra, de qué ramo somos.
+
+### La respuesta: Mira Motors.
+
+- **«Mira» es la promesa, y es el buscador.** Lo usado se compra mirando, y
+  «Mira» invita justo a eso: a escribir el VIN o el serial y ver el año y la
+  potencia, y a ver el video, las fotos y las marquitas de cada motor antes de
+  pagarlo. No promete que esté bueno: promete que se ve como es, que es lo
+  único honrado que se puede prometer de lo usado (§2). Es corta, y en EE. UU.
+  la entiende cualquier mecánico que hable español; para el que habla solo
+  inglés, «Mira» es un nombre propio, y suena bien.
+- **«Motors» es el ramo, y le cabe todo.** En inglés y en plural ya no es
+  «un motor»: es la palabra con que se llaman los negocios de vehículos en
+  EE. UU., de General Motors al concesionario del barrio, y en Latinoamérica
+  se lee igual. Le caben los motores, los repuestos, las cajas, los
+  diferenciales y, después, lo de gasolina. Y es lo que dijo el dueño del
+  inglés: «el latino ama y respeta lo americano».
+
+**Se arma como Lanzapps:** un verbo en español y una palabra en inglés en
+plural, pegados. Lanza + apps; mira + motors. Se escribe junto,
+**Miramotors**, como lanzapps, y se dice en dos: «Mira Motors». Lo abre la
+misma frase de la tercera vuelta, «Mira tu motor» o, de usted, «Mire su
+motor» (§0a).
+
+**Por qué ahora gana el plural.** Miramotor, en singular, dice «un motor», en
+español. Mira Motors dice «el ramo», en inglés: con los repuestos, la gasolina
+y los clientes de EE. UU., carga más con una letra más.
+
+**Cómo suena en boca del gremio:** «Lo saqué de Mira Motors: metí el serial y
+vi el año antes de pagarlo.» «Pregúntele a Mira Motors, que a veces también
+tienen la caja.»
+
+### El .com: lo único que falta decidir.
+
+- **miramotors.com tiene dueño.** Está registrado desde febrero de 2011, y la
+  dirección lleva a HugeDomains, una tienda de dominios que lo vende. El precio
+  está en su página (hugedomains.com, buscando «miramotors.com»); desde aquí no
+  se deja leer.
+- **miramotor.com, en singular, está libre hoy** (revisado otra vez el 11 dic).
+  Conviene registrarlo ya, pase lo que pase: si se compra el plural, el
+  singular lleva a él; si no, es el nombre. Nada impide que otro lo tome
+  mientras se decide: verimotor.com lo registró alguien en octubre de 2025.
+
+Con eso, dos caminos:
+
+1. **Mira Motors, comprando miramotors.com.** El recomendado, si el precio le
+   cuadra al dueño.
+2. **Miramotor, con miramotor.com, que está libre.** El mismo nombre en
+   singular; el plural se puede comprar después, si sigue en venta.
+
+### Lo que hay que saber, dicho igual de claro.
+
+- **«Mira» no es solo nuestra.** En vehículos ya están HORIBA MIRA, en el
+  Reino Unido, que hace ingeniería y pruebas de vehículos desde 1946, y el
+  Mira de Daihatsu, un carro pequeño, desde 1980 (§0a). Y en EE. UU. hay
+  concesionarios pequeños de carros usados con «Mira» en el nombre: Mira Auto
+  Sales, en Ohio y en Carolina del Norte, y uno en Ontario, California, al que
+  sus clientes llamaban «Mira Motors» en reseñas de 2016 (hoy aparece como
+  Vista Motors). De lo que encontré, ninguno vende motores ni repuestos, pero
+  venden vehículos: el abogado de marcas tiene que confirmar que Mira Motors
+  se puede registrar en EE. UU. y en Colombia antes del logo (§9).
+- **Tiene cuatro sílabas**, el doble que Lanzapps. Las aguanta porque son dos
+  palabras conocidas.
+- **En inglés, alguno dirá «Maira».** Se corrige solo, oyéndolo en los videos
+  y en las notas de voz.
+- **«Mira» es de tú, y la marca habla de usted.** La frase puede ser «Mire su
+  motor»; se define en el manual.
+
+### Si no se compra el .com, o el abogado dice que no.
+
+Las que siguen, con su .com libre (revisado el 11 dic):
+
+- **Francamotors** — «franca», honrada y sin rodeos. Promete la honradez,
+  pero no dice el buscador.
+- **Verimotors** — de verificado: dice el buscador, pero en inglés se lee
+  *very* (muy), y alguien registró verimotor.com en 2025.
+- **Improntamotors** — la huella de cada motor, pero son cinco sílabas.
+
+### Lo que no sirve con todo el contexto.
+
+- **Compramotores**: describe, y lo que describe es difícil de registrar como
+  marca; en EE. UU. no se entiende, y deja fuera los repuestos.
+- **Pidemotor y Motorigen**: en español y en singular, dicen «un motor».
+- **Lo que diga «USA» o «import»**: los motores también vienen de Europa y de
+  China, y un lugar es difícil de registrar como marca.
+- **Lo que suene a Carfax**, como Motorfax: el buscador es esa misma idea
+  —Carfax es, en EE. UU., donde se mira el historial de un carro usado por su
+  VIN—, pero un nombre que se le parece se puede ver como copia.
+- **Lo que empiece por *seen*** («visto», en inglés): en español se lee
+  «sin».
 
 ---
 
@@ -543,9 +669,10 @@ torkadiesel.co y torka.lat.
    que el abogado confirma: la 12 (motores, cajas y diferenciales de
    vehículos), la 7 (partes de motor, y motores que no son de vehículos), la
    35 (la venta y la tienda en línea) y la 37 (la instalación y la
-   reparación). Con Miramotor, lo primero es «Mira» en la clase 12, por
-   HORIBA MIRA y el Mira de Daihatsu (§0a). Lo de aquí es una búsqueda en
-   internet: no reemplaza la suya.
+   reparación). Con Mira Motors o Miramotor, lo primero es «Mira» en la
+   clase 12, por HORIBA MIRA y el Mira de Daihatsu (§0a), y en EE. UU., por
+   los concesionarios de carros usados que la llevan («Con todo el
+   contexto»). Lo de aquí es una búsqueda en internet: no reemplaza la suya.
 2. **Los dominios, al comprarlos.** «Libre» es lo que contestó el DNS el día
    de la revisión (§10); se confirma en el registrador. Si el corto está
    ocupado y sin uso, como probo.co, se puede averiguar si lo venden.
@@ -675,6 +802,15 @@ torkadiesel.co y torka.lat.
 | motortrust.com, trustmotor.com, motorproof.com, gomotor.com, motorbase.com, motorindex.com, motorpedia.com, motorfile.com, motorpass.com, motortag.com, motorlens.com, motorscan.com, scanmotor.com | Ocupados |
 | okmotor.com, idmotor.com, motorvin.com, vinmotor.com, motorvault.com, motorsure.com, suremotor.com, honestmotor.com, honestmotors.com, legitmotor.com, veritor.com, vermotor.com, seemotor.com, lookmotor.com, motorvia.com | Ocupados |
 
+**Con todo el contexto, 11 dic** (los .com, revisados otra vez):
+
+| Dominio | Estado |
+|---|---|
+| miramotor.com, miramotores.com, miratumotor.com | Libres |
+| miramotors.com | Ocupado: registrado en NameBright el 6 feb 2011 (vence en 2028); la dirección lleva a la página de venta de HugeDomains |
+| francamotors.com, improntamotors.com, torkamotors.com, verimotors.com, vermotors.com, netomotors.com, probomotors.com, ojomotors.com, sellomotors.com | Libres |
+| verimotor.com, claramotors.com, veromotors.com, lupamotors.com, vistamotors.com | Ocupados |
+
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas
 automáticas. Lo hace el abogado (§9).
@@ -722,3 +858,18 @@ automáticas. Lo hace el abogado (§9).
 - miramotors.com en venta: [HugeDomains](https://www.hugedomains.com/domain_profile.cfm?d=miramotors.com).
 - Miramotor, Mira Motors, Pidemotor, Motorigen y Cambiamotor: búsquedas en
   internet, sin ningún negocio con esos nombres.
+
+**Con todo el contexto**, consultadas el 11 dic 2026:
+
+- Los concesionarios con «Mira» en EE. UU.:
+  [Mira Auto Sales, West Chester, Ohio (DealerRater)](https://www.dealerrater.com/dealer/Mira-Auto-Sales-review-73337),
+  [Mira Auto Sales North, Vandalia, Ohio (Kelley Blue Book)](https://www.kbb.com/dealers/vandalia-oh/72546129/mira-auto-sales-north),
+  [Mira Auto Sales, Raleigh, Carolina del Norte (Kelley Blue Book)](https://www.kbb.com/dealers/raleigh-nc/65996063/mira-auto-sales)
+  y las reseñas de 2016 que dicen «Mira Motors», en la página de
+  [Vista Motors, Ontario, California (cars.com)](https://www.cars.com/dealers/2391496/vista-motors/reviews/?page=7).
+- Con nombre parecido, en el Reino Unido (What Car?):
+  [Miri Motors](https://www.whatcar.com/used-cars/dealer/D-80447f51?page=94),
+  [MiB Motors](https://www.whatcar.com/used-cars/dealer/618350?page=144) y
+  [Mirador Motors](https://www.whatcar.com/used-cars/dealer/610710?page=23).
+- miramotors.com: el RDAP de Verisign (NameBright, desde el 6 feb 2011) y su
+  dirección, que lleva a [HugeDomains](https://www.hugedomains.com/domain_profile.cfm?d=miramotors.com).

@@ -26,7 +26,10 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   («Mira tu motor») recomendada. El mismo día: «me gusta miramor», y nombró
   también Motorigen y Compramotores (abajo). Después abrió la puerta al
   inglés: cuarta vuelta, con Miramotor y su versión en inglés, Mira Motors.
-  Cuando decida, un abogado de marcas confirma que se puede registrar, antes
+  Antes de seguir, pidió parar y pensar el nombre simple con todo el
+  contexto (abajo): **Mira Motors**, escrito Miramotors, si se compra
+  miramotors.com, que está en venta; si no, **Miramotor**, con su .com libre
+  (`docs/nombre.md`, «Con todo el contexto»). Cuando decida, un abogado de marcas confirma que se puede registrar, antes
   del logo.
 - **El buscador de seriales**, idea suya del 11 dic (abajo): que con el
   serial se vea el año del motor, y guardar lo público o hacer un puente a
@@ -35,8 +38,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   `docs/buscador-de-seriales.md`.
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
-  viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`
-  §12).
+  viejo como parte de pago, cómo llegan hoy los clientes y si siguen los
+  remanufacturados: el 4 dic marcó «Remanufacturado» como un estado de los
+  motores, y el 11 dic dijo «son usados todos» (`docs/plan.md` §12).
 - **El repositorio, privado.** Eligió hacerlo privado y después dijo que lo
   cambia él (abajo, 4 dic). Se hace en GitHub: Settings → General → Change
   repository visibility. La sesión no puede.
@@ -248,3 +252,33 @@ lee bien es super obsoleta, con algo tan importante».
 Afecta a: el nombre, que puede ser en inglés (cuarta vuelta,
 `docs/nombre.md` §0), y el buscador: qué se puede guardar y qué puente se
 puede hacer, fuente por fuente (`docs/buscador-de-seriales.md` §6).
+
+---
+
+## 11 dic 2026 · «Para un momento»: EE. UU., los repuestos, todo usado y el nombre simple
+
+**Lo que dijo** después de leer lo del puente a las bases de las marcas y la
+cuarta vuelta. Volvió a mandar los mensajes de arriba, con las mismas
+palabras, y añadió:
+
+> «para un momento antes de continuar, con el nombre piensa en que tambien
+> compran en eeuu y aparte tambien se venden repuestos, si lo necesitan, y lo
+> tenemos disponible por ahora solo hay diesel pero se puede meter repuestos
+> para vehiculos de gasolina mas adelante, tambien tener en cuenta que son
+> usados todos, con todo esto y el buscador por vin o por serial. analiza
+> mejor el nombre simple que necesitamos, ya tienes un contexto mas grande de
+> todo»
+
+**Lo que queda dicho del negocio** (`docs/plan.md` §0):
+
+- También les compran en EE. UU.
+- Los repuestos se venden si el cliente los necesita y los hay.
+- Por ahora todo es diésel; más adelante pueden entrar repuestos de vehículos
+  de gasolina.
+- Todo es usado. El 4 dic había marcado «Remanufacturado» como un estado de
+  los motores: si siguen, se le pregunta en su etapa (`docs/plan.md` §12).
+
+Afecta a: el nombre, pensado otra vez con todo (`docs/nombre.md`, «Con todo
+el contexto»): **Mira Motors**, escrito Miramotors, si se compra
+miramotors.com; si no, Miramotor. Y a la vara del nombre (`docs/plan.md`
+§3).

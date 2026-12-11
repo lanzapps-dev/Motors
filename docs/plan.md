@@ -13,7 +13,10 @@ etapa 2 (el dueño: «lo primero es encontrar un nombre»).
 - Traen motores diésel importados de Estados Unidos, Europa y China: sobre
   todo Cummins de camión y también otras referencias, como los de los NKR y
   NPR. Venden también partes de motor, cajas y diferenciales, y después otras
-  cosas.
+  cosas. Los repuestos se venden si el cliente los necesita y los hay; por
+  ahora todo es diésel, y más adelante pueden entrar repuestos de vehículos
+  de gasolina. Todo es usado (11 dic: «son usados todos»; si siguen los
+  remanufacturados, §12).
 - Cada motor llega distinto —encendido, sin encender o que no gira; completo
   o incompleto; usado o remanufacturado— y no todos tienen garantía: cada uno
   debe decir en qué estado está.
@@ -27,7 +30,8 @@ etapa 2 (el dueño: «lo primero es encontrar un nombre»).
 - No son distribuidores autorizados de ninguna marca. Tienen empresa en
   Colombia y en EE. UU.
 - Empiezan en Colombia y van a Latinoamérica: Panamá, Costa Rica, Nicaragua,
-  Venezuela y a donde se pueda llevar.
+  Venezuela y a donde se pueda llevar. También les compran en EE. UU. (11
+  dic).
 - Es un negocio de confianza que se mueve por el voz a voz del gremio, y esa
   confianza hay que ganársela.
 - Quieren que el cliente se registre, pague en línea y después vea la
@@ -196,7 +200,10 @@ más en tres direcciones, con **Impronta** recomendada; de ahí marcó Impronta,
 Franca y Torka. Tercera vuelta (11 dic, con la vara nueva de abajo): una sola
 palabra al estilo Lanzapps, con **Miramotor** recomendada. Cuarta vuelta (11
 dic: «puede tambien ser un nombre en ingles»): sigue Miramotor, con su
-versión en inglés, Mira Motors. Espera la decisión del dueño.
+versión en inglés, Mira Motors. Con todo el contexto (11 dic: «analiza mejor
+el nombre simple que necesitamos»): **Mira Motors**, escrito Miramotors, si
+se compra miramotors.com, que está en venta; si no, Miramotor, con su .com
+libre. Espera la decisión del dueño.
 
 **Lo que debe tener:**
 
@@ -218,6 +225,9 @@ versión en inglés, Mira Motors. Espera la decisión del dueño.
   puede llevar «motor» («puede ser algo con la palabra motor»). Lo que no
   puede es amarrar el negocio al diésel: «si me piden luego uno para una
   toyota lo traigo».
+- **Que le quepa a todo el negocio** (11 dic): también compran en EE. UU.,
+  se venden repuestos cuando los hay, hoy es diésel y mañana también
+  gasolina, todo es usado y está el buscador por VIN o por serial.
 - **Que prometa «con ellos no quedo mal»**, lo primero que debe pensar el
   mecánico (4 dic, la recomendada).
 - **Con el filo del gremio.** Los mecánicos llaman a cada motor por su
@@ -384,7 +394,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
-| 2 | El nombre | Elegirlo (`docs/nombre.md`): Miramotor, recomendada, o su versión en inglés, Mira Motors; o uno de las otras vueltas. |
+| 2 | El nombre | Elegirlo (`docs/nombre.md`): Mira Motors, recomendada, si se compra miramotors.com, o Miramotor, con su .com libre; o uno de las otras vueltas. |
 | 3 | El logo | Aprobarlo. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
@@ -453,6 +463,9 @@ dicen al motor en el gremio y qué debe pensar el mecánico al ver la marca.
 - Si reciben el motor viejo como parte de pago (la página y el CRM).
 - Cómo llegan hoy los clientes (el mercadeo).
 - Una marca, de cualquier rubro, que el dueño admire por cómo se ve (el logo).
+- Si siguen los remanufacturados: el 4 dic marcó «Remanufacturado» como un
+  estado y el 11 dic dijo «son usados todos» (las marquitas y la hoja de
+  vida).
 
 ---
 
