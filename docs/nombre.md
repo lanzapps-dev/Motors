@@ -12,7 +12,8 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
 - **Tercera vuelta, 11 dic 2026:** el dueño cambió la vara: el .com sí o sí,
   que no amarre el negocio al diésel, que puede llevar «motor» y, mejor, una
   sola palabra que lo diga todo, como Lanzapps. La recomendada es
-  **Miramotor**, «Mira tu motor» (§0).
+  **Miramotor**, «Mira tu motor» (§0). El dueño, el mismo día: «me gusta
+  miramor», y propuso un buscador de seriales (`docs/buscador-de-seriales.md`).
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
@@ -90,6 +91,21 @@ cada motor.»
 - **La frase va de tú, y los textos de usted** (la voz, `docs/plan.md` §5).
   La firma puede quedarse en «Mira tu motor», como «lanza tu app», o pasar a
   «Mire su motor». Se define en el manual.
+
+### Con el buscador de seriales, todavía más.
+
+El 11 dic el dueño dijo «me gusta miramor» y propuso un buscador de seriales
+(`docs/buscador-de-seriales.md`). Con él, el nombre se vuelve lo que la gente
+hace en la página: **«Mire su motor: escriba el serial.»** Y nombró otros dos:
+
+- **Motorigen** (lo escribió «motoorigen»): el buscador también dice el
+  origen de un motor, pero se entiende peor que Miramotor. motorigen.com y
+  motoorigen.com, libres.
+- **Compramotores**: compramotores.com está libre, y no encontré negocios que
+  se llamen así. Pero dice comprar, no revisar ni confianza; tiene cinco
+  sílabas; y dice tal cual lo que se vende, y las oficinas de marcas suelen
+  negar el registro de un nombre que solo describe el producto.
+  compramotor.com, en singular, está ocupado.
 
 ### Las otras dos.
 
@@ -592,6 +608,15 @@ torkadiesel.co y torka.lat.
 | netomotor.com, probomotor.com, improntamotor.com, firmotor.com | Libres |
 | tumotor.com, mimotor.com, sumotor.com, buscamotor.com, buscamotores.com, motoreal.com, motorka.com, motorden.com, remotor.com | Ocupados |
 | motoria.com, primotor.com, motoruta.com, certimotor.com, vemotor.com, animotor.com, motoriginal.com, motorclaro.com, motorlegal.com, fielmotor.com | Ocupados |
+
+**Lo que nombró el dueño y el buscador, 11 dic:**
+
+| Dominio | Estado |
+|---|---|
+| compramotores.com, motoorigen.com | Libres |
+| compramotor.com | Ocupado |
+| serialmotor.com, motorserial.com, seriemotor.com, checamotor.com | Libres |
+| consultamotor.com, lupamotor.com | Ocupados |
 
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas

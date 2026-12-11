@@ -7,4 +7,5 @@ Latinoamérica. Se construye desde cero.
 - **El plan**: [`docs/plan.md`](docs/plan.md)
 - **Lo decidido**: [`docs/decisiones.md`](docs/decisiones.md)
 - **El nombre, en propuesta**: [`docs/nombre.md`](docs/nombre.md)
+- **El buscador de seriales, en propuesta**: [`docs/buscador-de-seriales.md`](docs/buscador-de-seriales.md)
 - **La guía para las sesiones de Claude Code**: [`CLAUDE.md`](CLAUDE.md)

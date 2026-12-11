@@ -23,8 +23,12 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   direcciones, con **Impronta** recomendada. **Lista corta, el mismo 11 dic:
   Impronta, Franca y Torka** (abajo). Después pidió el .com sí o sí y una
   sola palabra al estilo Lanzapps (abajo): tercera vuelta, con **Miramotor**
-  («Mira tu motor») recomendada. Cuando decida, un abogado de marcas confirma
-  que se puede registrar, antes del logo.
+  («Mira tu motor») recomendada. El mismo día: «me gusta miramor», y nombró
+  también Motorigen y Compramotores (abajo). Cuando decida, un abogado de
+  marcas confirma que se puede registrar, antes del logo.
+- **El buscador de seriales**, idea suya del 11 dic (abajo): que con el
+  serial se vea el año del motor. La propuesta, con lo que dice el número de
+  cada marca y lo que no se puede, está en `docs/buscador-de-seriales.md`.
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`
@@ -195,3 +199,23 @@ y «La prueba primero»); escribió, en cuatro mensajes seguidos:
 Afecta a: la tercera vuelta del nombre (`docs/nombre.md` §0), con
 **Miramotor** («Mira tu motor») recomendada, y Pidemotor y Motorigen; y, de su
 lista corta, Impronta Motors.
+
+---
+
+## 11 dic 2026 · «Me gusta miramor», y el buscador de seriales
+
+**Lo que dijo** después de leer la tercera vuelta. Volvió a mandar, con las
+mismas palabras, los mensajes de arriba («aun no se el nombre, piensa mas
+opciones» y los cuatro del .com), y añadió:
+
+> «me gusta miramor, pero tu crees que podemos montar un buscador de seriales,
+> donde puedan los clientes ver con el serial el año del motor? asi podemos
+> ganarnos el publico, motoorigen o compramotores, pero con la herramienta de
+> poder revisar ganariamos, piensalo bien ya hay programas por marcas, seria
+> buscar esas bases de datos solo para dar informacion de consultas»
+
+«miramor» se entiende como Miramotor, y «motoorigen» como Motorigen.
+
+Afecta a: el nombre, que todavía no decide (`docs/nombre.md` §0), y el plan:
+el buscador de seriales, que se le propone en `docs/buscador-de-seriales.md`
+y entra a la página web (`docs/plan.md` §6).

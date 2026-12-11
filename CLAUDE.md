@@ -121,4 +121,6 @@ etapa de la página web.
 - `docs/decisiones.md` — lo decidido, con lo que falta preguntar arriba.
 - `docs/nombre.md` — la etapa 2: la plataforma de marca, la propuesta del
   nombre y cómo se revisaron los dominios, para repetirlo.
+- `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
+  serial de cada marca, de dónde sale cada dato y qué se puede montar.
 - `README.md` — la portada del repositorio en GitHub.

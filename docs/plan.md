@@ -300,6 +300,11 @@ donde la van a abrir.
 - **Los precios** los ven solo los talleres registrados (4 dic). Los demás ven
   el motor, sus marquitas y su hoja de vida, y piden el precio.
 - **La hoja de vida** de cada motor, a la que lleva su QR.
+- **El buscador de seriales, «Mira tu motor»** (idea del dueño, 11 dic): con
+  el serial del motor, el VIN del camión o la foto de su placa, lo que se
+  puede saber de ese motor —el año, cuando se sabe— y los nuestros que se le
+  parecen. Gratis, para ganarse al gremio. Qué dice el número de cada marca,
+  de dónde sale cada dato y lo que no se puede: `docs/buscador-de-seriales.md`.
 - **¿Qué camión tiene?**: marca, modelo y año, y los motores que le sirven.
 - **Talleres aliados**: el mapa, y «Hágase aliado».
 - **Cómo trabajamos**: cómo compramos, probamos y enviamos, con fotos reales; la
@@ -419,8 +424,9 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
 - **Cada país nuevo**: su aduana, su ley del consumidor y quién responde la
   garantía allá. En Venezuela, además, las sanciones de EE. UU. sobre lo que es
   de origen estadounidense y sobre los pagos.
-- **QuickServe Online de Cummins**: qué permiten sus condiciones de uso mostrar
-  en la hoja de vida.
+- **QuickServe Online de Cummins** y las bases de las demás marcas: qué
+  permiten sus condiciones de uso mostrar en la hoja de vida y en el buscador
+  de seriales (`docs/buscador-de-seriales.md` §4).
 
 ---
 
