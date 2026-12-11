@@ -20,8 +20,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   vuelta en `docs/nombre.md` (4 dic): **Probo**, recomendado, y **Certo** y
   **Torka** de respaldo. El 11 dic: «aun no se el nombre, piensa mas
   opciones». Segunda vuelta, en el mismo archivo: siete nombres nuevos en tres
-  direcciones, con **Impronta** recomendada. Cuando decida, un abogado de
-  marcas confirma que se puede registrar, antes del logo.
+  direcciones, con **Impronta** recomendada. **Lista corta, el mismo 11 dic:
+  Impronta, Franca y Torka** (abajo). Cuando decida, un abogado de marcas
+  confirma que se puede registrar, antes del logo.
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`
@@ -136,3 +137,23 @@ Afecta a: las marquitas, la garantía y los papeles (`docs/plan.md` §1); los
 talleres, su precio especial y quién ve los precios (§2 y §6); el nombre, que
 no dice «motor», suena igual en español e inglés y promete «con ellos no
 quedo mal» (§3); las dos empresas y las marcas ajenas (§11 y `CLAUDE.md` §4).
+
+---
+
+## 11 dic 2026 · El nombre: la lista corta
+
+**Lo que dijo** después de la primera vuelta (Probo, con Certo y Torka de
+respaldo): «aun no se el nombre, piensa mas opciones». Se le trajo una segunda
+vuelta, siete nombres más en tres direcciones, con Impronta recomendada
+(`docs/nombre.md`).
+
+**Sus respuestas**, en dos preguntas con opciones en las que podía marcar
+varios:
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuáles de estos te gustan para la vuelta final? (Impronta, Neto, Probo, Lupa) | «Impronta» (la recomendada) |
+| ¿Y de estos otros? (Firme, Socio, Franca, Torka) | «Franca» y «Torka» |
+
+Afecta a: la vuelta final del nombre, entre los tres que marcó: **Impronta,
+Franca y Torka** (`docs/nombre.md`).

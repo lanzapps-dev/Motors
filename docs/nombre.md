@@ -7,6 +7,8 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
 - **Segunda vuelta, 11 dic 2026:** el dueño pidió más («aun no se el nombre,
   piensa mas opciones»). Siete nombres nuevos en tres direcciones (§3); la
   recomendada de esta vuelta es **Impronta** (§4).
+- **Lista corta, 11 dic 2026:** el dueño marcó **Impronta, Franca y Torka**
+  (`docs/decisiones.md`). La vuelta final es entre esos tres.
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
