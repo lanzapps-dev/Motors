@@ -23,6 +23,10 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
   usado, y el buscador por VIN o por serial. La respuesta: **Mira Motors**,
   escrito Miramotors, si se compra miramotors.com; si no, **Miramotor**, con
   su .com libre (la sección de abajo).
+- **Lo que buscó el dueño en GoDaddy, 11 dic 2026:** ocho dominios, con sus
+  precios (§10); miramotors.com cuesta 7.295 dólares. Pidió hablar primero: el
+  cliente es el que busca para pedir sus repuestos —el camionero, el mecánico
+  o el taller—, y puede llegar a ser una app (`docs/decisiones.md`).
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
@@ -91,9 +95,8 @@ tienen la caja.»
 ### El .com: lo único que falta decidir.
 
 - **miramotors.com tiene dueño.** Está registrado desde febrero de 2011, y la
-  dirección lleva a HugeDomains, una tienda de dominios que lo vende. El precio
-  está en su página (hugedomains.com, buscando «miramotors.com»); desde aquí no
-  se deja leer.
+  dirección lleva a HugeDomains, una tienda de dominios que lo vende. Cuesta
+  **7.295 dólares**: lo vio el dueño en GoDaddy el mismo 11 dic (§10).
 - **miramotor.com, en singular, está libre hoy** (revisado otra vez el 11 dic).
   Conviene registrarlo ya, pase lo que pase: si se compra el plural, el
   singular lleva a él; si no, es el nombre. Nada impide que otro lo tome
@@ -673,6 +676,11 @@ torkadiesel.co y torka.lat.
    clase 12, por HORIBA MIRA y el Mira de Daihatsu (§0a), y en EE. UU., por
    los concesionarios de carros usados que la llevan («Con todo el
    contexto»). Lo de aquí es una búsqueda en internet: no reemplaza la suya.
+   Y un nombre que solo describe lo que se vende —UsedMotors, CompraMotores—
+   no se puede registrar: en Colombia lo impide la Decisión 486 de la
+   Comunidad Andina (art. 135, literales e, f y g) y en EE. UU. la ley de
+   marcas (15 U.S.C. §1052(e)(1)), salvo que, con años de uso, la gente lo
+   asocie solo con una empresa.
 2. **Los dominios, al comprarlos.** «Libre» es lo que contestó el DNS el día
    de la revisión (§10); se confirma en el registrador. Si el corto está
    ocupado y sin uso, como probo.co, se puede averiguar si lo venden.
@@ -811,6 +819,20 @@ torkadiesel.co y torka.lat.
 | francamotors.com, improntamotors.com, torkamotors.com, verimotors.com, vermotors.com, netomotors.com, probomotors.com, ojomotors.com, sellomotors.com | Libres |
 | verimotor.com, claramotors.com, veromotors.com, lupamotors.com, vistamotors.com | Ocupados |
 
+**Lo que buscó el dueño en GoDaddy, 11 dic** (de sus capturas; la última
+columna, del RDAP de Verisign el mismo día):
+
+| Dominio | En GoDaddy | Revisado aquí |
+|---|---|---|
+| compramotores.com | Libre: 22,99 dólares al año (el primero, a un centavo pagando tres) | Libre |
+| miramotors.com | En venta por su dueño: **7.295 dólares** | Ocupado |
+| buymotors.com | En venta: 14.999 dólares, o 648 al mes con 1.499 de entrada | Ocupado |
+| usedmotors.com | En venta: 17.000 dólares, o 779,17 al mes | Ocupado |
+| motorsused.com | En venta por su dueño: 1.488 dólares | Ocupado |
+| useddiesel.com | En venta por su dueño: 10.795 dólares | Ocupado |
+| dieselused.com | Libre, al precio normal | Libre |
+| motorstrucks.com | Libre, al precio normal | Libre |
+
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas
 automáticas. Lo hace el abogado (§9).
@@ -873,3 +895,8 @@ automáticas. Lo hace el abogado (§9).
   [Mirador Motors](https://www.whatcar.com/used-cars/dealer/610710?page=23).
 - miramotors.com: el RDAP de Verisign (NameBright, desde el 6 feb 2011) y su
   dirección, que lleva a [HugeDomains](https://www.hugedomains.com/domain_profile.cfm?d=miramotors.com).
+  Su precio y los de los demás dominios de §10: las capturas de GoDaddy que
+  mandó el dueño el 11 dic.
+- Lo que no se puede registrar como marca:
+  [Decisión 486 de la Comunidad Andina, art. 135](https://www.comunidadandina.org/StaticFiles/DocOf/DEC486.pdf)
+  y [15 U.S.C. §1052 (Cornell LII)](https://www.law.cornell.edu/uscode/text/15/1052).

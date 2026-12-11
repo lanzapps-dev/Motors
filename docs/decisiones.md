@@ -29,7 +29,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   Antes de seguir, pidió parar y pensar el nombre simple con todo el
   contexto (abajo): **Mira Motors**, escrito Miramotors, si se compra
   miramotors.com, que está en venta; si no, **Miramotor**, con su .com libre
-  (`docs/nombre.md`, «Con todo el contexto»). Cuando decida, un abogado de marcas confirma que se puede registrar, antes
+  (`docs/nombre.md`, «Con todo el contexto»). Después buscó ocho dominios
+  en GoDaddy —miramotors.com cuesta 7.295 dólares— y pidió hablar primero
+  (abajo). Cuando decida, un abogado de marcas confirma que se puede registrar, antes
   del logo.
 - **El buscador de seriales**, idea suya del 11 dic (abajo): que con el
   serial se vea el año del motor, y guardar lo público o hacer un puente a
@@ -282,3 +284,33 @@ Afecta a: el nombre, pensado otra vez con todo (`docs/nombre.md`, «Con todo
 el contexto»): **Mira Motors**, escrito Miramotors, si se compra
 miramotors.com; si no, Miramotor. Y a la vara del nombre (`docs/plan.md`
 §3).
+
+---
+
+## 11 dic 2026 · Lo que buscó en GoDaddy, y el cliente que busca para pedir sus repuestos
+
+**Lo que mandó** después de leer «Con todo el contexto»: ocho capturas de
+GoDaddy y este mensaje:
+
+> «analiza todos estos pero primero hablemos, solo estamos mirando algo que
+> luego hasta puede ser una app, que ya el camionero, mecanico o talleres
+> buscan para pedir sus repuestos al final ese es el cliente que buscamos»
+
+**Lo que dicen las capturas** (y lo que contestó aquí el registro público de
+los .com, el mismo día):
+
+| Dominio | En GoDaddy | Revisado aquí |
+|---|---|---|
+| compramotores.com | Libre: 22,99 dólares al año (el primero, a un centavo pagando tres) | Libre |
+| miramotors.com | En venta por su dueño: **7.295 dólares** | Ocupado |
+| buymotors.com | En venta: 14.999 dólares, o 648 al mes con 1.499 de entrada | Ocupado |
+| usedmotors.com | En venta: 17.000 dólares, o 779,17 al mes | Ocupado |
+| motorsused.com | En venta por su dueño: 1.488 dólares | Ocupado |
+| useddiesel.com | En venta por su dueño: 10.795 dólares | Ocupado |
+| dieselused.com | Libre, al precio normal | Libre |
+| motorstrucks.com | Libre, al precio normal | Libre |
+
+Afecta a: el nombre (`docs/nombre.md`, «Con todo el contexto» y §10), y quizá
+al cliente: el 4 dic el camionero «no es nuestro foco», y ahora lo nombra con
+el mecánico y el taller. Pidió hablar primero: se le pregunta antes de cambiar
+nada.
