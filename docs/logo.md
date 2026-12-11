@@ -1,9 +1,10 @@
 # El logo.
 
-Etapa 3 del plan (`docs/plan.md` §4). **La dirección, propuesta en texto el
-11 dic 2026, espera al dueño.** Con su sí se dibuja una vez, en SVG, y se
-enseña en sus usos reales —la placa sobre un motor, el celular, la camisa—
-antes de aprobar el logo.
+Etapa 3 del plan (`docs/plan.md` §4). **La dirección, la placa de origen, se
+propuso en texto el 11 dic 2026 y el mismo día se dibujó una vez, en SVG, y
+se enseñó en siete usos** (abajo, «Los usos»), porque el dueño pidió verla
+antes de aprobarla: «Déjame ver cómo se ve tu idea en el uso práctico».
+**Espera su sí.** Los archivos están en `marca/propuesta/`.
 
 El nombre es **Motorigen** (`docs/nombre.md`, «El elegido»), y el dueño vio en
 él tres lecturas: motor y origen; motor y original, también en inglés
@@ -26,18 +27,27 @@ la recorre entera: **la esquina cortada**.
    en metal. En mayúsculas, como se marcan las placas, y sin el punto de la i.
    Una sola palabra, de un solo color, que se lee igual en español y en
    inglés.
-2. **La O del origen.** De las dos O del nombre, la segunda —donde empieza
+2. **El descriptor: MOTORES DIÉSEL IMPORTADOS.** Va siempre al lado del
+   nombre, debajo, en mayúsculas de la misma letra (Barlow Semi Condensed,
+   un punto más delgada) y abierto hasta medir lo mismo que el nombre. Lo
+   pidió el dueño el 11 dic: «Toca diferencias que es de motores y no de
+   motos, muy importante». «Motorigen» empieza por «moto», que en
+   Latinoamérica es la motocicleta, y la frase no sale en todas partes; el
+   descriptor sí. Dice las tres cosas que hacemos —motores, diésel,
+   importados— sin nombrar ninguna marca ajena. En inglés, si hace falta
+   para EE. UU., se define en el manual, como la frase.
+3. **La O del origen.** De las dos O del nombre, la segunda —donde empieza
    «origen»— lleva su esquina de arriba a la izquierda cortada a 45 grados. Es
    la O con que empiezan origen, original y, en inglés, *origin*. De lejos no
    se nota y la palabra se lee entera; de cerca, el que se fija encuentra el
    origen dentro del motor.
-3. **La placa.** Una lámina con la misma esquina cortada. Con el nombre
+4. **La placa.** Una lámina con la misma esquina cortada. Con el nombre
    dentro, es el logo de la placa de cada motor, del aviso del taller aliado y
    de la bodega.
-4. **El símbolo: la placa con la O del origen calada.** Dos esquinas cortadas,
+5. **El símbolo: la placa con la O del origen calada.** Dos esquinas cortadas,
    una dentro de la otra. Es el ícono de la app y el de la página, la foto de
    perfil de las redes y el sello que se graba en metal.
-5. **La esquina cortada, en todo.** Las fotos de los motores, las tarjetas de
+6. **La esquina cortada, en todo.** Las fotos de los motores, las tarjetas de
    la página y de la app, los botones, la hoja de vida y las camisas llevan la
    misma esquina. Así se reconoce la marca aunque el nombre no se vea.
 
@@ -49,9 +59,19 @@ la recorre entera: **la esquina cortada**.
 - Es propia: no es una letra, ni un círculo, ni una pieza de motor, y no se
   parece a la marca de nadie del gremio (abajo, lo descartado).
 
-**Lo que no dice el logo:** la generación ni la importación. Eso lo dicen la
-frase, «Original desde su origen.», y la publicidad (`docs/nombre.md`). El logo
-tiene que poder troquelarse en un motor; el nombre ya cuenta las tres lecturas.
+**Las versiones** (en `marca/propuesta/`):
+
+| Versión | Qué lleva | Dónde va |
+|---|---|---|
+| Horizontal | El símbolo, el nombre y el descriptor | La de siempre: la placa del motor, la página, los documentos, la camisa, el aviso del taller |
+| Vertical | Lo mismo, apilado | Donde el espacio es alto: una caja, un afiche, la portada de un documento |
+| Compacta | El símbolo y el nombre, sin el descriptor | Solo en tamaños chicos —la barra de la app y la de la página—, y siempre con «Motores diésel importados» escrito en la misma pantalla: debajo del logo en la app, y en el título y la portada en la página |
+| El símbolo solo | La placa con la O del origen | El ícono de la app y de la pestaña, la foto de perfil, la manga de la camisa, el sello grabado |
+
+**Lo que no dice el logo:** la generación. Eso lo dicen la frase, «Original
+desde su origen.», y la publicidad (`docs/nombre.md`). La importación sí: la
+dice el descriptor. El logo tiene que poder troquelarse en un motor; el
+nombre ya cuenta las tres lecturas.
 
 **Cómo cumple lo que pide el plan** (§4):
 
@@ -59,15 +79,70 @@ tiene que poder troquelarse en un motor; el nombre ya cuenta las tres lecturas.
 |---|---|
 | Un símbolo que nazca del negocio: la placa | El símbolo es la placa, con la O del origen. |
 | El nombre, con una letra de licencia libre | Barlow, con licencia OFL. |
-| Que funcione en pequeño, en la pestaña del navegador | Probado en un boceto interno a 16 píxeles: la placa con su O se distingue. |
+| Que funcione en pequeño, en la pestaña del navegador | A 16 píxeles la placa con su O se distingue (la hoja del logo, `marca/propuesta/usos/uso-0.png`). |
 | En un solo color, grabado con láser en metal | Formas llenas, sin degradados ni líneas finas. |
 | Bordado en una camisa | Formas grandes, sin detalles chicos. |
 | Sobre fondo claro u oscuro | Oscuro sobre claro y claro sobre oscuro, sin cambiar nada. |
+| Que se sepa qué hacemos, sin pistones, ruedas ni camiones (el dueño, 11 dic) | El nombre empieza por MOTOR, el descriptor dice el resto y la placa es la del propio motor. |
+| Que no se lea como una marca de motos (el dueño, 11 dic) | «MOTORES DIÉSEL IMPORTADOS», siempre al lado del nombre. |
+| Que se vea profesional y serio (el dueño, 11 dic) | Una letra de placa, un solo color, mucho aire y ningún adorno, con las mismas medidas en todos los usos. |
 
 **El color.** El logo se aprueba primero en un solo color, como se graba en el
 metal. El color de la marca se propone en el manual (etapa 4), lejos del rojo
 de Cummins y de Isuzu, del amarillo de Caterpillar y de los colores de
 Migrando y de Lanzapps.
+
+---
+
+## Los usos, para verlo (11 dic 2026).
+
+En `marca/propuesta/usos/`, una imagen por uso:
+
+0. **El logo**: la horizontal, la vertical, el símbolo a 64, 32 y 16
+   píxeles, la compacta, y el logo claro sobre oscuro y grabado en metal.
+1. **La placa, sobre el motor**: la pieza que lleva cada motor, de
+   aluminio, con el logo grabado, el serial, el modelo, el origen y el QR de
+   su hoja de vida.
+2. **En el celular**: el ícono entre las demás apps; la app por dentro, con
+   el buscador por serial o VIN, un motor con sus marquitas y «Ver la hoja
+   de vida»; el ícono de la tienda y la foto de perfil, redonda.
+3. **En la camisa**: bordado en el pecho, y el símbolo solo en la manga.
+4. **En la puerta del taller aliado**: la placa que recibe cada taller
+   verificado (`docs/plan.md`, los talleres aliados).
+5. **En la página y en la pestaña**: el símbolo en la pestaña, la barra con
+   la compacta, y la portada con la frase y el buscador.
+6. **En la caja, al llegar**: el logo pintado con plantilla en la caja de
+   madera de cada motor, con su origen y su serial.
+
+Los datos de las imágenes son de muestra: el serial 00000000, un QR que no
+lleva a ninguna parte y un recuadro donde irá la foto real del motor.
+Ninguno dice algo que el negocio no haya decidido: las marquitas y la
+garantía —de 1 a 3 meses, solo en los que se vieron encender— salen de
+`docs/plan.md` §1.
+
+---
+
+## Cómo está hecho.
+
+- **El nombre**, con las letras de Barlow Semi Condensed Bold convertidas en
+  trazos: el logo no depende de tener la letra instalada. El espacio entre
+  letras sale de la propia letra, par por par (lo que trae entre la O y la
+  T, y entre la T y la O), más un poco de aire parejo.
+- **La O del origen**, redibujada con arcos sobre la O de Barlow para que su
+  corte sea limpio. Medida en las unidades de la letra —1000 por cada eme—,
+  la esquina de afuera se corta a 220 y la de adentro va paralela, a 143,
+  para que la diagonal quede casi tan gruesa como los lados de la O. Como la
+  O es angosta, el corte de adentro toca la curva de arriba y no su tramo
+  recto, así que el hueco se cierra justo en ese punto: en la primera
+  versión, ampliada, quedaba ahí una astilla clara, y se corrigió.
+- **El símbolo**: la placa cuadrada, con la esquina cortada a casi una
+  cuarta parte de su lado y las otras tres redondeadas, y la O del origen
+  calada en el centro.
+- **El descriptor**, abierto hasta que su tinta mide lo mismo que la del
+  nombre, borde con borde.
+- **Los archivos**: los SVG en `marca/propuesta/`, los programas que los
+  dibujan en `marca/herramientas/` y las letras, con su licencia, en
+  `marca/letras/`. Cómo volver a sacarlos: `marca/LEEME.md`.
 
 ---
 
@@ -96,16 +171,14 @@ Migrando y de Lanzapps.
 
 ## Lo que sigue.
 
-1. El dueño aprueba la dirección, o dice qué le cambia.
-2. Se dibuja una vez, en SVG: el nombre (la O del origen ajustada a la letra,
-   y el espacio entre letras, par por par), la placa y el símbolo.
-3. Se enseña en sus usos reales: la placa sobre un motor, la app en el
-   celular, la camisa bordada, el aviso del taller aliado y el ícono de la
-   pestaña.
-4. Con su sí: el logo horizontal y vertical, el símbolo solo, el ícono de la
-   app y el de la página, en SVG, PNG y PDF.
-5. El abogado de marcas registra el logo, junto al nombre o después
-   (`docs/nombre.md` §9).
+1. Hecho el 11 dic: se dibujó una vez, en SVG, y se enseñó en siete usos
+   (arriba).
+2. El dueño aprueba el logo, con su descriptor, o dice qué le cambia.
+3. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el
+   ícono de la app y el de la página, en SVG, PNG y PDF, en `marca/logo/`.
+4. El abogado de marcas confirma que el nombre se puede registrar, antes de
+   los archivos finales (`docs/plan.md` §3), y registra el logo, junto al
+   nombre o después (`docs/nombre.md` §9).
 
 ---
 

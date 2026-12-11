@@ -8,6 +8,7 @@ repositorio conserva su nombre de trabajo, Motors. Se construye desde cero.
 - **El plan**: [`docs/plan.md`](docs/plan.md)
 - **Lo decidido**: [`docs/decisiones.md`](docs/decisiones.md)
 - **El nombre, elegido**: [`docs/nombre.md`](docs/nombre.md)
-- **El logo, en propuesta**: [`docs/logo.md`](docs/logo.md)
+- **El logo, en propuesta**: [`docs/logo.md`](docs/logo.md), con sus usos en
+  [`marca/propuesta/usos/`](marca/propuesta/usos/)
 - **El buscador de seriales, en propuesta**: [`docs/buscador-de-seriales.md`](docs/buscador-de-seriales.md)
 - **La guía para las sesiones de Claude Code**: [`CLAUDE.md`](CLAUDE.md)

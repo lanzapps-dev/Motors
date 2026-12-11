@@ -16,10 +16,12 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El logo.** La dirección, propuesta en texto el 11 dic: **la placa de
-  origen** (`docs/logo.md`). Espera su sí, o lo que quiera cambiarle, antes de
-  dibujarlo. Y la frase de la marca, **«Original desde su origen.»**
-  (`docs/nombre.md`, «El elegido»).
+- **El logo.** **La placa de origen** (`docs/logo.md`), dibujada el 11 dic y
+  enseñada en siete usos (`marca/propuesta/usos/`), con **«MOTORES DIÉSEL
+  IMPORTADOS»** siempre al lado del nombre, para que nadie lo lea como una
+  marca de motos (abajo). Espera su sí, o lo que quiera cambiarle, antes de
+  hacer los archivos finales. Y la frase de la marca, **«Original desde su
+  origen.»** (`docs/nombre.md`, «El elegido»).
 - **El nombre: elegido el 11 dic, Motorigen** (abajo), después de seis
   vueltas, desde Probo el 4 dic (`docs/nombre.md`). Lo que queda: que un
   abogado de marcas confirme que se puede registrar, en Colombia y en EE. UU.,
@@ -383,3 +385,53 @@ frase y lo que sigue con el nombre), `docs/logo.md` (la dirección del logo),
 
 Lo que se le propone con esto, y espera su respuesta: la frase **«Original
 desde su origen.»** y la dirección del logo, **la placa de origen**.
+
+---
+
+## 11 dic 2026 · El logo en uso, y que se vea que es de motores, no de motos
+
+**Lo que dijo** después de leer la dirección del logo, la placa de origen (las
+barras marcan sus saltos de línea):
+
+> «Déjame ver cómo se ve tu idea en el uso práctico, lo que veo con el logo es
+> que se debe ver profesional / La mayoría utilizan pistones o ruedas o frentes
+> de camiones y acá la idea es otra, sin dejar de que sepan que hacemos y
+> también transmitir la seriedad, y bueno todo lo que ya sabes o si quieres
+> investígalo / Busca un cliente como / El / Que nosotros tenemos que arrear y
+> venderle»
+
+«Busca un cliente como / El / Que nosotros tenemos que arrear y venderle» se
+entiende como: busca al cliente que tenemos que atraer y venderle.
+
+Y, mientras se dibujaba:
+
+> «Toca diferencias que es de motores y no de motos, muy importante, falta ese
+> detalles sea en la frase o en el logo»
+
+**Lo que pidió:**
+
+- **Ver la idea en uso**, antes de aprobarla.
+- **Que se vea profesional y transmita seriedad.**
+- **Que no sea otro logo de pistones, ruedas o frentes de camión**, como los
+  de casi todo el gremio, pero que se sepa qué hacemos.
+- **Que se investigue el cliente** que tenemos que atraer y venderle.
+- **Que quede claro que es de motores y no de motos**, «muy importante», en la
+  frase o en el logo.
+
+**Lo que se le enseña, y espera su sí:**
+
+- La placa de origen, dibujada una vez en SVG y puesta en siete usos: la hoja
+  del logo, la placa sobre el motor, el celular, la camisa, la puerta del
+  taller aliado, la página web y la caja de importación
+  (`marca/propuesta/usos/`).
+- **Motores, no motos, en el logo**: «MOTORES DIÉSEL IMPORTADOS» va siempre al
+  lado del nombre, porque la frase no sale en todas partes y el logo sí. Sin
+  él solo va el logo compacto, en tamaños chicos —la barra de la app o de la
+  página—, y ahí lo dice el texto de la misma pantalla (`docs/logo.md`).
+- Qué hacemos, sin pistones: el nombre empieza por MOTOR, el descriptor dice
+  el resto y la placa es la del propio motor.
+- La investigación del cliente sigue en curso: se apunta cuando termine.
+
+Afecta a: `docs/logo.md` (el descriptor, las versiones, los usos y cómo está
+hecho), `marca/` (los archivos de la propuesta y los programas que la
+dibujan), `docs/plan.md` §4 y §10, `CLAUDE.md` y `README.md`.

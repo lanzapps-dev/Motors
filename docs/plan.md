@@ -267,10 +267,12 @@ confirme que se puede registrar.
 
 ## 4 · Etapa 3 · El logo.
 
-**La dirección propuesta está en `docs/logo.md`** (11 dic 2026): **la placa de
-origen**. El nombre en mayúsculas, con la letra Barlow; la segunda O —donde
-empieza «origen»— con su esquina de arriba a la izquierda cortada; la placa,
-con la misma esquina, y el símbolo: la placa con esa O. Espera al dueño.
+**La propuesta está en `docs/logo.md`** (11 dic 2026): **la placa de origen**.
+El nombre en mayúsculas, con la letra Barlow; la segunda O —donde empieza
+«origen»— con su esquina de arriba a la izquierda cortada; debajo, siempre,
+**«MOTORES DIÉSEL IMPORTADOS»**, para que nadie lo lea como una marca de
+motos; la placa, con la misma esquina, y el símbolo: la placa con esa O.
+Dibujada y enseñada en siete usos (`marca/propuesta/`); espera al dueño.
 
 - **Un símbolo que nazca del negocio: la placa.** La placa del motor, la que
   lleva su serial, une el producto con la marca: el logo vive en la placa de
@@ -411,7 +413,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
-| 3 | El logo | Aprobar la dirección (`docs/logo.md`) y, después, el logo dibujado. |
+| 3 | El logo | Aprobar el logo dibujado y sus usos (`docs/logo.md`, `marca/propuesta/`). |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |

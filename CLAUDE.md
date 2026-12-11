@@ -64,8 +64,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    normal, el diésel sí y «un nombre muy creativo»: **Motorigen** (motor y
    origen), con Franca Diesel e Importamotor de respaldo. Con el buscador de
    seriales (`docs/buscador-de-seriales.md`).
-3. **El logo** — en curso: la dirección, **la placa de origen**, en
-   `docs/logo.md`, espera al dueño.
+3. **El logo** — en curso: **la placa de origen**, con «MOTORES DIÉSEL
+   IMPORTADOS» siempre al lado del nombre (11 dic: «que es de motores y no de
+   motos»), dibujada y enseñada en siete usos (`docs/logo.md`,
+   `marca/propuesta/`); espera al dueño.
 4. El manual de marca.
 5. La página web.
 6. El CRM.
@@ -136,8 +138,12 @@ etapa de la página web.
 - `docs/nombre.md` — la etapa 2: el nombre elegido, Motorigen, lo que dice y
   su frase, lo que sigue con él, la plataforma de marca, las seis vueltas y
   cómo se revisaron los dominios, para repetirlo.
-- `docs/logo.md` — la etapa 3: la dirección del logo, lo que se descartó y
-  por qué, y lo que sigue.
+- `docs/logo.md` — la etapa 3: el logo propuesto, sus versiones y sus usos,
+  cómo está hecho, lo que se descartó y por qué, y lo que sigue.
+- `marca/` — los archivos del logo: `propuesta/` (los SVG y los siete usos,
+  mientras el dueño no apruebe), `herramientas/` (los programas que los
+  dibujan), `letras/` (Barlow, con su licencia) y `LEEME.md` (cómo volver a
+  sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
   serial de cada marca, de dónde sale cada dato y qué se puede montar.
 - `README.md` — la portada del repositorio en GitHub.
