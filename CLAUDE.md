@@ -46,10 +46,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 
 1. El negocio — hecho el 4 dic: el plan y 16 respuestas. Lo que falta se
    pregunta en su etapa (`docs/plan.md` §12).
-2. **El nombre** — en curso («lo primero es encontrar un nombre»). Dos
-   vueltas en `docs/nombre.md` (4 dic: Probo, con Certo y Torka; 11 dic,
-   siete más, con Impronta recomendada). Lista corta del dueño, 11 dic:
-   Impronta, Franca y Torka.
+2. **El nombre** — en curso («lo primero es encontrar un nombre»). Tres
+   vueltas en `docs/nombre.md`: 4 dic, Probo, con Certo y Torka; 11 dic,
+   siete más, con Impronta recomendada, de las que marcó Impronta, Franca y
+   Torka; y el mismo 11 dic, con el .com sí o sí y al estilo Lanzapps,
+   Miramotor recomendada («Mira tu motor»).
 3. El logo.
 4. El manual de marca.
 5. La página web.

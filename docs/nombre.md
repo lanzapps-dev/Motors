@@ -8,15 +8,151 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
   piensa mas opciones»). Siete nombres nuevos en tres direcciones (§3); la
   recomendada de esta vuelta es **Impronta** (§4).
 - **Lista corta, 11 dic 2026:** el dueño marcó **Impronta, Franca y Torka**
-  (`docs/decisiones.md`). La vuelta final es entre esos tres (§0), con
-  Impronta recomendada.
+  (`docs/decisiones.md`), frente a frente en §0b.
+- **Tercera vuelta, 11 dic 2026:** el dueño cambió la vara: el .com sí o sí,
+  que no amarre el negocio al diésel, que puede llevar «motor» y, mejor, una
+  sola palabra que lo diga todo, como Lanzapps. La recomendada es
+  **Miramotor**, «Mira tu motor» (§0).
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
 
 ---
 
-## 0 · La vuelta final: Impronta, Franca y Torka.
+## 0 · La tercera vuelta: una sola palabra, al estilo Lanzapps.
+
+El 11 dic, después de ver la lista corta frente a frente, el dueño cambió la
+vara (`docs/decisiones.md`):
+
+> «pero recuerda que no solo es para colombia debe ser un .com si o si y puede
+> ser diesel pero si me piden luego uno para una toyota lo traigo»
+>
+> «puede ser algo con la palabra motor, pero si la palabra sola dice todo en
+> una sola seria genial»
+>
+> «pero que tenga el .com, asi como hicimos con lanzapps, lanza tu app»
+>
+> «puede tener un complemento que lo termine»
+
+Se busca, entonces, una sola palabra que lo diga todo y que tenga su .com
+libre, como **Lanzapps**: «lanza» y «apps» juntas, y la frase que la abre,
+«lanza tu app». Puede llevar «motor»; lo que no puede es amarrar el negocio
+al diésel. Se revisaron unas cincuenta palabras con «motor» (§10).
+
+### La recomendada: Miramotor.
+
+**Cómo se arma.** Igual que Lanzapps: un verbo que invita y lo que se vende.
+«Mira» y «motor», y la frase que la completa: **«Mira tu motor.»**
+
+**Qué promete.** Que el motor se ve como es antes de pagarlo: el video de
+encendido que se graba en la bodega, las fotos, el serial, la hoja de vida y
+sus marquitas. Es la idea con que arranca el plan, cambiar «confíe en mí» por
+«compruébelo usted» (`docs/plan.md` §1), dicha en una palabra.
+
+**Por qué es la que recomiendo:**
+
+1. **Dice lo que vendemos y lo que prometemos a la vez:** que aquí hay
+   motores, y que se pueden mirar. Responde a uno de los cuatro miedos del
+   mecánico: «que no sea el de la foto».
+2. **Promete honradez, no estado (§2).** No dice que el motor esté bueno:
+   dice que se ve como es. Un motor que «No gira» también se mira, y su
+   marquita lo dice.
+3. **Junta dos palabras que todos conocen.** Se dice y se escribe sin dudas
+   en una nota de voz o en WhatsApp, y suena a los nombres de siempre del
+   idioma, como Miramar o Miraflores.
+4. **Sirve en cualquier país y para cualquier motor:** un Cummins, un NKR o
+   un Toyota. «Motor» se escribe igual en inglés y en portugués, y en EE. UU.
+   «mira» la entiende cualquiera que hable español.
+5. **Su .com está libre, y todos los demás que se revisaron:** miramotor.com,
+   miramotor.co, miramotor.lat y los de Colombia, México, Panamá, Costa Rica,
+   Venezuela, Nicaragua y EE. UU. También miramotores.com, para que nadie use
+   el plural, y miratumotor.com, la frase entera. No encontré ningún negocio
+   que se llame así.
+
+**Cómo suena en boca del gremio:** «Ese N14 lo saqué de Miramotor: vi el
+video antes de pagarlo.» «Búsquelo en Miramotor, que ahí dice cómo viene
+cada motor.»
+
+**Lo que hay que saber, dicho igual de claro:**
+
+- **Tiene cuatro sílabas** (mi-ra-mo-TOR), el doble que Lanzapps. Las
+  aguanta porque son dos palabras conocidas.
+- **Lo que la hace propia es «Mira»**, porque «motor» describe el producto, y
+  en vehículos ya hay dos «Mira»: HORIBA MIRA, en el Reino Unido, que hace
+  pruebas e ingeniería de vehículos desde 1946 (no vende motores), y el Mira,
+  un carro pequeño de Daihatsu que se fabricó desde 1980. Es lo primero que
+  revisa el abogado (§9).
+- **Dice «motor», y se venden también partes, cajas y diferenciales.** El
+  dueño aceptó el 11 dic que el nombre diga «motor»: lo demás va bajo el mismo
+  nombre, como en cualquier casa de motores.
+- **miramotors.com**, en inglés y en plural, está en venta en HugeDomains, una
+  tienda de dominios. No hace falta; si se quiere, se compra.
+- **La frase va de tú, y los textos de usted** (la voz, `docs/plan.md` §5).
+  La firma puede quedarse en «Mira tu motor», como «lanza tu app», o pasar a
+  «Mire su motor». Se define en el manual.
+
+### Las otras dos.
+
+- **Pidemotor** — «Pide tu motor.» De las tres, la que más se parece a
+  «lanza tu app»: dice lo que hace el cliente en la plataforma. pidemotor.com,
+  .co y .com.co, libres, y no encontré negocios que se llamen así. En contra:
+  dice comprar, no confianza; cualquier tienda puede decir «pide».
+- **Motorigen** — «El origen de su motor.» Se arma como Lanzapps, pero al
+  revés: «motor» y «origen» comparten la «or», como «lanza» y «apps» comparten
+  la «a». Promete de dónde viene cada motor —EE. UU., Europa o China—, con su
+  serial y sus papeles. motorigen.com, .co y .com.co, libres, y no encontré
+  negocios que se llamen así. En contra: no se entiende a la primera, y la g
+  suena distinta en inglés.
+
+### Y la lista corta, con su .com.
+
+Si el dueño prefiere uno de los tres que marcó, la salida es con un
+complemento: **Impronta Motors** (improntamotors.com, libre), y lo mismo
+Franca Motors y Torka Motors (§0b). Son dos palabras, no una como Lanzapps.
+
+### Las que se revisaron y no pasaron.
+
+**Con el .com libre, pero peores:**
+
+- **Cambiamotor** y **Montamotor:** dicen el trabajo del mecánico, no la
+  confianza.
+- **Traemotor:** el que trae el motor es el negocio, no el cliente, y en
+  inglés «trae» se lee *tray* (bandeja).
+- **Prendemotor** y **Arrancamotor:** prometen que el motor prende, y se
+  venden motores que no giran (§2).
+- **Pruebamotor:** dice que el cliente lo prueba, y lo probamos nosotros.
+- **Llevamotor:** dice lo mismo que Pidemotor, menos claro.
+- **Revisamotor, Eligemotor, Escogemotor y Encargamotor:** cinco sílabas.
+- **Motorvisto y Vistomotor:** la v se dice distinto en inglés.
+- **Motorcierto, Motorverdad y Motorfe:** se leen como una frase, no como un
+  nombre.
+- **Motorfiel:** promete que el motor no falla.
+- **Fiamotor:** «fiar» se entiende como vender a crédito.
+- **Claromotor:** Claro, la empresa de telefonía.
+- **Miremotor, Pidamotor y Veamotor:** el «de usted» no se pega bien a otra
+  palabra.
+- **Netomotor, Probomotor, Improntamotor y Firmotor:** pegan dos palabras
+  sin formar una frase.
+
+**Con el .com ocupado:** tumotor, mimotor, sumotor, buscamotor y
+buscamotores, motoreal, motorka, motorden, remotor, motoria, primotor,
+motoruta, certimotor, vemotor, animotor, motoriginal, motorclaro, motorlegal
+y fielmotor.
+
+### La prueba con el gremio, con los nuevos.
+
+Lista para mandar en nota de voz a cinco mecánicos (§9):
+
+> «Buenas, maestro. Estoy montando un negocio de motores importados y estoy
+> escogiendo el nombre. Le digo tres: Miramotor, Pidemotor y Motorigen.
+> Hágame un favor: escríbamelos como usted los escribiría, y dígame cuál le
+> daría más confianza para comprarle un motor.»
+
+Al día siguiente: «¿De cuál de los tres nombres se acuerda?».
+
+---
+
+## 0b · La lista corta: Impronta, Franca y Torka.
 
 Los tres que marcó el dueño el 11 dic, frente a frente.
 
@@ -26,20 +162,46 @@ Los tres que marcó el dueño el 11 dic, frente a frente.
 | Cómo suena | im-PRON-ta: tres sílabas. | FRAN-ka: dos. | TOR-ka: dos. Al oírlo, se puede escribir «Torca». |
 | Lo que promete | **El número de su motor cuadra con sus papeles.** | **Le decimos las cosas como son.** | Fuerza. No promete confianza. |
 | Del gremio | Sí: mecánicos y tramitadores conocen las improntas. | Poco. | Mucho. |
-| Dominios | **impronta.co** libre, y también impronta.lat, impronta.com.co y los de Panamá, Costa Rica, Venezuela, Nicaragua y EE. UU. Solo impronta.com está ocupado. | franca.com, franca.co, franca.com.ve y franca.us, ocupados. Libres: franca.lat, franca.com.co y francadiesel.com. | torka.com y torka.co, ocupados; torka.us está en venta. Libres: torka.com.co, torka.lat y torkadiesel.com. |
+| El .com | impronta.com, ocupado desde 2002 y sin señal de venta. **improntamotors.com**, libre. | franca.com, ocupado desde 1995: una página personal. **francamotors.com**, libre. | torka.com, ocupado desde 1998 pero estacionado: «puede estar en venta». **torkamotors.com**, libre. |
+| Otros dominios | impronta.co libre, y también impronta.lat, impronta.com.co y los de Panamá, Costa Rica, Venezuela, Nicaragua y EE. UU. | franca.co, franca.com.ve y franca.us, ocupados; libres franca.lat y franca.com.co. | torka.co, ocupado; torka.us, en venta; libres torka.com.co, torka.lat y los de cada país. |
 | Como marca | No describe un motor: se puede hacer propia. | Palabra común, pero no describe un motor. | **Puede costar registrarla para motores:** suena a torque, que describe al producto, y las oficinas de marcas suelen negar esas. Y se parece a Tork, de Essity. |
 | Ya se llama así | Ninguna en motores ni repuestos, de lo que encontré. | Ninguna en repuestos ni importación. | Ninguna en repuestos ni herramientas. |
 
-**La recomendación sigue siendo Impronta.** Es la única de las tres que
-nombra el momento en que el mecánico queda bien o mal, la más fácil de hacer
-propia, y tiene libre el dominio corto en cada país, menos el .com. **Franca**
-es la otra buena: dos sílabas y promete la verdad de frente, pero el dominio
-corto no está y se lee como nombre de mujer. **Torka** suena a taller, pero no
-promete confianza y puede ser la más difícil de registrar.
+**De los tres, la recomendada es Impronta.** Es la única que nombra el
+momento en que el mecánico queda bien o mal, y la más fácil de hacer propia.
+Con el .com que pidió el dueño, queda **Impronta Motors** (improntamotors.com;
+abajo). **Franca** es la otra buena: dos sílabas y
+promete la verdad de frente, pero se lee como nombre de mujer. **Torka**
+suena a taller, pero no promete confianza y puede ser la más difícil de
+registrar.
+
+### El .com, sí o sí.
+
+El dueño, el 11 dic: «pero recuerda que no solo es para colombia debe ser un
+.com si o si y puede ser diesel pero si me piden luego uno para una toyota lo
+traigo». Ninguno de los tres tiene libre el .com solo. Las salidas:
+
+1. **El nombre y una segunda palabra que no sea «diesel». La recomendada es
+   Motors**, el nombre que el dueño le puso al repositorio:
+   improntamotors.com, torkamotors.com y francamotors.com están libres. Sirve
+   en cualquier país, y para un Toyota igual que para un Cummins. Otras que
+   se revisaron, también libres: improntaimports.com, improntaparts.com,
+   torkaimports.com, torkaparts.com, francaimports.com y francaparts.com
+   (francamotores.com está ocupado).
+2. **El nombre y «diesel»**: improntadiesel.com, torkadiesel.com y
+   francadiesel.com están libres, pero dejan por fuera los de gasolina.
+3. **Comprar el .com solo**: de los tres, solo torka.com parece en venta; el
+   precio se negocia y puede ser alto.
+4. **Un nombre nuevo con el .com libre**: las palabras cortas ya tienen
+   dueño, así que se juntan dos. Es la tercera vuelta (§0), al estilo
+   Lanzapps.
+
+Un .com cuesta unos 10 a 20 dólares al año. Este repositorio es público: el
+que se elija conviene comprarlo apenas se decida.
 
 **Lo que tienen en común:** los tres terminan en «a» y llevan una erre fuerte
-antes del golpe (im-PRON-ta, FRAN-ka, TOR-ka). Si ninguno convence, una
-tercera vuelta buscaría esa misma música.
+antes del golpe (im-PRON-ta, FRAN-ka, TOR-ka). La tercera vuelta (§0)
+siguió otra música, la que pidió el dueño: la de Lanzapps.
 
 **La prueba con el gremio** (§9), lista para mandar en nota de voz a cinco
 mecánicos:
@@ -76,14 +238,21 @@ de cada motor» (dar fe es asegurar lo que uno ha visto).
 ## 2 · La vara.
 
 Los criterios son los de `docs/plan.md` §3: fácil de pronunciar y de
-recordar, igual en español e inglés, que no diga «motor», que prometa «con
-ellos no quedo mal», con el filo del gremio, propio, libre, serio y moderno.
+recordar, igual en español e inglés, ~~que no diga «motor»~~ (cambió el 11
+dic: puede llevarlo), que prometa «con ellos no quedo mal», con el filo del
+gremio, propio, libre, serio y moderno.
 En la segunda vuelta salió uno más:
 
 **El nombre promete honradez, no estado.** Se venden motores que no giran,
 incompletos y para repuestos. Un nombre que prometa que el motor está bueno
 —«Sano», «Duro», «Fuerte»— queda mal con el primero que diga «No gira». Uno
 que prometa la verdad les sirve a todos.
+
+Y el 11 dic el dueño cambió la vara (`docs/decisiones.md`): **un .com, sí o
+sí, para todos los países**; **que no amarre el negocio al diésel** («si me
+piden luego uno para una toyota lo traigo»); **puede llevar «motor»**; y,
+mejor, **una sola palabra que lo diga todo, como Lanzapps**, que puede tener
+«un complemento que lo termine».
 
 ---
 
@@ -311,7 +480,9 @@ torkadiesel.co y torka.lat.
    que el abogado confirma: la 12 (motores, cajas y diferenciales de
    vehículos), la 7 (partes de motor, y motores que no son de vehículos), la
    35 (la venta y la tienda en línea) y la 37 (la instalación y la
-   reparación). Lo de aquí es una búsqueda en internet: no reemplaza la suya.
+   reparación). Con Miramotor, lo primero es «Mira» en la clase 12, por
+   HORIBA MIRA y el Mira de Daihatsu (§0). Lo de aquí es una búsqueda en
+   internet: no reemplaza la suya.
 2. **Los dominios, al comprarlos.** «Libre» es lo que contestó el DNS el día
    de la revisión (§10); se confirma en el registrador. Si el corto está
    ocupado y sin uso, como probo.co, se puede averiguar si lo venden.
@@ -391,6 +562,37 @@ torkadiesel.co y torka.lat.
 | torka.co | Ocupado, con una página privada |
 | torka.com.co, torka.com.pa, torka.cr, torka.com.ve, torka.com.ni, torkadiesel.lat | Libres |
 
+**El .com, 11 dic:**
+
+| Dominio | Estado |
+|---|---|
+| impronta.com | Ocupado desde 2002, registrado con OVH; no aparece en venta |
+| torka.com | Ocupado desde 1998; estacionado, con el aviso «This domain may be for sale» |
+| franca.com | Ocupado desde 1995; una página personal |
+| **improntamotors.com**, **torkamotors.com**, **francamotors.com** | **Libres** |
+| improntamotores.com, torkamotores.com | Libres |
+| francamotores.com | Ocupado |
+| improntaimports.com, torkaimports.com, francaimports.com | Libres |
+| improntaparts.com, torkaparts.com, francaparts.com | Libres |
+| getimpronta.com, gettorka.com | Libres |
+
+**Tercera vuelta, 11 dic** (una sola palabra con «motor»):
+
+| Dominio | Estado |
+|---|---|
+| **miramotor.com**, miramotores.com, miratumotor.com | **Libres** |
+| miramotor.co, miramotor.lat, miramotor.com.co, miramotor.us, miramotor.com.mx, miramotor.mx, miramotor.com.pa, miramotor.cr, miramotor.com.ve, miramotor.com.ni, miramotores.co, miramotores.com.co | Libres |
+| miramotors.com | Registrado desde 2011; lleva a HugeDomains, que lo vende |
+| **pidemotor.com**, pidemotor.co, pidemotor.com.co, pidemotores.com | **Libres** |
+| **motorigen.com**, motorigen.co, motorigen.com.co | **Libres** |
+| cambiamotor.com, cambiamotor.co, cambiamotor.com.co, montamotor.com, traemotor.com, traemotores.com | Libres |
+| prendemotor.com, arrancamotor.com, pruebamotor.com, llevamotor.com, revisamotor.com, eligemotor.com, escogemotor.com, encargamotor.com | Libres |
+| motorvisto.com, vistomotor.com, motorcierto.com, motorverdad.com, motorfe.com, motorfiel.com, fiamotor.com, claromotor.com | Libres |
+| miremotor.com, pidamotor.com, veamotor.com, mimotores.com, sumotores.com | Libres |
+| netomotor.com, probomotor.com, improntamotor.com, firmotor.com | Libres |
+| tumotor.com, mimotor.com, sumotor.com, buscamotor.com, buscamotores.com, motoreal.com, motorka.com, motorden.com, remotor.com | Ocupados |
+| motoria.com, primotor.com, motoruta.com, certimotor.com, vemotor.com, animotor.com, motoriginal.com, motorclaro.com, motorlegal.com, fielmotor.com | Ocupados |
+
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas
 automáticas. Lo hace el abogado (§9).
@@ -429,3 +631,12 @@ automáticas. Lo hace el abogado (§9).
 - LUPA, en Colombia: [lupa.com.co](https://lupa.com.co/).
 - ManoMano: [Lengow](https://www.lengow.com/es/integrations/manomano).
 - Pana, en Chile: [Academia X-Ray](https://academiaxray.cl/blog/vehiculo-en-panne/).
+
+**Tercera vuelta**, consultadas el 11 dic 2026:
+
+- HORIBA MIRA: [su historia](https://www.horiba-mira.com/our-story) y
+  [Wikipedia, «MIRA Ltd.»](https://en.wikipedia.org/wiki/MIRA_Ltd.).
+- El Mira de Daihatsu: [Wikipedia, «Daihatsu Mira»](https://en.wikipedia.org/wiki/Daihatsu_Mira).
+- miramotors.com en venta: [HugeDomains](https://www.hugedomains.com/domain_profile.cfm?d=miramotors.com).
+- Miramotor, Mira Motors, Pidemotor, Motorigen y Cambiamotor: búsquedas en
+  internet, sin ningún negocio con esos nombres.

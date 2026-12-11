@@ -192,19 +192,30 @@ Es lo primero (el dueño, 4 dic: «lo primero es encontrar un nombre»).
 dominios y los negocios que se llaman parecido. Primera vuelta (4 dic):
 **Probo**, recomendado, y **Certo** y **Torka** de respaldo. Segunda vuelta
 (11 dic, el dueño: «aun no se el nombre, piensa mas opciones»): siete nombres
-más en tres direcciones, con **Impronta** recomendada. Espera la decisión del
-dueño.
+más en tres direcciones, con **Impronta** recomendada; de ahí marcó Impronta,
+Franca y Torka. Tercera vuelta (11 dic, con la vara nueva de abajo): una sola
+palabra al estilo Lanzapps, con **Miramotor** recomendada. Espera la decisión
+del dueño.
 
 **Lo que debe tener:**
 
-- **Fácil de pronunciar y de recordar** (el dueño). Corto: una o dos sílabas,
-  que se diga igual por teléfono y en una nota de voz, y que se escriba sin
-  dudas en WhatsApp.
+- **Fácil de pronunciar y de recordar** (el dueño). Corto, que se diga igual
+  por teléfono y en una nota de voz, y que se escriba sin dudas en WhatsApp.
+  Si junta dos palabras, que sean dos que todos conocen.
+- **Una sola palabra que lo diga todo, como Lanzapps** (11 dic: «si la
+  palabra sola dice todo en una sola seria genial»): «lanza» y «apps» juntas,
+  y la frase que la abre, «lanza tu app». Puede tener «un complemento que lo
+  termine».
+- **Con su .com, sí o sí** (11 dic): el negocio es para todos los países, no
+  solo para Colombia.
 - **Igual en español e inglés** (4 dic, la recomendada): una palabra corta,
   propia o inventada, que se dice igual en los dos idiomas, para Colombia,
   Latinoamérica y la empresa de EE. UU.
-- **Que no diga «motor».** También venden partes, cajas y diferenciales, y
-  después más: el nombre tiene que caberles a todos.
+- ~~**Que no diga «motor».** También venden partes, cajas y diferenciales, y
+  después más: el nombre tiene que caberles a todos.~~ **Cambió el 11 dic:**
+  puede llevar «motor» («puede ser algo con la palabra motor»). Lo que no
+  puede es amarrar el negocio al diésel: «si me piden luego uno para una
+  toyota lo traigo».
 - **Que prometa «con ellos no quedo mal»**, lo primero que debe pensar el
   mecánico (4 dic, la recomendada).
 - **Con el filo del gremio.** Los mecánicos llaman a cada motor por su
@@ -366,7 +377,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
-| 2 | El nombre | Elegir entre los de las dos vueltas (`docs/nombre.md`). |
+| 2 | El nombre | Elegirlo (`docs/nombre.md`): la tercera vuelta, con Miramotor recomendada, o uno de la lista corta con su .com. |
 | 3 | El logo | Aprobarlo. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |

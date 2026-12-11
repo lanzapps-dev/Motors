@@ -21,8 +21,10 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   **Torka** de respaldo. El 11 dic: «aun no se el nombre, piensa mas
   opciones». Segunda vuelta, en el mismo archivo: siete nombres nuevos en tres
   direcciones, con **Impronta** recomendada. **Lista corta, el mismo 11 dic:
-  Impronta, Franca y Torka** (abajo). Cuando decida, un abogado de marcas
-  confirma que se puede registrar, antes del logo.
+  Impronta, Franca y Torka** (abajo). Después pidió el .com sí o sí y una
+  sola palabra al estilo Lanzapps (abajo): tercera vuelta, con **Miramotor**
+  («Mira tu motor») recomendada. Cuando decida, un abogado de marcas confirma
+  que se puede registrar, antes del logo.
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago y cómo llegan hoy los clientes (`docs/plan.md`
@@ -134,9 +136,10 @@ no lo corrigió.
 | ¿Qué debe pensar un mecánico al ver la marca por primera vez? | «Con ellos no quedo mal» (la recomendada) |
 
 Afecta a: las marquitas, la garantía y los papeles (`docs/plan.md` §1); los
-talleres, su precio especial y quién ve los precios (§2 y §6); el nombre, que
-no dice «motor», suena igual en español e inglés y promete «con ellos no
-quedo mal» (§3); las dos empresas y las marcas ajenas (§11 y `CLAUDE.md` §4).
+talleres, su precio especial y quién ve los precios (§2 y §6); el nombre,
+~~que no dice «motor»~~ (11 dic: ahora puede decirlo, abajo), suena igual en
+español e inglés y promete «con ellos no quedo mal» (§3); las dos empresas y
+las marcas ajenas (§11 y `CLAUDE.md` §4).
 
 ---
 
@@ -157,3 +160,38 @@ varios:
 
 Afecta a: la vuelta final del nombre, entre los tres que marcó: **Impronta,
 Franca y Torka** (`docs/nombre.md`).
+
+---
+
+## 11 dic 2026 · El nombre: el .com, sí o sí, y una sola palabra como Lanzapps
+
+**Lo que dijo** después de ver Impronta, Franca y Torka frente a frente. No
+contestó con cuál se quedaba (las opciones eran «Impronta», «Franca», «Torka»
+y «La prueba primero»); escribió, en cuatro mensajes seguidos:
+
+> «pero recuerda que no solo es para colombia debe ser un .com si o si y puede
+> ser diesel pero si me piden luego uno para una toyota lo traigo»
+>
+> «puede ser algo con la palabra motor, pero si la palabra sola dice todo en
+> una sola seria genial»
+>
+> «pero que tenga el .com, asi como hicimos con lanzapps, lanza tu app»
+>
+> «puede tener un complemento que lo termine»
+
+**Lo que cambia en la vara del nombre** (`docs/plan.md` §3 y `docs/nombre.md`
+§2):
+
+- **El .com, sí o sí**, porque el negocio es para todos los países, no solo
+  para Colombia.
+- **Que no amarre el negocio al diésel**: también puede traer el motor de un
+  Toyota.
+- **Puede llevar «motor».** «Que no diga motor» era un criterio del plan del
+  4 dic; queda tachado.
+- **Mejor si es una sola palabra que lo diga todo, como Lanzapps** («lanza» y
+  «apps» juntas, con su frase, «lanza tu app»), y puede llevar un complemento
+  que la termine.
+
+Afecta a: la tercera vuelta del nombre (`docs/nombre.md` §0), con
+**Miramotor** («Mira tu motor») recomendada, y Pidemotor y Motorigen; y, de su
+lista corta, Impronta Motors.
