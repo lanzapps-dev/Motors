@@ -48,7 +48,7 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 
 1. El negocio — hecho el 4 dic: el plan y 16 respuestas. Lo que falta se
    pregunta en su etapa (`docs/plan.md` §12).
-2. **El nombre** — en curso («lo primero es encontrar un nombre»). Cuatro
+2. **El nombre** — en curso («lo primero es encontrar un nombre»). Seis
    vueltas en `docs/nombre.md`: 4 dic, Probo, con Certo y Torka; 11 dic,
    siete más, con Impronta recomendada, de las que marcó Impronta, Franca y
    Torka; el mismo 11 dic, con el .com sí o sí y al estilo Lanzapps,
@@ -56,8 +56,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    inglés, Miramotor con su versión Mira Motors. Después pidió pensarlo con
    todo el contexto (EE. UU., los repuestos, la gasolina después, todo usado
    y el buscador): **Mira Motors**, escrito Miramotors, si se compra
-   miramotors.com; si no, Miramotor. Con el buscador de seriales
-   (`docs/buscador-de-seriales.md`).
+   miramotors.com; si no, Miramotor. Y la sexta, con el .com al precio
+   normal, el diésel sí y «un nombre muy creativo»: **Motorigen** (motor y
+   origen), con Franca Diesel e Importamotor de respaldo. Con el buscador de
+   seriales (`docs/buscador-de-seriales.md`).
 3. El logo.
 4. El manual de marca.
 5. La página web.

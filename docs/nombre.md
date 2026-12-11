@@ -27,9 +27,128 @@ Etapa 2 del plan (`docs/plan.md` §3). **Espera la decisión del dueño.**
   precios (§10); miramotors.com cuesta 7.295 dólares. Pidió hablar primero: el
   cliente es el que busca para pedir sus repuestos —el camionero, el mecánico
   o el taller—, y puede llegar a ser una app (`docs/decisiones.md`).
+- **Sexta vuelta, 11 dic 2026:** el .com al precio normal, el diésel sí
+  («mejor un solo nicho»), una palabra de la importación y «un nombre muy
+  creativo» con las palabras ya probadas. La recomendada es **Motorigen**
+  —motor y origen—, con Franca Diesel e Importamotor de respaldo (la sección
+  de abajo).
 
 Cuando el dueño decida, su respuesta va a `docs/decisiones.md` y este archivo
 dice cuál quedó.
+
+---
+
+## La sexta vuelta: muy creativa, al precio normal.
+
+El 11 dic, después de buscar en GoDaddy, el dueño cambió otra vez la vara
+(`docs/decisiones.md`):
+
+> «mira este como marca, pero no toca es probar con uno que cueste lo normal,
+> lo de limitar a diesel no me molesta mejor un solo nicho hay caben
+> camionetas taambien y carros, la otra es meter la palabra relacionada a las
+> importaciones, hasta el momento solo nos sirve el de compramotores, pero
+> quizas con las palabras que tenemos alguna abreviacion o palabra pegajosa
+> que nos funcione, revisalo a ver»
+>
+> «no solo de ese de las palabras que hemos probado, tienes bastantes, para
+> buscar un nombre muy creativo»
+
+**La vara de esta vuelta:**
+
+- **El .com, al precio normal.** Nada de comprarle el dominio a nadie: queda
+  fuera Mira Motors con miramotors.com, que cuesta 7.295 dólares.
+- **El diésel, sí.** Mejor un solo nicho, y en él caben los camiones, las
+  camionetas y los carros.
+- **Puede llevar una palabra de la importación.**
+- **Pegajosa o abreviada, y muy creativa**, hecha con las palabras que ya se
+  probaron en las vueltas anteriores.
+
+Se revisaron unas noventa combinaciones (§10).
+
+### Las dos que trajo el dueño.
+
+- **Torkemotors** («este como marca»): el .com está libre, y «torque» es
+  palabra del gremio: la fuerza del motor, lo que más tiene un diésel. Pero
+  tiene tres problemas. **Tork Motors** existe: fabrica motos eléctricas en la
+  India, y Torke Motors se le parece en una letra y en el mismo ramo. Quien
+  oiga «torque» escribirá torquemotors.com, que tiene dueño desde 1999. Y el
+  mismo GoDaddy lo partió como «TorkEMotors», motores eléctricos: lo
+  contrario de lo que vendemos.
+- **Compramotores**: el .com está libre y en español se entiende al
+  instante. Pero solo describe, y lo que solo describe no se puede registrar
+  como marca (§9): cualquiera podría llamarse casi igual. Se puede leer como
+  «compramos motores», dice solo motores, y compramotor.com, en singular, lo
+  registró alguien el 12 oct 2026 (todavía sin página).
+
+**Y las abreviaturas:** todas las cortas tienen dueño —mdi.com, imd.com,
+imdi.com, dimo.com, modi.com, impo.com, dimot.com, diemo.com—, y una sigla no
+le dice nada a nadie hasta que la marca es famosa.
+
+### La recomendada: Motorigen.
+
+**Cómo se arma.** Dos palabras que todos conocen, pegadas por la «or» que
+comparten: **motor** y **origen**. Es una palabra nueva, como Lanzapps, y
+salió del dueño: el 11 dic la escribió, «motoorigen».
+
+**Por qué es la que recomiendo:**
+
+1. **«Origen» es palabra de la importación.** País de origen, certificado de
+   origen: dice que el motor viene de fuera sin amarrarse a un país, y caben
+   los de EE. UU., los de Europa y los de China.
+2. **Dice lo que hace el buscador y lo que promete la hoja de vida:** de
+   dónde viene cada motor, de qué año es, con qué serial, y que no es robado.
+   Es la confianza dicha en una palabra: con ellos no quedo mal, porque se
+   sabe de dónde viene.
+3. **Es pegajosa y propia.** Se dice como «origen» (mo-to-RI-gen) y, como es
+   inventada, se registra como marca mejor que una palabra que describe; lo
+   confirma el abogado (§9).
+4. **Su .com está libre al precio normal, y todo lo que la rodea:**
+   motorigen.com, motororigen.com y motoorigen.com (como la escribió el
+   dueño, para que lleven al mismo sitio), y motorigen.co, .com.co, .lat,
+   .us y .com.mx. No encontré ningún negocio que se llame así.
+5. **El nicho va al lado.** «Motorigen · motores diésel importados»: en el
+   logo, en la página y en la tienda de apps, donde el camionero busca lo que
+   necesita.
+
+**La frase:** «El origen de su motor.» o «Sepa de dónde viene su motor.»
+
+**Cómo suena en boca del gremio:** «Lo saqué de Motorigen: metí el serial y
+vi de dónde venía.» «Pídalo en Motorigen.»
+
+**Lo que hay que saber, dicho igual de claro:**
+
+- **Tiene cuatro sílabas**, como Miramotor.
+- **No dice diésel.** Va en la frase de al lado, y así el nombre no se queda
+  corto si un día entran los de gasolina.
+- **En inglés se entiende a medias**: *origin* se parece a «origen».
+- **Alguno escribirá «Motororigen»:** por eso se registra también ese.
+
+### Las de respaldo.
+
+- **Franca Diesel** (francadiesel.com, libre). «Franca» es honrada y sin
+  rodeos, y en Colombia también suena a «zona franca», donde entra lo
+  importado. Con el diésel al lado, dice el nicho. Estaba en la lista corta
+  del dueño, y no encontré ningún negocio que se llame así.
+- **Importamotor** (importamotor.com, libre). Se lee en los dos idiomas: en
+  español, «importa motor» (y «su motor importa»); en inglés, *import a
+  motor*. Es un juego de palabras, como Lanzapps. En contra: está cerca de
+  describir, son cinco sílabas y los vecinos tienen dueño: importamotors.com
+  (registrado en 2025, sin página) e importmotor.com (desde 1997).
+
+**Con el diésel al lado, también quedaron libres** los otros dos de la lista
+corta, improntadiesel.com y torkadiesel.com (Torka, con el mismo problema de
+Tork Motors), y miradiesel.com.
+
+### Lo que no sirve, y por qué.
+
+- **Dieselimport y Dieselimports** (libres): en inglés, *diesel imports* es
+  la importación de combustible.
+- **Dieselpuerto** (libre): suena a puerto de combustible.
+- **Traemotor** (libre): se puede leer «traiga su motor», como un taller.
+- **Dieseguro y Dieselegal** (libres): «seguro» se lee como póliza, y decir
+  «legal» en el nombre hace dudar.
+- **Dieselecto** (libre): «selecto» promete calidad, y se venden motores que
+  no giran (§2).
 
 ---
 
@@ -104,8 +223,9 @@ tienen la caja.»
 
 Con eso, dos caminos:
 
-1. **Mira Motors, comprando miramotors.com.** El recomendado, si el precio le
-   cuadra al dueño.
+1. ~~**Mira Motors, comprando miramotors.com.** El recomendado, si el precio le
+   cuadra al dueño.~~ El dueño, el mismo día: «no toca es probar con uno que
+   cueste lo normal» (la sexta vuelta).
 2. **Miramotor, con miramotor.com, que está libre.** El mismo nombre en
    singular; el plural se puede comprar después, si sigue en venta.
 
@@ -441,10 +561,15 @@ incompletos y para repuestos. Un nombre que prometa que el motor está bueno
 que prometa la verdad les sirve a todos.
 
 Y el 11 dic el dueño cambió la vara (`docs/decisiones.md`): **un .com, sí o
-sí, para todos los países**; **que no amarre el negocio al diésel** («si me
-piden luego uno para una toyota lo traigo»); **puede llevar «motor»**; y,
-mejor, **una sola palabra que lo diga todo, como Lanzapps**, que puede tener
-«un complemento que lo termine».
+sí, para todos los países**; ~~**que no amarre el negocio al diésel** («si me
+piden luego uno para una toyota lo traigo»)~~ (cambió el mismo día);
+**puede llevar «motor»**; y, mejor, **una sola palabra que lo diga todo, como
+Lanzapps**, que puede tener «un complemento que lo termine».
+
+Y el mismo día, en la sexta vuelta: **el .com, al precio normal**; **el
+diésel, sí** («mejor un solo nicho hay caben camionetas taambien y carros»);
+**puede llevar una palabra de la importación**; y, mejor, **pegajosa o
+abreviada, muy creativa**, con las palabras ya probadas.
 
 ---
 
@@ -833,6 +958,21 @@ columna, del RDAP de Verisign el mismo día):
 | dieselused.com | Libre, al precio normal | Libre |
 | motorstrucks.com | Libre, al precio normal | Libre |
 
+**Sexta vuelta, 11 dic** (al precio normal: libre es que nadie lo ha
+registrado):
+
+| Dominio | Estado |
+|---|---|
+| motorigen.com, motororigen.com, motoorigen.com | Libres |
+| motorigen.co, motorigen.com.co, motorigen.lat, motorigen.us, motorigen.com.mx | Libres (por DNS) |
+| francadiesel.com, francadiesel.co, francadiesel.com.co, importamotor.com, importamotores.com, importatumotor.com, importmotores.com | Libres |
+| improntadiesel.com, torkadiesel.com, miradiesel.com, miratudiesel.com, netodiesel.com, probodiesel.com, firmediesel.com, lupadiesel.com, sellodiesel.com, certodiesel.com, sociodiesel.com, origendiesel.com, dieselorigen.com | Libres |
+| torkemotors.com, torkemotor.com, torkamotors.com, dieseltork.com, dieselimport.com, dieselimports.com, importadiesel.com, dieselpuerto.com, dieselya.com, dieselfranco.com, dieselnorte.com, motornorte.com, nortemotor.com, traemotor.com, traemotores.com, dieselecto.com, dieselegal.com, dieseguro.com, midemotor.com, motimp.com | Libres |
+| torquemotors.com (desde 1999), torquemotor.com, torkmotors.com (una página de fútbol de Vietnam), importmotors.com, importmotor.com (desde 1997), importamotors.com (desde 2025), motorimport.com, motorimports.com, importdiesel.com (desde octubre de 2026), dieselport.com, motorport.com | Ocupados |
+| compramotor.com (desde el 12 oct 2026), usadiesel.com, dieselusa.com, dimport.com, dimports.com, dieselmotors.com, dieselmotor.com, motorlisto.com, dieselclaro.com, torkdiesel.com, torquediesel.com, dieseltorque.com, dieselcheck.com, dieselbase.com, dieselhub.com, dieseltrader.com, importruck.com, importrucks.com | Ocupados |
+| motorigin.com, dieselect.com, dieselo.com, motorecord.com, motorvida.com, veradiesel.com, dieselia.com, rediesel.com | Ocupados |
+| mdi.com, imd.com, imdi.com, dimo.com, modi.com, impo.com, dimot.com, diemo.com | Ocupados |
+
 Los registros de marcas no se pudieron consultar desde aquí: TMview, el
 buscador europeo que reúne varias oficinas, rechaza las consultas
 automáticas. Lo hace el abogado (§9).
@@ -897,6 +1037,17 @@ automáticas. Lo hace el abogado (§9).
   dirección, que lleva a [HugeDomains](https://www.hugedomains.com/domain_profile.cfm?d=miramotors.com).
   Su precio y los de los demás dominios de §10: las capturas de GoDaddy que
   mandó el dueño el 11 dic.
+- Tork Motors, que fabrica motos eléctricas en la India:
+  [Autocar India](https://www.autocarindia.com/bike-news/tork-motors-not-your-typical-ev-start-up-423445)
+  y [91wheels](https://www.91wheels.com/bikes/tork).
+- Importamotor: una búsqueda en internet, sin ningún negocio con ese nombre.
+  Lo más cercano: [Importadora Todo Motor de México (Seair)](https://seair.co.in/us-importers/importadora-todo-motor-de-m-exico-s.aspx)
+  y [«impamotors», en Mercado Libre México](https://www.mercadolibre.com.mx/pagina/impamotors).
+- Franca Diesel: una búsqueda en internet, sin ningún negocio con ese nombre
+  (solo salió [«Francesca»](https://www.thedrum.com/creative-works/project/diesel-francesca),
+  una campaña de la marca de ropa Diesel).
+- TorkEMotors.com e ImportMotors.com: las capturas de GoDaddy que mandó el
+  dueño el 11 dic; los registros, el RDAP de Verisign.
 - Lo que no se puede registrar como marca:
   [Decisión 486 de la Comunidad Andina, art. 135](https://www.comunidadandina.org/StaticFiles/DocOf/DEC486.pdf)
   y [15 U.S.C. §1052 (Cornell LII)](https://www.law.cornell.edu/uscode/text/15/1052).

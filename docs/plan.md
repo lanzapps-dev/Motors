@@ -203,7 +203,9 @@ dic: «puede tambien ser un nombre en ingles»): sigue Miramotor, con su
 versión en inglés, Mira Motors. Con todo el contexto (11 dic: «analiza mejor
 el nombre simple que necesitamos»): **Mira Motors**, escrito Miramotors, si
 se compra miramotors.com, que está en venta; si no, Miramotor, con su .com
-libre. Espera la decisión del dueño.
+libre. Sexta vuelta (11 dic: el .com al precio normal, el diésel sí, la
+importación y «un nombre muy creativo»): **Motorigen** recomendada, con
+Franca Diesel e Importamotor de respaldo. Espera la decisión del dueño.
 
 **Lo que debe tener:**
 
@@ -214,20 +216,26 @@ libre. Espera la decisión del dueño.
   palabra sola dice todo en una sola seria genial»): «lanza» y «apps» juntas,
   y la frase que la abre, «lanza tu app». Puede tener «un complemento que lo
   termine».
-- **Con su .com, sí o sí** (11 dic): el negocio es para todos los países, no
-  solo para Colombia.
+- **Con su .com, sí o sí, y al precio normal** (11 dic): el negocio es para
+  todos los países, no solo para Colombia; y «no toca es probar con uno que
+  cueste lo normal», sin comprarle el dominio a nadie.
 - **Igual en español e inglés** (4 dic, la recomendada): una palabra corta,
   propia o inventada, que se dice igual en los dos idiomas, para Colombia,
   Latinoamérica y la empresa de EE. UU. Y puede ser en inglés (11 dic: «el
   latino ama y respeta lo americano o ingles»).
 - ~~**Que no diga «motor».** También venden partes, cajas y diferenciales, y
   después más: el nombre tiene que caberles a todos.~~ **Cambió el 11 dic:**
-  puede llevar «motor» («puede ser algo con la palabra motor»). Lo que no
+  puede llevar «motor» («puede ser algo con la palabra motor»). ~~Lo que no
   puede es amarrar el negocio al diésel: «si me piden luego uno para una
-  toyota lo traigo».
+  toyota lo traigo».~~ **Y cambió otra vez el 11 dic:** el diésel, sí («lo de
+  limitar a diesel no me molesta mejor un solo nicho hay caben camionetas
+  taambien y carros»).
 - **Que le quepa a todo el negocio** (11 dic): también compran en EE. UU.,
   se venden repuestos cuando los hay, hoy es diésel y mañana también
   gasolina, todo es usado y está el buscador por VIN o por serial.
+- **Puede llevar una palabra de la importación**, y mejor si es pegajosa o
+  una abreviación, muy creativa (11 dic: «para buscar un nombre muy
+  creativo»).
 - **Que prometa «con ellos no quedo mal»**, lo primero que debe pensar el
   mecánico (4 dic, la recomendada).
 - **Con el filo del gremio.** Los mecánicos llaman a cada motor por su
@@ -394,7 +402,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | # | Etapa | Lo que necesito de ti |
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
-| 2 | El nombre | Elegirlo (`docs/nombre.md`): Mira Motors, recomendada, si se compra miramotors.com, o Miramotor, con su .com libre; o uno de las otras vueltas. |
+| 2 | El nombre | Elegirlo (`docs/nombre.md`): Motorigen, recomendada, o Franca Diesel o Importamotor, de respaldo; o uno de las otras vueltas. |
 | 3 | El logo | Aprobarlo. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |

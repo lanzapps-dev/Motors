@@ -31,8 +31,11 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   miramotors.com, que está en venta; si no, **Miramotor**, con su .com libre
   (`docs/nombre.md`, «Con todo el contexto»). Después buscó ocho dominios
   en GoDaddy —miramotors.com cuesta 7.295 dólares— y pidió hablar primero
-  (abajo). Cuando decida, un abogado de marcas confirma que se puede registrar, antes
-  del logo.
+  (abajo). Después: el .com al precio normal, el diésel sí, una palabra de la
+  importación y «un nombre muy creativo» (abajo). Sexta vuelta, con
+  **Motorigen** recomendada, y Franca Diesel e Importamotor de respaldo
+  (`docs/nombre.md`, «La sexta vuelta»). Cuando decida, un abogado de marcas
+  confirma que se puede registrar, antes del logo.
 - **El buscador de seriales**, idea suya del 11 dic (abajo): que con el
   serial se vea el año del motor, y guardar lo público o hacer un puente a
   las bases de las marcas. La propuesta, con lo que dice el número de cada
@@ -314,3 +317,41 @@ Afecta a: el nombre (`docs/nombre.md`, «Con todo el contexto» y §10), y quiz�
 al cliente: el 4 dic el camionero «no es nuestro foco», y ahora lo nombra con
 el mecánico y el taller. Pidió hablar primero: se le pregunta antes de cambiar
 nada.
+
+---
+
+## 11 dic 2026 · El .com al precio normal, el diésel sí y un nombre muy creativo
+
+**Lo que dijo** después de la conversación sobre los ocho dominios, con tres
+capturas de GoDaddy —TorkEMotors.com, libre a 22,99 dólares al año, e
+ImportMotors.com, ocupado (GoDaddy cobra 99,99 dólares solo por intentar
+negociarlo)—:
+
+> «mira este como marca, pero no toca es probar con uno que cueste lo normal,
+> lo de limitar a diesel no me molesta mejor un solo nicho hay caben
+> camionetas taambien y carros, la otra es meter la palabra relacionada a las
+> importaciones, hasta el momento solo nos sirve el de compramotores, pero
+> quizas con las palabras que tenemos alguna abreviacion o palabra pegajosa
+> que nos funcione, revisalo a ver»
+
+Y, mientras se revisaba:
+
+> «no solo de ese de las palabras que hemos probado, tienes bastantes, para
+> buscar un nombre muy creativo»
+
+**Lo que decidió:**
+
+- **El .com, al precio normal.** Queda fuera Mira Motors comprando
+  miramotors.com (7.295 dólares).
+- **El diésel, sí**: «mejor un solo nicho», y caben camionetas y carros. Se
+  tacha «que no amarre el negocio al diésel» (`docs/plan.md` §3 y
+  `docs/nombre.md` §2).
+- **Puede llevar una palabra de la importación**, y mejor si es una palabra
+  pegajosa o una abreviación, muy creativa, hecha con las palabras ya
+  probadas.
+
+Sigue sin contestar si el camionero pasa a ser cliente igual que el taller
+(la sección de arriba).
+
+Afecta a: la sexta vuelta (`docs/nombre.md`, «La sexta vuelta»), con
+**Motorigen** recomendada, y Franca Diesel e Importamotor de respaldo.

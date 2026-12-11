@@ -104,9 +104,11 @@ conviene traer.
 
 ## 5 · Por qué le sirve al nombre.
 
-Con el buscador, **Mira Motors** (o Miramotor) deja de ser solo una promesa
-y se vuelve lo que la gente hace en la página: «Mire su motor: escriba el
-serial» (`docs/nombre.md`, «Con todo el contexto», y §0a).
+Con el buscador, el nombre deja de ser solo una promesa y se vuelve lo que la
+gente hace en la página. Con **Motorigen**, la recomendada de la sexta
+vuelta: «Sepa de dónde viene su motor: escriba el serial» (`docs/nombre.md`,
+«La sexta vuelta»). Con Mira Motors o Miramotor, de las vueltas anteriores:
+«Mire su motor: escriba el serial».
 
 ---
 
