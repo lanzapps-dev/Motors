@@ -78,7 +78,7 @@ palabras y a la misma vista, lo bueno y lo malo:
 
 | Dato | Las marquitas |
 |---|---|
-| **Cómo arranca** | Encendido, con video · Gira, sin encender · No gira |
+| **Cómo arranca** | Encendido, con video · Gira, sin encender · No gira · *Por probar*, el que acaba de llegar (propuesta del 12 dic, `docs/linea.md` §4) |
 | **Cómo viene** | Usado · Remanufacturado |
 | **Si está completo** | Completo · Incompleto (y qué le falta) |
 | **Garantía** | Con garantía, de 1 a 3 meses (solo los encendidos) · Sin garantía |
@@ -273,7 +273,8 @@ El nombre en mayúsculas, con la letra Barlow; la segunda O —donde empieza
 «origen»— con su esquina de arriba a la izquierda cortada; debajo, siempre,
 **«MOTORES DIÉSEL IMPORTADOS»**, para que nadie lo lea como una marca de
 motos; la placa, con la misma esquina, y el símbolo: la placa con esa O.
-Dibujada y enseñada en siete usos (`marca/propuesta/`); espera al dueño.
+Dibujada y enseñada en siete usos (`marca/propuesta/`), y **aprobada el 12
+dic**. El color, propuesto el mismo día: `docs/linea.md`.
 
 - **Un símbolo que nazca del negocio: la placa.** La placa del motor, la que
   lleva su serial, une el producto con la marca: el logo vive en la placa de
@@ -301,7 +302,8 @@ sinceros y generando confianza tambien». Lleva:
 
 - La promesa y la historia, en pocas líneas.
 - El nombre y el logo: versiones, tamaños, espacio alrededor y fondos.
-- Los colores, con sus códigos para pantalla e impresión.
+- Los colores, con sus códigos para pantalla e impresión (la propuesta del
+  12 dic: `docs/linea.md`).
 - La letra: la de los textos y la de los datos (seriales, lecturas, fechas).
 - La fotografía: siempre el motor de verdad, bien iluminado, con el serial a la
   vista.
@@ -414,7 +416,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
-| 3 | El logo | Aprobar el logo dibujado y sus usos (`docs/logo.md`, `marca/propuesta/`). |
+| 3 | El logo | Aprobado el 12 dic. Falta aprobar el color (`docs/linea.md`) para hacer los archivos finales. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |

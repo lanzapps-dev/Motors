@@ -16,12 +16,16 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El logo.** **La placa de origen** (`docs/logo.md`), dibujada el 11 dic y
-  enseñada en siete usos (`marca/propuesta/usos/`), con **«MOTORES DIÉSEL
-  IMPORTADOS»** siempre al lado del nombre, para que nadie lo lea como una
-  marca de motos (abajo). Espera su sí, o lo que quiera cambiarle, antes de
-  hacer los archivos finales. Y la frase de la marca, **«Original desde su
-  origen.»** (`docs/nombre.md`, «El elegido»).
+- **La línea de color, y la marquita «Por probar».** Propuestas el 12 dic
+  (`docs/linea.md`), cuando aprobó el logo (abajo), y enseñadas en la vitrina,
+  la hoja de vida de un motor y el celular (`marca/propuesta/usos/`, del 7 al
+  10): grafito y aluminio, como la placa; **azul petróleo** para lo que se
+  hace, y cuatro marcas —verde, ámbar, gris y grafito— para decir cómo está
+  cada motor. «Por probar» es la del motor que acaba de llegar, lo que pidió
+  ver con «si no se ha probado». Esperan su sí, o lo que quiera cambiarles,
+  para llevarlas al manual y hacer los archivos finales del logo.
+- **La frase de la marca, «Original desde su origen.»** (`docs/nombre.md`,
+  «El elegido»). La toca también lo de los remanufacturados (abajo).
 - **El nombre: elegido el 11 dic, Motorigen** (abajo), después de seis
   vueltas, desde Probo el 4 dic (`docs/nombre.md`). Lo que queda: que un
   abogado de marcas confirme que se puede registrar, en Colombia y en EE. UU.,
@@ -440,3 +444,53 @@ Afecta a: `docs/logo.md` (el descriptor, las versiones, los usos, cómo está
 hecho y los logos del gremio), `marca/` (los archivos de la propuesta y los
 programas que la dibujan), `docs/cliente.md` (el cliente), `docs/plan.md`
 §2, §4, §10 y §11, `CLAUDE.md` y `README.md`.
+
+---
+
+## 12 dic 2026 · El logo, aprobado, y cómo se ve la línea con color
+
+**Lo que dijo**, después de ver el logo en sus siete usos, con «Motores diésel
+importados» al lado del nombre:
+
+> «Me gusta y como se vería la parte de venderles, y también la parte donde va
+> cada motor y dice si está prendido o si no se ha probado si tiene garantía
+> todo eso que pensamos para ver cómo la línea le mete algo de color»
+
+**Lo que decidió:** **el logo, aprobado** («Me gusta»): la placa de origen, en
+un solo color, con «MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre
+(`docs/logo.md`).
+
+**Lo que pidió ver:**
+
+- **La parte de venderles**: la vitrina para el taller, con el precio taller,
+  y cómo se compra.
+- **La parte de cada motor**: la hoja de vida, con sus marquitas —si está
+  prendido, si no se ha probado, si tiene garantía—.
+- **Cómo la línea le mete algo de color.**
+
+**Lo que se le enseña, y espera su sí** (`docs/linea.md`; las imágenes, del 7
+al 10 en `marca/propuesta/usos/`):
+
+- **La línea**: grafito y aluminio, como la placa; **azul petróleo**
+  (`#0B5C6B`) para lo que se hace —apartar, registrarse, buscar—, y cuatro
+  marcas para las marquitas: verde, lo que se probó y se respalda; ámbar, lo
+  que tiene una reserva; gris, lo que se vende sin promesa, y grafito, el
+  dato. Ningún rojo: es el de Cummins y el de Isuzu, y en un motor usado se
+  lee como alarma.
+- **La vitrina** del taller registrado, **la hoja de vida** de un motor y **el
+  celular**: lo que ve quien no se ha registrado, la hoja de vida y la compra
+  paso a paso, después del anticipo.
+- **«Por probar», una marquita nueva**, para «si no se ha probado»: el motor
+  que acaba de llegar y todavía no se prueba. Va en «Cómo arranca», en ámbar,
+  y su garantía dice «se define al probarlo»; al probarlo pasa a una de las
+  tres de siempre.
+- Los datos de las pantallas son de muestra: el serial, el precio, las
+  lecturas, las fechas y el NIT.
+
+**Lo que sigue:** con su sí al color, el manual de marca (etapa 4) y los
+archivos finales del logo, en un color y en color, de una vez. Antes de los
+archivos finales, conviene que el abogado de marcas confirme el nombre.
+
+Afecta a: `docs/linea.md` (nuevo), `docs/logo.md` (aprobado), `docs/plan.md`
+§1, §4, §5 y §10, `marca/` (`pantallas.py`, `foto_usos.cjs` y las imágenes
+del 7 al 10), `CLAUDE.md` y `README.md`.

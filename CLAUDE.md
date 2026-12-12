@@ -64,10 +64,12 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    normal, el diésel sí y «un nombre muy creativo»: **Motorigen** (motor y
    origen), con Franca Diesel e Importamotor de respaldo. Con el buscador de
    seriales (`docs/buscador-de-seriales.md`).
-3. **El logo** — en curso: **la placa de origen**, con «MOTORES DIÉSEL
-   IMPORTADOS» siempre al lado del nombre (11 dic: «que es de motores y no de
-   motos»), dibujada y enseñada en siete usos (`docs/logo.md`,
-   `marca/propuesta/`); espera al dueño.
+3. **El logo** — aprobado el 12 dic («Me gusta»): **la placa de origen**, con
+   «MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre (11 dic: «que es de
+   motores y no de motos»), en siete usos (`docs/logo.md`,
+   `marca/propuesta/`). Falta el color —la línea, con la vitrina, la hoja de
+   vida y el celular (`docs/linea.md`)—, que espera al dueño, y con él los
+   archivos finales.
 4. El manual de marca.
 5. La página web.
 6. El CRM.
@@ -138,15 +140,19 @@ etapa de la página web.
 - `docs/nombre.md` — la etapa 2: el nombre elegido, Motorigen, lo que dice y
   su frase, lo que sigue con él, la plataforma de marca, las seis vueltas y
   cómo se revisaron los dominios, para repetirlo.
-- `docs/logo.md` — la etapa 3: el logo propuesto, sus versiones y sus usos,
-  cómo está hecho, lo que se descartó y por qué, y lo que sigue.
+- `docs/logo.md` — la etapa 3: el logo, aprobado el 12 dic, sus versiones y
+  sus usos, cómo está hecho, lo que se descartó y por qué, y lo que sigue.
+- `docs/linea.md` — la línea de color, en propuesta (12 dic): los colores con
+  su contraste, las cuatro marcas de las marquitas, «Por probar» y las
+  pantallas —la vitrina, la hoja de vida y el celular—, con cómo están
+  hechas.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).
-- `marca/` — los archivos del logo: `propuesta/` (los SVG y los siete usos,
-  mientras el dueño no apruebe), `herramientas/` (los programas que los
-  dibujan), `letras/` (Barlow, con su licencia) y `LEEME.md` (cómo volver a
-  sacarlos).
+- `marca/` — los archivos del logo: `propuesta/` (los SVG, los siete usos y,
+  del 7 al 10, las pantallas con color, hasta que estén los finales),
+  `herramientas/` (los programas que los dibujan), `letras/` (Barlow, con su
+  licencia) y `LEEME.md` (cómo volver a sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
   serial de cada marca, de dónde sale cada dato y qué se puede montar.
 - `README.md` — la portada del repositorio en GitHub.

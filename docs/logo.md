@@ -4,7 +4,9 @@ Etapa 3 del plan (`docs/plan.md` §4). **La dirección, la placa de origen, se
 propuso en texto el 11 dic 2026 y el mismo día se dibujó una vez, en SVG, y
 se enseñó en siete usos** (abajo, «Los usos»), porque el dueño pidió verla
 antes de aprobarla: «Déjame ver cómo se ve tu idea en el uso práctico».
-**Espera su sí.** Los archivos están en `marca/propuesta/`.
+**Aprobado el 12 dic** («Me gusta»), en un solo color y con su descriptor.
+Los archivos están en `marca/propuesta/`; los finales se hacen cuando apruebe
+el color (`docs/linea.md`).
 
 El nombre es **Motorigen** (`docs/nombre.md`, «El elegido»), y el dueño vio en
 él tres lecturas: motor y origen; motor y original, también en inglés
@@ -87,10 +89,12 @@ nombre ya cuenta las tres lecturas.
 | Que no se lea como una marca de motos (el dueño, 11 dic) | «MOTORES DIÉSEL IMPORTADOS», siempre al lado del nombre. |
 | Que se vea profesional y serio (el dueño, 11 dic) | Una letra de placa, un solo color, mucho aire y ningún adorno, con las mismas medidas en todos los usos. |
 
-**El color.** El logo se aprueba primero en un solo color, como se graba en el
-metal. El color de la marca se propone en el manual (etapa 4), lejos del rojo
-de Cummins y de Isuzu, del amarillo de Caterpillar y de los colores de
-Migrando y de Lanzapps.
+**El color.** El logo se aprobó en un solo color, como se graba en el metal.
+El color de la marca se propuso el 12 dic en `docs/linea.md`: el logo va en
+grafito sobre fondo claro y en blanco sobre grafito o sobre **azul petróleo**,
+y el ícono de la app, en azul petróleo; lejos del rojo de Cummins y de Isuzu,
+del amarillo de Caterpillar y de los colores de Migrando y de Lanzapps. Espera
+su sí.
 
 ---
 
@@ -205,10 +209,12 @@ de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
 
 1. Hecho el 11 dic: se dibujó una vez, en SVG, y se enseñó en siete usos
    (arriba).
-2. El dueño aprueba el logo, con su descriptor, o dice qué le cambia.
-3. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el
-   ícono de la app y el de la página, en SVG, PNG y PDF, en `marca/logo/`.
-4. El abogado de marcas confirma que el nombre se puede registrar, antes de
+2. Hecho el 12 dic: el dueño lo aprobó, con su descriptor («Me gusta»).
+3. El dueño aprueba el color (`docs/linea.md`).
+4. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el
+   ícono de la app y el de la página, en un color y en color, en SVG, PNG y
+   PDF, en `marca/logo/`.
+5. El abogado de marcas confirma que el nombre se puede registrar, antes de
    los archivos finales (`docs/plan.md` §3), y registra el logo, junto al
    nombre o después (`docs/nombre.md` §9).
 
