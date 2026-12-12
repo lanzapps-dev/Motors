@@ -2,15 +2,16 @@
 
 **El logo, la placa de origen, está aprobado** (12 dic 2026, `docs/logo.md`).
 Lo que hay aquí sigue siendo la propuesta: los archivos finales van a
-`marca/logo/` cuando el dueño apruebe el color (`docs/linea.md`).
+`marca/logo/` cuando se defina el color (`docs/estado.md`).
 
 - `propuesta/` — el logo en SVG, un formato de dibujo que se ve nítido en
   cualquier tamaño: `motorigen-horizontal.svg`, `motorigen-vertical.svg`,
   `motorigen-compacto.svg`, `motorigen-simbolo.svg` y `motorigen-nombre.svg`.
   Y `usos/`, una imagen por uso: la hoja del logo, la placa sobre el motor, el
   celular, la camisa, la puerta del taller aliado, la página web y la caja de
-  importación. Y del 7 al 10, la línea de color y sus pantallas: la vitrina,
-  la hoja de vida de un motor y el celular (`docs/linea.md`).
+  importación. Y del 7 al 10, la primera línea de color y sus pantallas: la
+  vitrina, la hoja de vida de un motor y el celular (`docs/linea.md`), a la
+  que el dueño dijo «No» el 12 dic (`docs/estado.md`).
 - `herramientas/` — los programas que dibujan todo eso:
   - `logo_svg.py` dibuja el logo con las letras de `letras/` convertidas en
     trazos y lo guarda en `propuesta/`.

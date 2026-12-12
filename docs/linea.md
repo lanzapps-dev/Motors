@@ -1,6 +1,12 @@
 # La línea: el color, las marquitas y las pantallas.
 
-**Propuesta del 12 dic 2026, que espera el sí del dueño** (`docs/decisiones.md`).
+**Primera versión, del 12 dic 2026. El dueño dijo «No» el mismo día**
+(`docs/decisiones.md`): pidió el estado del motor más simple y fácil de ver,
+como en las subastas de carros de EE. UU. La propuesta nueva, en texto, está
+en `docs/estado.md`. Lo de aquí queda como la primera versión; lo que se
+quede de ella —el grafito, el aluminio y el azul petróleo de los botones— se
+confirma con él.
+
 La pidió al aprobar el logo: «como se vería la parte de venderles, y también la
 parte donde va cada motor y dice si está prendido o si no se ha probado si tiene
 garantía todo eso que pensamos para ver cómo la línea le mete algo de color». Se

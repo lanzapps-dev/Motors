@@ -5,8 +5,8 @@ propuso en texto el 11 dic 2026 y el mismo día se dibujó una vez, en SVG, y
 se enseñó en siete usos** (abajo, «Los usos»), porque el dueño pidió verla
 antes de aprobarla: «Déjame ver cómo se ve tu idea en el uso práctico».
 **Aprobado el 12 dic** («Me gusta»), en un solo color y con su descriptor.
-Los archivos están en `marca/propuesta/`; los finales se hacen cuando apruebe
-el color (`docs/linea.md`).
+Los archivos están en `marca/propuesta/`; los finales se hacen cuando se
+defina el color (`docs/estado.md` y `docs/linea.md`).
 
 El nombre es **Motorigen** (`docs/nombre.md`, «El elegido»), y el dueño vio en
 él tres lecturas: motor y origen; motor y original, también en inglés
@@ -93,8 +93,10 @@ nombre ya cuenta las tres lecturas.
 El color de la marca se propuso el 12 dic en `docs/linea.md`: el logo va en
 grafito sobre fondo claro y en blanco sobre grafito o sobre **azul petróleo**,
 y el ícono de la app, en azul petróleo; lejos del rojo de Cummins y de Isuzu,
-del amarillo de Caterpillar y de los colores de Migrando y de Lanzapps. Espera
-su sí.
+del amarillo de Caterpillar y de los colores de Migrando y de Lanzapps. El
+mismo día dijo «No» a esa línea como se enseñó, y la propuesta nueva para el
+estado de los motores, como en las subastas de EE. UU., está en
+`docs/estado.md`.
 
 ---
 
@@ -210,7 +212,8 @@ de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
 1. Hecho el 11 dic: se dibujó una vez, en SVG, y se enseñó en siete usos
    (arriba).
 2. Hecho el 12 dic: el dueño lo aprobó, con su descriptor («Me gusta»).
-3. El dueño aprueba el color (`docs/linea.md`).
+3. El dueño define el estado de los motores y el color (`docs/estado.md`):
+   a la primera línea (`docs/linea.md`) le dijo «No» el 12 dic.
 4. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el
    ícono de la app y el de la página, en un color y en color, en SVG, PNG y
    PDF, en `marca/logo/`.

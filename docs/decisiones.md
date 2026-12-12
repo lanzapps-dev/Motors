@@ -16,14 +16,17 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **La línea de color, y la marquita «Por probar».** Propuestas el 12 dic
-  (`docs/linea.md`), cuando aprobó el logo (abajo), y enseñadas en la vitrina,
-  la hoja de vida de un motor y el celular (`marca/propuesta/usos/`, del 7 al
-  10): grafito y aluminio, como la placa; **azul petróleo** para lo que se
-  hace, y cuatro marcas —verde, ámbar, gris y grafito— para decir cómo está
-  cada motor. «Por probar» es la del motor que acaba de llegar, lo que pidió
-  ver con «si no se ha probado». Esperan su sí, o lo que quiera cambiarles,
-  para llevarlas al manual y hacer los archivos finales del logo.
+- **El estado de cada motor, como en las subastas de EE. UU.** El 12 dic dijo
+  «No» a la primera línea de color como se enseñó (`docs/linea.md`) y pidió
+  que el estado del motor se identifique fácil, como en las subastas (abajo).
+  La propuesta nueva, en texto (`docs/estado.md`): una luz por motor —verde,
+  amarilla, roja, o apagada mientras se prueba— con cuatro testigos debajo,
+  como los del tablero del camión. Espera su sí; con él se dibuja una vez, y
+  siguen el manual y los archivos finales del logo.
+- **Los repuestos por motor y quién los tiene cerca**, idea suya del 12 dic
+  (abajo): buscar la pieza según el motor y ver quién la tiene disponible en
+  su zona, con vendedores certificados. La propuesta y la pregunta de quién
+  vende en la página: `docs/repuestos.md`.
 - **La frase de la marca, «Original desde su origen.»** (`docs/nombre.md`,
   «El elegido»). La toca también lo de los remanufacturados (abajo).
 - **El nombre: elegido el 11 dic, Motorigen** (abajo), después de seis
@@ -491,6 +494,67 @@ al 10 en `marca/propuesta/usos/`):
 archivos finales del logo, en un color y en color, de una vez. Antes de los
 archivos finales, conviene que el abogado de marcas confirme el nombre.
 
+**Su respuesta, el mismo día: «No»** (abajo). Pidió el estado del motor más
+simple, como en las subastas de EE. UU.
+
 Afecta a: `docs/linea.md` (nuevo), `docs/logo.md` (aprobado), `docs/plan.md`
 §1, §4, §5 y §10, `marca/` (`pantallas.py`, `foto_usos.cjs` y las imágenes
 del 7 al 10), `CLAUDE.md` y `README.md`.
+
+---
+
+## 12 dic 2026 · «No»: el estado, como en las subastas, y el repuesto cerca
+
+**Lo que dijo** al leer la línea de color y la pregunta de si la aprobaba:
+
+> «No, debes simplificar más unos detalles muy creativos que se a fácil de
+> identificar el estado del motor como hacen en las subastas de carros en
+> EEUU»
+
+Y, mientras se investigaba lo de las subastas, dos mensajes más:
+
+> «Y la página como debe recomendar que tenemos vendedores certificados en su
+> zona que ofrecen lo que está buscando o algo así relacionado»
+
+> «Sii pero en el estado de los motores más el también  algo que les permita
+> encontrar un repuesto dentro de el tipo de motor que están buscando y
+> encontrar quien lo tiene disponible cerca de su zona»
+
+Se entiende como: sí, pero el foco está en el estado de los motores; y
+además, algo que les permita encontrar un repuesto para el tipo de motor que
+buscan y quién lo tiene disponible cerca de su zona.
+
+**Lo que decidió:** **«No» a la línea como se enseñó**: el estado de cada
+motor en seis marquitas con cuatro colores (`docs/linea.md`). No nombró lo
+demás —el grafito, el aluminio y el azul petróleo de los botones—, así que se
+propone que se quede y se le pregunta.
+
+**Lo que pidió:**
+
+- **Simplificar**, con detalles muy creativos, para que el estado del motor se
+  identifique fácil, **como en las subastas de carros de EE. UU.**
+- **Que la página recomiende vendedores certificados en la zona** de quien
+  busca, que ofrezcan lo que busca.
+- **Buscar un repuesto según el tipo de motor**, y ver quién lo tiene
+  disponible cerca.
+
+**Lo que se le propone, en texto, y espera su respuesta:**
+
+- **El estado** (`docs/estado.md`): como las luces de venta de las subastas
+  —comprobadas en la política de la NAAA y en Manheim—, una luz por motor:
+  verde, «Prende, con garantía»; amarilla, «Prende, con aviso»; roja, «Así
+  como está», y apagada, «Por probar»: la luz se prende con la prueba. Debajo,
+  cuatro testigos, como los del tablero del camión: arranque, garantía,
+  completo y papeles. La luz sale de la prueba, no la escoge nadie. El rojo
+  vuelve, porque en el semáforo es lo que se entiende sin pensar, pero solo en
+  la luz.
+- **Los repuestos** (`docs/repuestos.md`): se busca por el motor —o por su
+  serial, con «Mira tu motor»—, después la pieza, y sale quién la tiene, del
+  más cerca al más lejos, con vendedores certificados que Motorigen verifica,
+  con un sello con QR. La ley ya pide parte de eso (Ley 1480, art. 53). Y la
+  pregunta de quién vende en la página: la recomendada, los motores solo
+  nosotros y los repuestos también los vendedores certificados.
+
+Afecta a: `docs/estado.md` y `docs/repuestos.md` (nuevos), `docs/linea.md`
+(la primera versión, con su «No»), `docs/logo.md`, `docs/plan.md` §1, §2 y
+§10, `marca/LEEME.md`, `CLAUDE.md` y `README.md`.

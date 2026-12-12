@@ -78,7 +78,7 @@ palabras y a la misma vista, lo bueno y lo malo:
 
 | Dato | Las marquitas |
 |---|---|
-| **Cómo arranca** | Encendido, con video · Gira, sin encender · No gira · *Por probar*, el que acaba de llegar (propuesta del 12 dic, `docs/linea.md` §4) |
+| **Cómo arranca** | Encendido, con video · Gira, sin encender · No gira · *Por probar*, el que acaba de llegar (propuesta del 12 dic: la luz apagada, `docs/estado.md`) |
 | **Cómo viene** | Usado · Remanufacturado |
 | **Si está completo** | Completo · Incompleto (y qué le falta) |
 | **Garantía** | Con garantía, de 1 a 3 meses (solo los encendidos) · Sin garantía |
@@ -88,6 +88,10 @@ palabras y a la misma vista, lo bueno y lo malo:
 El precio va con las marquitas: uno que no gira o que se vende para repuestos
 cuesta mucho menos, y quien lo compra sabe por qué. Decir lo malo con la misma
 claridad que lo bueno es lo que hace creíble todo lo demás.
+
+**Cómo se ven** (12 dic): el dueño pidió el estado más simple, como en las
+subastas de carros de EE. UU. La propuesta, una luz por motor con cuatro
+testigos debajo, está en `docs/estado.md` y espera su sí.
 
 **Por qué funciona:**
 
@@ -186,6 +190,11 @@ los mecánicos.
    la empresa en Google con opiniones reales.
 7. **Pauta pequeña y medida** en Meta y Google, dirigida a talleres y mecánicos
    de cada ciudad, cuando la página ya esté.
+
+**Los repuestos por motor y quién los tiene cerca** (idea del dueño, 12 dic):
+buscar la pieza según el motor y ver quién la tiene disponible en su zona, con
+vendedores certificados. La propuesta y la pregunta de quién vende en la
+página: `docs/repuestos.md`, por decidir.
 
 ---
 
@@ -416,7 +425,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
-| 3 | El logo | Aprobado el 12 dic. Falta aprobar el color (`docs/linea.md`) para hacer los archivos finales. |
+| 3 | El logo | Aprobado el 12 dic. Falta definir el estado de los motores y el color (`docs/estado.md`) para hacer los archivos finales. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |

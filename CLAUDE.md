@@ -67,9 +67,12 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 3. **El logo** — aprobado el 12 dic («Me gusta»): **la placa de origen**, con
    «MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre (11 dic: «que es de
    motores y no de motos»), en siete usos (`docs/logo.md`,
-   `marca/propuesta/`). Falta el color —la línea, con la vitrina, la hoja de
-   vida y el celular (`docs/linea.md`)—, que espera al dueño, y con él los
-   archivos finales.
+   `marca/propuesta/`). Falta el color: a la primera línea (`docs/linea.md`)
+   le dijo «No» el 12 dic, y la propuesta nueva para el estado de los
+   motores, como en las subastas de EE. UU. (`docs/estado.md`), espera al
+   dueño; con ella, los archivos finales. Y una idea suya del mismo día, por
+   decidir: los repuestos por motor y quién los tiene cerca
+   (`docs/repuestos.md`).
 4. El manual de marca.
 5. La página web.
 6. El CRM.
@@ -142,10 +145,16 @@ etapa de la página web.
   cómo se revisaron los dominios, para repetirlo.
 - `docs/logo.md` — la etapa 3: el logo, aprobado el 12 dic, sus versiones y
   sus usos, cómo está hecho, lo que se descartó y por qué, y lo que sigue.
-- `docs/linea.md` — la línea de color, en propuesta (12 dic): los colores con
-  su contraste, las cuatro marcas de las marquitas, «Por probar» y las
-  pantallas —la vitrina, la hoja de vida y el celular—, con cómo están
-  hechas.
+- `docs/linea.md` — la línea de color, primera versión (12 dic), a la que el
+  dueño dijo «No»: los colores con su contraste, las cuatro marcas de las
+  marquitas, «Por probar» y las pantallas —la vitrina, la hoja de vida y el
+  celular—, con cómo están hechas.
+- `docs/estado.md` — el estado de cada motor, como en las subastas de EE. UU.
+  (propuesta del 12 dic, en texto): lo que hacen las subastas, con sus
+  fuentes, y la luz de cada motor con sus cuatro testigos.
+- `docs/repuestos.md` — los repuestos por motor y quién los tiene cerca (idea
+  del dueño, 12 dic): la propuesta, los vendedores certificados, lo que pide
+  la ley y la pregunta de quién vende en la página.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).
