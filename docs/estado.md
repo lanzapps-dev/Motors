@@ -24,9 +24,9 @@ nada hasta definirla con él; después se dibuja una vez.
   - **Azul — título ausente**: el papel de propiedad no está el día de la
     venta.
 
-  Manheim muestra estas luces en todos sus anuncios en línea desde el 11 dic
-  2025, en los resultados y en la página de cada carro, para ver el riesgo y
-  la garantía «at a glance»: de un vistazo.
+  Manheim las muestra en sus anuncios en línea desde el 11 dic 2025, cuando el
+  vendedor pone la luz, en los resultados y en la página de cada carro, para
+  ver el riesgo y la garantía «at a glance»: de un vistazo.
 - **La prueba al llegar** (visto en el buscador; las páginas de Copart no
   dejan descargarse para comprobarlo). Copart marca «Run & Drive» si al
   llegar a su patio el carro encendió, entró en cambio y se movió, y «Engine
