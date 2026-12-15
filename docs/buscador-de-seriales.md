@@ -19,7 +19,8 @@ Y su segunda pregunta, el mismo día, después de leer la primera respuesta
 > compre motores robados y muchas mas cosas»
 
 Y la tercera, el 15 dic: si con el serial se ve también el historial o la
-referencia, y si no, «mejor solo diésel» (§7).
+referencia, y si no, «mejor solo diésel» (§7). Y la cuarta, el mismo día: si
+se podrá revisar también la información de los Caterpillar y los Volvo (§8).
 
 **Estado: propuesta; espera la decisión del dueño.** Se construye en la etapa
 de la página web (`docs/plan.md` §6), y antes de lanzarlo lo revisa el abogado
@@ -46,14 +47,18 @@ adivina un año.
 | Marca | El número | Qué dice solo | El año |
 |---|---|---|---|
 | **Cummins** | 8 cifras, en la placa y en el bloque. | Que es un Cummins. | **No viene en el número.** Las «fórmulas» que circulan en internet se contradicen entre ellas. Lo da la base de Cummins, QuickServe Online —gratis para el dueño del motor, con cuenta—, que muestra la fecha de fabricación de cada serial. |
-| **Caterpillar** | Tres caracteres y siete cifras. | El prefijo dice el modelo y la fábrica: 6NZ, por ejemplo, es un C15. | Cada prefijo se fabricó entre unas fechas: da un rango, no el año. Las tablas las publican vendedores de repuestos; el año exacto lo tiene Caterpillar. |
+| **Caterpillar** | Un prefijo de tres caracteres y el número: en un ejemplo de Mitchell 1, BXS00782 es el prefijo BXS y el número 00782. Un vendedor de repuestos escribe que siguen siete cifras; el ejemplo tiene cinco. | El prefijo dice el modelo y la fábrica: 6NZ, por ejemplo, es un C15. | Cada prefijo se fabricó entre unas fechas: da un rango, no el año. Las tablas las publican vendedores de repuestos; el año exacto lo tiene Caterpillar, y en los de EE. UU. lo dice la etiqueta (abajo). |
 | **Detroit Diesel Serie 60** | Empieza por 06R. | Que es una Serie 60. | Por rangos de números, aproximado. El exacto lo tiene Detroit. |
+| **Volvo** (D11, D13, D16; y los Mack MP7 y MP8, del mismo grupo) | En su etiqueta y grabado en el motor. | Poco, solo. | **Lo dice su etiqueta**: el modelo, el año de modelo, la cilindrada y la fecha de fabricación (§8). |
 | **Isuzu** (NKR, NPR) | Estampado en el bloque. | Poco: el modelo va en una etiqueta en la tapa de válvulas. | No viene en el número: Isuzu remite a su distribuidor. |
 | **El camión, por su VIN** | 17 caracteres. | La marca, el modelo y la fábrica. | **Sí: la posición 10 es el año del modelo**, por norma federal de EE. UU. Y la base pública de NHTSA dice el motor con que salió, cuando el fabricante lo reportó. |
 
-**La placa también lo dice, a veces.** En EE. UU., la etiqueta de emisiones
-de los motores diésel pesados lleva el mes y el año de fabricación, salvo que
-el fabricante guarde ese registro aparte (40 CFR 86.095-35).
+**La etiqueta también lo dice.** En EE. UU., la etiqueta de emisiones de un
+motor diésel pesado, de cualquier marca, dice por norma **el año de modelo**
+(«This engine conforms to U.S. EPA regulations applicable to [año] Model Year
+New Heavy-Duty Engines»), la familia y la cilindrada; y el mes y el año de
+fabricación, salvo que el fabricante guarde ese registro aparte (40 CFR
+86.095-35; en la norma nueva, 40 CFR 1036.135).
 
 ---
 
@@ -128,7 +133,8 @@ decide es de quién es la información.
 | **EPA**, la agencia ambiental de EE. UU. | Cada motor pesado certificado allá, de 1982 a hoy: fabricante, año, familia, modelo, cilindrada, **potencia y torque** y, en los Cummins, su CPL. Desde 2015 son 7.077 versiones: 2.879 de Cummins, 945 de Volvo y Mack, 901 de Detroit, 832 de International y 321 de PACCAR. | **Sí**, gratis y sin cuenta. | **Sí**: se bajó y se leyó en esta revisión (dos archivos de 24 y 21 MB); se pone al día cada tres meses. | No hace falta: se guarda. |
 | **vPIC**, de NHTSA, la agencia de seguridad vial de EE. UU. | Por el VIN: marca, modelo, año y motor. Probado desde nuestro servidor: un VIN de Freightliner Cascadia 2017 contestó «Detroit Diesel DD15, 14,8 litros, diésel, 6 cilindros». | **Sí**, gratis, sin cuenta. | **Sí**: se baja entera. | **Sí**, y está probado. |
 | **QuickServe Online**, de Cummins | Por el serial: la placa, con la fecha de fabricación, el CPL, el modelo y la potencia. | **No**: es un producto que Cummins vende. Cuenta gratis con límites, y planes de 50 dólares la semana, 200 el mes o 1.200 el año (la captura que mandó el dueño de su tienda). | No: es lo que venden. | Técnicamente sí, entrando con nuestra cuenta; pero sería regalar lo que Cummins cobra. Solo con su permiso por escrito. |
-| **Caterpillar** | En parts.cat.com se busca por serial para comprar partes; la información técnica completa (SIS) pide cuenta. | En parte. | No. | Solo con su permiso. |
+| **Caterpillar** | En parts.cat.com se busca por serial para comprar partes; en su app, SIS2GO, por el serial, los manuales y las partes son gratis y la información de servicio pide suscripción (§8). | En parte. | No. | Solo con su permiso. |
+| **Volvo** | No tiene consulta pública por serial: lo que guarda de cada motor va por sus concesionarios; su diagnóstico y su información de servicio, con suscripción (§8). | No. | No. | No. |
 | **Detroit, Isuzu** | No tienen consulta pública por serial: van por sus distribuidores. | No. | No. | No. |
 | **RUNT**, en Colombia | Con la placa y la cédula del propietario: el número de motor registrado, el chasis, el VIN, y si el motor fue regrabado o repotenciado. | Sí, por placa. | No. | Técnicamente sí, con los datos y el permiso del propietario; sus condiciones se revisan antes. |
 
@@ -217,6 +223,58 @@ en persona.
   repuestos; y el logo aprobado el 12 dic lleva «MOTORES DIÉSEL IMPORTADOS».
   Se le pregunta (15 dic, `docs/decisiones.md`).
 
+## 8 · Caterpillar y Volvo.
+
+La pregunta del dueño, el mismo 15 dic, después de ver las pantallas
+(`docs/decisiones.md`):
+
+> «y caterpilar no vamos a poder revisar la informacion del motor o volvo?»
+
+Se entiende como: en el buscador y en la hoja de vida, ¿se podrá revisar
+también la información de los motores Caterpillar y Volvo, y no solo la de
+los Cummins del ejemplo?
+
+**La respuesta corta: sí, por los mismos caminos que un Cummins.** Lo que el
+motor trae escrito —su placa y su etiqueta de emisiones— se lee en cualquier
+marca, sin permiso de nadie; y si el motor se certificó para EE. UU., la base
+de la EPA da su potencia y su torque por la familia que dice la etiqueta.
+**En cualquier marca de EE. UU., la etiqueta dice además el año de modelo**,
+por norma (§2). Lo que no se puede, igual que con Cummins: el historial del
+motor por su número (§7) y usar sin permiso lo que cada marca guarda en sus
+sistemas con cuenta (§4).
+
+| | Caterpillar | Volvo (y los Mack MP7 y MP8, que hace el mismo grupo) |
+|---|---|---|
+| **El número** | Un prefijo de tres caracteres y el número. **El prefijo dice el modelo** (§2): 6NZ o BXS, por ejemplo, son un C15. | En su etiqueta y grabado en el motor. Solo, dice poco. |
+| **Lo que trae escrito** | La placa, con el modelo, el serial y el **número de arreglo**: la lista de las piezas con que salió de fábrica, como el CPL de Cummins. En el C15 va sobre la tapa de los balancines o al lado del bloque. Y, si es de EE. UU., su etiqueta de emisiones. | **La etiqueta de información del motor**: el modelo, el año de modelo, la cilindrada, la fecha de fabricación y el serial. Si se pierde, solo un concesionario Volvo la repone —las hay de 1996 en adelante—, con el serial del motor y el VIN del camión. |
+| **En la EPA** | Sus motores de camión de 1996 a 2009 —C7, C9, C10, C12, C13, C15, C16, 3126, 3406—, la mayoría con su potencia y su torque; de 2002, 2003, 2005, 2006 y 2009 el archivo trae la familia sin la potencia. | De 1996 a hoy: los D12 de antes y los D11, D13 y D16, con los MP7 y MP8 de Mack; desde 2015, 945 versiones (§6). |
+| **Lo que guarda la marca** | Su app, SIS2GO: por el serial de cada equipo Cat, los manuales de operación y la lista de partes, gratis; la información de servicio, con suscripción mensual o anual, con el precio de cada país en la tienda de apps. Falta probarla con el serial de un motor de camión. En Colombia, su distribuidor oficial es Gecolsa. | No tiene consulta abierta por serial: lo que guarda de cada motor lo piden sus concesionarios, como la etiqueta de repuesto. Su programa de diagnóstico, Premium Tech Tool, lee y borra los códigos de falla de la computadora de los camiones Volvo desde 1998 y de los Mack; se paga con suscripción, como su información de servicio. |
+
+**Caterpillar dejó los camiones de Norteamérica en 2010.** Lo anunció en
+junio de 2008, después de los problemas de sus motores de 2007, y quedó
+Cummins como el único fabricante independiente de motores pesados allá
+(Transport Topics). En la base de la EPA, su último motor de camión es de
+2009. Así que **los Caterpillar de camión que se consiguen usados son de 2009
+o de antes**.
+
+**Un motor hecho para Europa no sale en la EPA**, sea Volvo o de otra marca:
+se certificó allá, con otras normas (§6).
+
+**Lo que dice para el negocio.**
+
+- **El buscador sirve para las grandes marcas del camión americano por la
+  misma puerta**: la foto de la etiqueta y de la placa es la entrada más
+  completa en cualquiera de ellas, porque la etiqueta de EE. UU. dice el año
+  de modelo y la familia, y con la familia sale la potencia de la EPA.
+- **Con el serial solo**, el Caterpillar dice más que el Cummins —su prefijo
+  dice el modelo—, y el Volvo, menos.
+- **Por el serial, con cuenta**: Cummins tiene QuickServe y Caterpillar su app
+  SIS2GO; Volvo, sus concesionarios. Ninguna se copia ni se consulta con un
+  programa sin su permiso (§4).
+- **En la hoja de vida de cada motor que traemos, de cualquier marca**: la
+  foto de la placa y la de la etiqueta y, si el dueño dice que sí, el VIN del
+  camión de donde salió (§7).
+
 ---
 
 ## Fuentes.
@@ -269,3 +327,18 @@ Consultadas el 15 dic 2026, para §7:
   lo que QuickServe muestra por serial, en
   [la fecha de inicio de la garantía](https://quickserve.cummins.com/info/qsol/news/wrnty_start_date.html);
   y [INSITE](https://qsol.cummins.com/info/qsol/products/infoandtools/insite.html).
+
+Consultadas el 15 dic 2026, para §8:
+
+- Caterpillar: [el serial y el número de arreglo de un C15 (Mitchell 1)](https://mitchell1.com/shopconnection/why-is-a-caterpillar-engine-arrangement-number-critical-to-efficiency/);
+  [su app SIS2GO](https://www.cat.com/en_US/support/maintenance/sis2go-app.html)
+  y [su guía de inicio (Carter Machinery)](https://www.cartermachinery.com/wp-content/uploads/2023/03/SIS2GO-Quick-Start-Guide.pdf);
+  [su salida de los motores de camión (Transport Topics, 16 jun 2008)](https://www.ttnews.com/articles/caterpillar-exits-us-truck-market);
+  y [Gecolsa, su distribuidor oficial en Colombia (Alcaldía de Cali)](https://www.cali.gov.co/publicaciones/182278/secretaria-de-infraestructura-fortalece-alianzas-y-visita-a-la-distribuidora-oficial-de-caterpillar-en-colombia/).
+- Volvo: [la etiqueta del motor y quién la repone (su boletín FSB 210-046, de 2018, en NHTSA)](https://static.nhtsa.gov/odi/tsbs/2018/MC-10145222-9999.pdf);
+  [Premium Tech Tool](https://www.volvotrucks.us/parts-and-services/services/premium-tech-tool/)
+  y [sus suscripciones](https://volvotrucks.us/parts-and-services/services/resources/).
+- La EPA: los archivos de §6, leídos otra vez para Caterpillar, Volvo y Mack.
+- El año de modelo en la etiqueta: [40 CFR 86.095-35](https://www.law.cornell.edu/cfr/text/40/86.095-35),
+  párrafo (a)(3)(iii)(H), y [40 CFR 1036.135](https://www.law.cornell.edu/cfr/text/40/1036.135),
+  párrafo (c)(8).

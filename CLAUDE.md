@@ -168,5 +168,5 @@ etapa de la página web.
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
   serial de cada marca, de dónde sale cada dato y qué se puede montar; y, del
   15 dic, el historial y la referencia por el serial, en diésel y en
-  gasolina (§7).
+  gasolina (§7), y Caterpillar y Volvo (§8).
 - `README.md` — la portada del repositorio en GitHub.

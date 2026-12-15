@@ -47,7 +47,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   las bases de las marcas. La propuesta, con lo que dice el número de cada
   marca, lo que se puede guardar y lo que no, está en
   `docs/buscador-de-seriales.md`; y, del 15 dic, el historial y la
-  referencia por el serial, en diésel y en gasolina (§7).
+  referencia por el serial, en diésel y en gasolina (§7), y Caterpillar y
+  Volvo (§8).
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago, cómo llegan hoy los clientes y si siguen los
@@ -656,3 +657,41 @@ Afecta a: `docs/estado.md` (§5, nueva), `marca/herramientas/pantallas_luz.py`
 (nuevo), las imágenes 11 a 16 de `marca/propuesta/usos/`, `marca/LEEME.md`,
 `docs/repuestos.md`, `docs/linea.md`, `docs/plan.md` §1, `CLAUDE.md` y
 `README.md`.
+
+---
+
+## 15 dic 2026 · ¿Y Caterpillar o Volvo?
+
+**Lo que preguntó**, después de ver las pantallas:
+
+> «y caterpilar no vamos a poder revisar la informacion del motor o volvo?»
+
+Se entiende como: en el buscador y en la hoja de vida, ¿se podrá revisar
+también la información de los motores Caterpillar y Volvo, y no solo la de
+los Cummins del ejemplo?
+
+**Lo que se le contestó**, verificado en las fuentes
+(`docs/buscador-de-seriales.md` §8):
+
+- **Sí, por los mismos caminos que un Cummins**: lo que el motor trae
+  escrito —la placa y la etiqueta de emisiones— y, si se certificó para
+  EE. UU., la potencia y el torque de la base de la EPA.
+- **En cualquier marca de EE. UU., la etiqueta dice el año de modelo**, por
+  norma: la foto de la etiqueta es la entrada más completa del buscador.
+- **Caterpillar**: el prefijo del serial dice el modelo, y la placa trae el
+  número de arreglo, la lista de piezas con que salió de fábrica. Dejó los
+  camiones de Norteamérica en 2010: en la EPA están sus motores de camión de
+  1996 a 2009. Su app, SIS2GO, da por serial los manuales y las partes
+  gratis, y la información de servicio con suscripción.
+- **Volvo** (y los Mack MP7 y MP8): su etiqueta dice el modelo, el año, la
+  cilindrada, la fecha de fabricación y el serial; en la EPA están de 1996 a
+  hoy. No tiene consulta abierta por serial: lo suyo va por sus
+  concesionarios, y su diagnóstico, con suscripción.
+- **Lo que no**: el historial del motor por su número (§7) y lo que cada
+  marca guarda con cuenta, sin su permiso. Un motor hecho para Europa no
+  sale en la EPA.
+
+**Lo que se le pregunta:** nada nuevo; siguen sus cuatro respuestas sobre
+las pantallas.
+
+Afecta a: `docs/buscador-de-seriales.md` (§2, §6 y §8, nueva) y `CLAUDE.md`.
