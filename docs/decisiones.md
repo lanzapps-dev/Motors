@@ -16,6 +16,13 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
+- **Solo diésel, o también gasolina** (15 dic, abajo). Preguntó si con el
+  serial se ve el historial o la referencia de los motores de los vehículos
+  y, si no, «mejor solo diésel». La respuesta: ninguna base pública guarda
+  el historial de un motor por su número, y la gasolina tiene su camino por
+  el VIN que la ley manda grabar en el motor de los carros de EE. UU.
+  (`docs/buscador-de-seriales.md` §7). Se le pregunta si seguimos solo con diésel, la recomendada, o si se
+  abre también la gasolina.
 - **El estado de cada motor, como en las subastas de EE. UU.** El 12 dic dijo
   «No» a la primera línea de color como se enseñó (`docs/linea.md`) y pidió
   que el estado del motor se identifique fácil, como en las subastas (abajo).
@@ -37,7 +44,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   serial se vea el año del motor, y guardar lo público o hacer un puente a
   las bases de las marcas. La propuesta, con lo que dice el número de cada
   marca, lo que se puede guardar y lo que no, está en
-  `docs/buscador-de-seriales.md`.
+  `docs/buscador-de-seriales.md`; y, del 15 dic, el historial y la
+  referencia por el serial, en diésel y en gasolina (§7).
 - **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago, cómo llegan hoy los clientes y si siguen los
@@ -558,3 +566,51 @@ propone que se quede y se le pregunta.
 Afecta a: `docs/estado.md` y `docs/repuestos.md` (nuevos), `docs/linea.md`
 (la primera versión, con su «No»), `docs/logo.md`, `docs/plan.md` §1, §2 y
 §10, `marca/LEEME.md`, `CLAUDE.md` y `README.md`.
+
+---
+
+## 15 dic 2026 · ¿El historial y la referencia por el serial? «Si no, mejor solo diésel»
+
+**Lo que preguntó** después de leer la propuesta de la luz y de los
+repuestos, antes de contestar sus dos preguntas:
+
+> «tengo una duda, hay forma de ver tambien el historial o la referencia de
+> los motores de vehiculos con el serial del motor o eso no es posible por que
+> si no es posible mejor .o hacemos solo  con diesel»
+
+Se entiende como: con el serial del motor, ¿se puede ver también el
+historial o la referencia de los motores de los vehículos —los de gasolina,
+que el 11 dic dejó para más adelante—? Si no se puede, mejor lo hacemos solo
+con diésel.
+
+**Lo que se le contestó**, verificado en las fuentes oficiales
+(`docs/buscador-de-seriales.md` §7):
+
+- **Ninguna base pública guarda el historial de un motor por su número**,
+  diésel ni gasolina: los informes de historial piden el VIN del vehículo.
+  Por el serial, solo Cummins guarda algo de los suyos, en su sistema con
+  cuenta: la fecha de fabricación y la de inicio de la garantía.
+- **En un motor de carro de EE. UU.**, la norma federal contra robos manda
+  grabar en el motor el VIN del carro, o sus últimos ocho caracteres, con
+  excepciones.
+  Con el VIN completo salen la referencia (vPIC) y el historial del carro en
+  NMVTIS, el sistema oficial de títulos: las marcas de chatarra, salvamento o
+  inundado, las pérdidas totales y la última lectura del odómetro.
+- **En un motor diésel de camión** no va el VIN del camión, pero el motor
+  trae su propia identidad: la placa de Cummins y la etiqueta de emisiones
+  que la ley manda pegar al motor. Con ellas y la base de la EPA sale la referencia;
+  el historial es el del camión de donde salió, si el vendedor da su VIN, y
+  lo que guardan Cummins y la computadora del motor.
+- **En Colombia, tampoco por el número del motor**: el RUNT va por placa, y el
+  motor suelto lo revisa la DIJIN en persona.
+- Así que **el serial no obliga a quedarse en diésel**: lo que decide es el
+  negocio. Y se le propone pedir siempre el VIN del vehículo de donde sale
+  cada motor que se compra en EE. UU., para la hoja de vida.
+
+**Lo que se le pregunta:** si seguimos solo con diésel —la recomendada: un
+solo nicho, como dijo el 11 dic, y el logo aprobado dice «MOTORES DIÉSEL
+IMPORTADOS»— o si se abre también la gasolina. Siguen esperando sus dos
+respuestas del 12 dic: la luz y quién vende en la página.
+
+Afecta a: `docs/buscador-de-seriales.md` (§7, nuevo) y, según lo que diga,
+`docs/plan.md` §0 y §3, la hoja de vida (§1) y el descriptor del logo.

@@ -18,6 +18,9 @@ Y su segunda pregunta, el mismo día, después de leer la primera respuesta
 > tecnicamente se puede hacer, son empresas gigantes esto ayuda a que nadie
 > compre motores robados y muchas mas cosas»
 
+Y la tercera, el 15 dic: si con el serial se ve también el historial o la
+referencia, y si no, «mejor solo diésel» (§7).
+
 **Estado: propuesta; espera la decisión del dueño.** Se construye en la etapa
 de la página web (`docs/plan.md` §6), y antes de lanzarlo lo revisa el abogado
 (§11 del plan).
@@ -160,6 +163,62 @@ con la placa, comparar el motor con lo que dice el RUNT.
 
 ---
 
+## 7 · El historial y la referencia por el serial, en diésel y en gasolina.
+
+La pregunta del dueño, el 15 dic (`docs/decisiones.md`):
+
+> «tengo una duda, hay forma de ver tambien el historial o la referencia de
+> los motores de vehiculos con el serial del motor o eso no es posible por que
+> si no es posible mejor .o hacemos solo  con diesel»
+
+Se entiende como: con el serial, ¿se puede ver también el historial o la
+referencia de los motores de los vehículos —los de gasolina, que el 11 dic
+dejó para más adelante—? Si no, mejor lo hacemos solo con diésel.
+
+Dos palabras, para que se lean igual:
+
+- **El historial** es lo que le pasó al motor o al vehículo de donde salió:
+  si se declaró pérdida total, si se inundó, si fue a chatarra, cuánto
+  marcaba el odómetro.
+- **La referencia** es qué motor es exactamente: el modelo, la versión, la
+  potencia.
+
+**La respuesta corta.** Ninguna base pública guarda el historial de un motor
+por su número, ni en diésel ni en gasolina: no apareció ninguna, y los
+informes de historial piden el VIN, el número de 17 caracteres de cada
+vehículo. Por el serial, solo Cummins guarda algo de los suyos, en su sistema
+con cuenta. Lo que hay es el historial del vehículo de donde salió el motor.
+La referencia sí se sabe, por un camino distinto en cada uno.
+
+| | Un motor de carro de gasolina, de EE. UU. | Un motor diésel de camión, como un Cummins ISX |
+|---|---|---|
+| **Lo que trae escrito** | Su número grabado y, por la norma federal contra robos, el VIN del carro —o sus últimos ocho caracteres, en las marcas que ya marcaban así en 1984—. La norma cubre los carros y algunas camionetas y furgonetas de hasta 6.000 libras (unos 2.700 kilos), con excepciones. La etiqueta de emisiones es del carro: la pega su fabricante en el compartimiento del motor. | Su número grabado; la placa de Cummins —en el ISX, sobre la tapa de los balancines— con el serial, el CPL, el modelo y la potencia con sus revoluciones; y la etiqueta de emisiones, que la ley manda pegar al motor mismo, en una pieza que no se cambia en su vida, con la familia del motor y su fecha de fabricación (que también puede ir grabada en otra parte del motor o, en las reglas de antes, guardarla el fabricante). La norma contra robos no cubre los camiones: el motor no lleva el VIN del camión. |
+| **La referencia** | Por el VIN completo, en vPIC: el motor con que el carro salió de fábrica (§6). Con solo los últimos ocho caracteres no alcanza: el fabricante y el modelo van en los primeros. | Por su placa y su etiqueta, sin permiso de nadie, con la potencia y el torque de la base de la EPA (§6). Por el serial solo, en QuickServe, con cuenta: la placa con la fecha de fabricación y, desde 2006, la fecha en que empezó su garantía. |
+| **El historial** | Por el VIN completo, en NMVTIS, el sistema oficial de títulos de EE. UU.: el título, las marcas que pone cada estado —chatarra, salvamento, inundado—, las pérdidas totales de las aseguradoras, si pasó por un desarmadero y la última lectura del odómetro. No trae las reparaciones. Se pide a un proveedor aprobado; en 2020 costaba de 8 a 12,99 dólares por informe. | Por el serial, solo lo que guarda Cummins (arriba). El del camión de donde salió, si el vendedor da su VIN: NMVTIS incluye camiones, pero puede no traer los comerciales en los estados donde los registra otra oficina. Y los Cummins electrónicos guardan en su computadora las fallas y la información de viaje, que se leen con INSITE, el programa de Cummins que vende su distribuidor; qué trae exactamente se verá con el primer motor. |
+
+**En Colombia, tampoco por el número del motor** (§6): el RUNT se consulta con
+la placa y el documento del propietario, y el motor suelto lo revisa la DIJIN,
+en persona.
+
+**Lo que dice para el negocio.**
+
+- **El serial no obliga a quedarse en diésel.** En gasolina, el camino es el
+  VIN que la ley manda grabar en el motor; en diésel, la placa, la etiqueta y
+  la base de la EPA. El buscador puede atender los dos, cada uno por su camino.
+- **El motor diésel de camión trae más de sí mismo**: su placa y su etiqueta
+  viajan con él, y por eso su hoja de vida se llena aunque no se sepa de qué
+  camión salió. En el de carro, la referencia y el historial dependen del VIN
+  del carro.
+- **Se propone, para la hoja de vida**: pedir siempre el VIN del vehículo de
+  donde sale cada motor que se compra en EE. UU. Con él, la hoja de vida
+  puede traer el informe de NMVTIS de ese vehículo. Espera el sí del dueño.
+- **Lo que decide si entra la gasolina es el negocio.** El 11 dic el dueño
+  dijo «mejor un solo nicho» y que la gasolina podía entrar más adelante, en
+  repuestos; y el logo aprobado el 12 dic lleva «MOTORES DIÉSEL IMPORTADOS».
+  Se le pregunta (15 dic, `docs/decisiones.md`).
+
+---
+
 ## Fuentes.
 
 Consultadas el 11 dic 2026:
@@ -190,3 +249,23 @@ Consultadas el 11 dic 2026:
 - El RUNT: [su instructivo de la consulta de automotores](https://www.runt.gov.co/sites/default/files/RUNT.I.541%20Instructivo%20Consulta%20Automotores%20V2_CIUDADANOS.pdf)
   y [cómo saber si un carro tiene reporte de robo (Alcaldía de Bogotá)](https://bogota.gov.co/mi-ciudad/seguridad/como-saber-si-un-carro-o-moto-tiene-reporte-de-robo-en-bogota).
 - VINCheck: [NICB](https://www.nicb.org/node/16).
+
+Consultadas el 15 dic 2026, para §7:
+
+- NMVTIS: [para los compradores](https://vehiclehistory.bja.ojp.gov/nmvtis_consumers)
+  y [sus preguntas frecuentes](https://vehiclehistory.bja.ojp.gov/faq/list):
+  lo que trae, los camiones y el precio.
+- Que los informes de historial piden el VIN:
+  [NerdWallet](https://www.nerdwallet.com/article/loans/auto-loans/check-car-history).
+- La norma contra robos: [49 CFR 541.3](https://www.law.cornell.edu/cfr/text/49/541.3),
+  a qué vehículos aplica, y [49 CFR 541.5](https://www.law.cornell.edu/cfr/text/49/541.5),
+  el VIN en el motor.
+- Las etiquetas de emisiones: la del carro,
+  [40 CFR 86.1807-01](https://www.law.cornell.edu/cfr/text/40/86.1807-01);
+  la del motor pesado, [40 CFR 86.095-35](https://www.law.cornell.edu/cfr/text/40/86.095-35),
+  párrafo (a)(3), y [40 CFR 1036.135](https://www.law.cornell.edu/cfr/text/40/1036.135).
+- Cummins: la placa del ISX, en
+  [dónde está el serial](https://quickserve.cummins.com/calibration/finding_esn.html);
+  lo que QuickServe muestra por serial, en
+  [la fecha de inicio de la garantía](https://quickserve.cummins.com/info/qsol/news/wrnty_start_date.html);
+  y [INSITE](https://qsol.cummins.com/info/qsol/products/infoandtools/insite.html).

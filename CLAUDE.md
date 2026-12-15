@@ -163,5 +163,7 @@ etapa de la página web.
   `herramientas/` (los programas que los dibujan), `letras/` (Barlow, con su
   licencia) y `LEEME.md` (cómo volver a sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
-  serial de cada marca, de dónde sale cada dato y qué se puede montar.
+  serial de cada marca, de dónde sale cada dato y qué se puede montar; y, del
+  15 dic, el historial y la referencia por el serial, en diésel y en
+  gasolina (§7).
 - `README.md` — la portada del repositorio en GitHub.
