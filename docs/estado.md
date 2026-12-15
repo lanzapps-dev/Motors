@@ -5,7 +5,8 @@
 (`docs/linea.md`): «debes simplificar más unos detalles muy creativos que se a
 fácil de identificar el estado del motor como hacen en las subastas de carros
 en EEUU», y de su «Sii pero en el estado de los motores más». No se dibuja
-nada hasta definirla con él; después se dibuja una vez.
+nada hasta definirla con él; después se dibuja una vez. El 15 dic pidió verla
+antes de decidir, y se dibujó en seis pantallas (§5).
 
 ---
 
@@ -86,8 +87,48 @@ Cada motor lleva **una luz**, grande, sobre su foto, con su palabra:
 
 - Las marquitas (`docs/plan.md` §1) se dicen con la luz y sus cuatro testigos.
 - «Por probar» entra como la luz apagada.
-- El manual de marca (etapa 4) dibuja la luz y los testigos, y las pantallas
-  de `docs/linea.md` se rehacen con ellos, una vez.
+- El manual de marca (etapa 4) dibuja la luz y los testigos, sobre las
+  pantallas de §5, que ya rehacen con ellos las de `docs/linea.md`.
+
+## 5 · Así se ve: las pantallas del 15 dic.
+
+El dueño pidió verla antes de decidir: «deja me ver como se va a ver todo
+con lo de diesel, no lo he visto». Se dibujó en seis imágenes, del 11 al 16 en
+`marca/propuesta/usos/`, después de las de la primera línea (del 7 al 10, a
+las que dijo «No»). **Todos los datos son de muestra**: el serial 00000000, el
+VIN de diecisiete ceros, los precios en X, las lecturas, el NIT, los negocios
+(«Negocio de muestra 1, 2 y 3»), las ciudades y las distancias. Y todo es
+diésel —Cummins e Isuzu—, lo recomendado mientras él decide si se abre la
+gasolina.
+
+| Imagen | Qué enseña |
+|---|---|
+| 11 · La luz de cada motor | Las cuatro luces con su regla; los cuatro testigos con cada una de sus palabras; un motor de ejemplo, el ISC 8.3 con luz amarilla porque le falta el turbo, y cómo se lee; y los colores. |
+| 12 · La vitrina | Seis motores, lo último que llegó primero, cada uno con su luz sobre la foto —con su aviso, si es amarilla o roja— y su tablero de cuatro testigos debajo; y el filtro por la luz. |
+| 13 · La hoja de vida | El ISX15 con luz verde: la luz en un semáforo, con su regla; los testigos en grande; el video de la prueba; el informe del motor; y el camión de donde salió, con su VIN y lo que dice NMVTIS. |
+| 14 · El buscador de seriales | Por la foto de la placa, el serial o el VIN: lo que dice el motor, lo que dice el VIN del camión, cada dato con su fuente, y el motor de la bodega que se le parece. |
+| 15 · Los repuestos | Con la opción A de `docs/repuestos.md`: quién tiene un turbo para el ISX15 cerca de Bogotá, del más cerca al más lejos, cada pieza con su luz y cada negocio con su sello de certificado; y nuestra bodega, con envío. |
+| 16 · En el celular | La vitrina para quien no se ha registrado —la luz y el tablero, sin el precio—, la hoja de vida con su semáforo y los repuestos cerca. |
+
+Lo que se resolvió al dibujarla, que el texto de §3 no decía:
+
+- **La luz va sobre la foto**, arriba a la izquierda, en una pastilla oscura:
+  la lámpara encendida y su palabra. La amarilla y la roja llevan debajo su
+  aviso corto: «Le falta el turbo.», «Gira, pero no encendió.», «Para
+  repuestos.».
+- **En la hoja de vida, la luz es un semáforo** de tres lámparas, con la que
+  toca encendida y las otras dos tenues: se entiende sin leer.
+- **El testigo de la garantía, apagado, dice «Al probarlo»**: antes de la
+  prueba todavía no se sabe. Es la única palabra nueva; «Completo» dice lo que
+  falte («Sin turbo», «Sin culata»).
+- **Los colores de la luz**: verde `#3CCB7F`, amarillo `#F5B82E`, rojo
+  `#EF4B3F` y apagada `#6B737B`, siempre encendidos sobre el grafito del
+  tablero. Los textos van en grafito o en blanco, nunca de colores, y la marca
+  no lleva rojo. Son una propuesta: se fijan en el manual, con su sí.
+
+Se dibuja con `marca/herramientas/pantallas_luz.py`, que no toca a
+`pantallas.py` (la primera línea se queda como estaba), y se fotografía con
+`foto_usos.cjs`; los comandos, en `marca/LEEME.md`.
 
 ---
 

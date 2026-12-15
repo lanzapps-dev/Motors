@@ -10,7 +10,8 @@
 
 Responde a lo que dijo el 11 dic: el cliente es el camionero, el mecánico o el
 taller que «buscan para pedir sus repuestos». No se dibuja nada hasta definirla
-con él.
+con él. El 15 dic pidió ver cómo se vería, y se dibujó con la opción A de §3:
+la imagen 15 de `marca/propuesta/usos/` (`docs/estado.md` §5).
 
 ---
 

@@ -21,15 +21,17 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   y, si no, «mejor solo diésel». La respuesta: ninguna base pública guarda
   el historial de un motor por su número, y la gasolina tiene su camino por
   el VIN que la ley manda grabar en el motor de los carros de EE. UU.
-  (`docs/buscador-de-seriales.md` §7). Se le pregunta si seguimos solo con diésel, la recomendada, o si se
-  abre también la gasolina.
+  (`docs/buscador-de-seriales.md` §7). Se le pregunta si seguimos solo con
+  diésel, la recomendada, o si se abre también la gasolina; y si se pide el
+  VIN del vehículo de donde sale cada motor, para su hoja de vida.
 - **El estado de cada motor, como en las subastas de EE. UU.** El 12 dic dijo
   «No» a la primera línea de color como se enseñó (`docs/linea.md`) y pidió
   que el estado del motor se identifique fácil, como en las subastas (abajo).
   La propuesta nueva, en texto (`docs/estado.md`): una luz por motor —verde,
   amarilla, roja, o apagada mientras se prueba— con cuatro testigos debajo,
-  como los del tablero del camión. Espera su sí; con él se dibuja una vez, y
-  siguen el manual y los archivos finales del logo.
+  como los del tablero del camión. El 15 dic pidió verla y se dibujó en seis
+  pantallas, del 11 al 16 en `marca/propuesta/usos/` (`docs/estado.md` §5).
+  Espera su sí; con él siguen el manual y los archivos finales del logo.
 - **Los repuestos por motor y quién los tiene cerca**, idea suya del 12 dic
   (abajo): buscar la pieza según el motor y ver quién la tiene disponible en
   su zona, con vendedores certificados. La propuesta y la pregunta de quién
@@ -614,3 +616,43 @@ respuestas del 12 dic: la luz y quién vende en la página.
 
 Afecta a: `docs/buscador-de-seriales.md` (§7, nuevo) y, según lo que diga,
 `docs/plan.md` §0 y §3, la hoja de vida (§1) y el descriptor del logo.
+
+---
+
+## 15 dic 2026 · «Déjame ver cómo se va a ver todo con lo de diésel»
+
+**Lo que pidió**, después de la respuesta sobre el serial y antes de contestar
+las preguntas:
+
+> «deja me ver como se va a ver todo con lo de diesel, no lo he visto»
+
+Se entiende como: antes de decidir, quiere ver dibujado todo lo propuesto —la
+luz con sus cuatro testigos, la vitrina, la hoja de vida, el buscador de
+seriales y los repuestos cerca—, solo con motores diésel.
+
+**Lo que se le enseñó**: seis pantallas, del 11 al 16 en
+`marca/propuesta/usos/` (`docs/estado.md` §5), todas con datos de muestra y
+solo motores diésel, Cummins e Isuzu:
+
+- 11 · La luz de cada motor: las cuatro luces con su regla, los cuatro
+  testigos con sus palabras y cómo se lee un motor.
+- 12 · La vitrina: seis motores, cada uno con su luz sobre la foto y su
+  tablero debajo, y el filtro por la luz.
+- 13 · La hoja de vida: la luz en su semáforo, los testigos, el informe del
+  motor y el camión de donde salió, con su VIN.
+- 14 · El buscador de seriales: por la foto de la placa, el serial o el VIN,
+  cada dato con su fuente, y el motor de la bodega que se le parece.
+- 15 · Los repuestos, con la opción A: quién tiene el turbo para el ISX15, del
+  más cerca al más lejos, cada pieza con su luz y cada negocio con su sello.
+- 16 · En el celular: la vitrina para quien no se ha registrado, la hoja de
+  vida y los repuestos cerca.
+
+**Lo que se le pregunta**, lo mismo que esperaba, ahora con las pantallas a
+la vista: si aprueba la luz con sus cuatro testigos; quién vende en la página
+(A, la recomendada; B o C); si seguimos solo con diésel; y si se pide el VIN
+del vehículo de donde sale cada motor, para su hoja de vida.
+
+Afecta a: `docs/estado.md` (§5, nueva), `marca/herramientas/pantallas_luz.py`
+(nuevo), las imágenes 11 a 16 de `marca/propuesta/usos/`, `marca/LEEME.md`,
+`docs/repuestos.md`, `docs/linea.md`, `docs/plan.md` §1, `CLAUDE.md` y
+`README.md`.

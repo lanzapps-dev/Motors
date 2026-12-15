@@ -11,13 +11,18 @@ Lo que hay aquí sigue siendo la propuesta: los archivos finales van a
   celular, la camisa, la puerta del taller aliado, la página web y la caja de
   importación. Y del 7 al 10, la primera línea de color y sus pantallas: la
   vitrina, la hoja de vida de un motor y el celular (`docs/linea.md`), a la
-  que el dueño dijo «No» el 12 dic (`docs/estado.md`).
+  que el dueño dijo «No» el 12 dic (`docs/estado.md`). Y del 11 al 16, la
+  segunda versión, con la luz de cada motor y sus cuatro testigos, que pidió
+  ver el 15 dic: la luz, la vitrina, la hoja de vida, el buscador de seriales,
+  los repuestos cerca y el celular (`docs/estado.md` §5).
 - `herramientas/` — los programas que dibujan todo eso:
   - `logo_svg.py` dibuja el logo con las letras de `letras/` convertidas en
     trazos y lo guarda en `propuesta/`.
   - `kern.py` lee de la letra el espacio entre cada par de letras.
   - `usos.py` arma una página con los siete usos.
   - `pantallas.py` arma otra con la línea de color y sus pantallas.
+  - `pantallas_luz.py` arma la segunda versión, con la luz de cada motor, sin
+    tocar la primera.
   - `foto_usos.cjs` fotografía cada página, una imagen por sección.
 - `letras/` — la letra Barlow (Barlow Semi Condensed y Barlow) con su
   licencia, la SIL Open Font License 1.1 (`OFL.txt`): se puede usar, modificar
@@ -60,4 +65,16 @@ es el de la primera):
 
 ```bash
 node foto_usos.cjs /tmp/motorigen-pantallas.html ../propuesta/usos 1 7
+```
+
+La página con la luz de cada motor y sus pantallas, la segunda versión:
+
+```bash
+python3 pantallas_luz.py /tmp/motorigen-pantallas-luz.html
+```
+
+Y sus imágenes, desde el 11:
+
+```bash
+node foto_usos.cjs /tmp/motorigen-pantallas-luz.html ../propuesta/usos 1 11
 ```

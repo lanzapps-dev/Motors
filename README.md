@@ -10,7 +10,8 @@ repositorio conserva su nombre de trabajo, Motors. Se construye desde cero.
 - **El nombre, elegido**: [`docs/nombre.md`](docs/nombre.md)
 - **El logo, aprobado**: [`docs/logo.md`](docs/logo.md), con sus usos en
   [`marca/propuesta/usos/`](marca/propuesta/usos/)
-- **El estado de cada motor, como en las subastas, en propuesta**: [`docs/estado.md`](docs/estado.md)
+- **El estado de cada motor, como en las subastas, en propuesta**: [`docs/estado.md`](docs/estado.md),
+  con sus pantallas, del 11 al 16 en [`marca/propuesta/usos/`](marca/propuesta/usos/)
 - **Los repuestos por motor y quién los tiene cerca, en propuesta**: [`docs/repuestos.md`](docs/repuestos.md)
 - **La línea de color, primera versión**: [`docs/linea.md`](docs/linea.md), con
   la vitrina, la hoja de vida de un motor y el celular

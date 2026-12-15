@@ -69,8 +69,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    motores y no de motos»), en siete usos (`docs/logo.md`,
    `marca/propuesta/`). Falta el color: a la primera línea (`docs/linea.md`)
    le dijo «No» el 12 dic, y la propuesta nueva para el estado de los
-   motores, como en las subastas de EE. UU. (`docs/estado.md`), espera al
-   dueño; con ella, los archivos finales. Y una idea suya del mismo día, por
+   motores, como en las subastas de EE. UU. (`docs/estado.md`), dibujada el
+   15 dic a su pedido en seis pantallas (§5), espera al dueño; con ella, los
+   archivos finales. Y una idea suya del mismo día, por
    decidir: los repuestos por motor y quién los tiene cerca
    (`docs/repuestos.md`).
 4. El manual de marca.
@@ -151,15 +152,17 @@ etapa de la página web.
   celular—, con cómo están hechas.
 - `docs/estado.md` — el estado de cada motor, como en las subastas de EE. UU.
   (propuesta del 12 dic, en texto): lo que hacen las subastas, con sus
-  fuentes, y la luz de cada motor con sus cuatro testigos.
+  fuentes, y la luz de cada motor con sus cuatro testigos; y, del 15 dic,
+  cómo se ve, en seis pantallas (§5).
 - `docs/repuestos.md` — los repuestos por motor y quién los tiene cerca (idea
   del dueño, 12 dic): la propuesta, los vendedores certificados, lo que pide
   la ley y la pregunta de quién vende en la página.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).
-- `marca/` — los archivos del logo: `propuesta/` (los SVG, los siete usos y,
-  del 7 al 10, las pantallas con color, hasta que estén los finales),
+- `marca/` — los archivos del logo: `propuesta/` (los SVG, los siete usos,
+  del 7 al 10 las pantallas de la primera línea y, del 11 al 16, las de la
+  luz, hasta que estén los finales),
   `herramientas/` (los programas que los dibujan), `letras/` (Barlow, con su
   licencia) y `LEEME.md` (cómo volver a sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el

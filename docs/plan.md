@@ -91,7 +91,8 @@ claridad que lo bueno es lo que hace creíble todo lo demás.
 
 **Cómo se ven** (12 dic): el dueño pidió el estado más simple, como en las
 subastas de carros de EE. UU. La propuesta, una luz por motor con cuatro
-testigos debajo, está en `docs/estado.md` y espera su sí.
+testigos debajo, está en `docs/estado.md`; el 15 dic pidió verla y se dibujó
+en seis pantallas (§5). Espera su sí.
 
 **Por qué funciona:**
 
