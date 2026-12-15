@@ -220,8 +220,8 @@ en persona.
   puede traer el informe de NMVTIS de ese vehículo. Espera el sí del dueño.
 - **Lo que decide si entra la gasolina es el negocio.** El 11 dic el dueño
   dijo «mejor un solo nicho» y que la gasolina podía entrar más adelante, en
-  repuestos; y el logo aprobado el 12 dic lleva «MOTORES DIÉSEL IMPORTADOS».
-  Se le pregunta (15 dic, `docs/decisiones.md`).
+  repuestos; y el logo que le gustó el 12 dic —sin confirmar— lleva
+  «MOTORES DIÉSEL IMPORTADOS». Se le pregunta (15 dic, `docs/decisiones.md`).
 
 ## 8 · Caterpillar y Volvo.
 

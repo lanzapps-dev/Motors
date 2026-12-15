@@ -16,6 +16,16 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
+- **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
+  Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
+  todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
+  hacerlo de verdad faltan la lista de marcas y modelos que manejan y su
+  respuesta de cómo se consulta un serial: una sola casilla, la
+  recomendada; primero la marca, o solo el serial. Revisar las bases de
+  cada marca, gratis o pagando la cuenta, queda en pausa hasta que él lo
+  pida.
+- **El logo, sin confirmar** (15 dic: «por ahora no esta confirmado ni el
+  logo»). Le gustó el 12 dic («Me gusta»); se confirma cuando él lo diga.
 - **Solo diésel, o también gasolina** (15 dic, abajo). Preguntó si con el
   serial se ve el historial o la referencia de los motores de los vehículos
   y, si no, «mejor solo diésel». La respuesta: ninguna base pública guarda
@@ -470,9 +480,10 @@ importados» al lado del nombre:
 > cada motor y dice si está prendido o si no se ha probado si tiene garantía
 > todo eso que pensamos para ver cómo la línea le mete algo de color»
 
-**Lo que decidió:** **el logo, aprobado** («Me gusta»): la placa de origen, en
-un solo color, con «MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre
-(`docs/logo.md`).
+**Lo que decidió:** ~~**el logo, aprobado**~~ **el logo le gustó** («Me
+gusta»), y el 15 dic dijo que todavía no está confirmado (abajo): la placa
+de origen, en un solo color, con «MOTORES DIÉSEL IMPORTADOS» siempre al
+lado del nombre (`docs/logo.md`).
 
 **Lo que pidió ver:**
 
@@ -695,3 +706,82 @@ los Cummins del ejemplo?
 las pantallas.
 
 Afecta a: `docs/buscador-de-seriales.md` (§2, §6 y §8, nueva) y `CLAUDE.md`.
+
+---
+
+## 15 dic 2026 · El radar de motores y la consulta, solo en imagen
+
+**Lo que pidió**, después de la respuesta sobre Caterpillar y Volvo:
+
+> «ok quiero que tambien sea un buscador como un radar de motores, la consulta
+> y el radar dime como se veria el home de la pagina y del app, aunque
+> tambien quiero que el radar sea por ciudad y por referencia, ejemplo
+> seleccionan la marca luego le da las opciones que manejamos ojala con el
+> dibujito del motor, los años y las versiones, por eso necesitamos tener
+> todo.»
+
+Y, mientras se dibujaba:
+
+> «el buscador deben seleccionar la marca que van a consultar o solo ponen el
+> serial o es mejor dividirlo por si no tenemos mucha información de alguna
+> marca, ponerla como en gris o algo asi, debemos buscar la informacion de
+> cada marca en sus bases que son gratis o si toca pagar el usuario lo
+> pagamos y conectamos todo para poder saber la informacion de cada motor sea
+> como sea»
+
+> «pero aun no construyas el home como tal solo queria ver una imagen de como
+> se veria»
+
+> «para un momento»
+
+> «haz la imagen de como se veria por ahora no esta confirmado ni el logo»
+
+> «solo estoy dandote el contexto de lo que estamos haciendo»
+
+**Lo que se entendió:**
+
+- Lo que pidió es **una imagen** de cómo se vería el inicio de la página y
+  del app, con el radar —por referencia y por ciudad— y la consulta por
+  serial. **No se construye nada todavía.**
+- Lo demás es el contexto de hacia dónde va: tener todos los modelos, con sus
+  años y sus versiones, y la información de cada marca, de sus bases gratis o
+  pagando la cuenta. La revisión de esas bases, que había empezado, se
+  detuvo sin resultados; se retoma cuando él lo pida.
+- **El logo, sin confirmar**, lo que cambia lo del 12 dic (arriba): le gustó,
+  pero todavía no está confirmado.
+
+**Lo que se hizo:** dos imágenes en `marca/propuesta/usos/`, que dibuja
+`marca/herramientas/pantallas_radar.py`:
+
+- **17, el inicio de la página.** Arriba, el radar: el motor por su
+  referencia —marca, modelo, año y versión— y cerca de una ciudad, con el
+  radar de esa ciudad: la bodega, los repuestos cerca con su luz y los
+  talleres aliados. Debajo, los modelos que se manejan, cada uno con su
+  dibujito; las versiones de un modelo y un año, con su potencia y su torque;
+  la consulta por serial, con las marcas que todavía conocemos poco en gris;
+  y lo último que llegó.
+- **18, el inicio del app**: el radar de su ciudad con las dos entradas, el
+  radar por referencia con los modelos dibujados y la consulta con la cámara
+  sobre la placa.
+
+Los datos son de muestra, salvo los años, la cilindrada y las versiones de
+los Cummins, que son de la base de la EPA: el ISX15 tiene años modelo de 2010
+a 2016 y, en 2013, 18 versiones. El dibujito dice la forma y el tamaño del
+motor; la foto real va en cada motor.
+
+**Lo que se le contestó de la consulta** (si eligen la marca o solo ponen el
+serial): la recomendada es una sola casilla —el serial o la foto de la
+placa—; la marca se reconoce por la forma del número o por la placa y, si
+no, se elige de la lista; y las marcas que todavía conocemos poco van en
+gris, como él propuso, y se consultan igual, con la foto de la placa. Así se
+dibujó.
+
+**Lo que se le pregunta, cuando él lo diga:** la lista de marcas y modelos
+que manejan, para el radar («las opciones que manejamos»); y la consulta:
+una sola casilla (la recomendada), primero la marca, o solo el serial.
+
+Afecta a: `marca/herramientas/pantallas_radar.py` (nuevo) y
+`pantallas_luz.py` (se deja reusar sin cambiar lo que dibuja), las imágenes
+17 y 18 de `marca/propuesta/usos/`, `marca/LEEME.md`, `docs/logo.md`,
+`docs/plan.md` (§4, §6, §8 y §10), `docs/buscador-de-seriales.md`,
+`CLAUDE.md` y `README.md`.

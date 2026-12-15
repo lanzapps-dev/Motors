@@ -64,7 +64,8 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    normal, el diésel sí y «un nombre muy creativo»: **Motorigen** (motor y
    origen), con Franca Diesel e Importamotor de respaldo. Con el buscador de
    seriales (`docs/buscador-de-seriales.md`).
-3. **El logo** — aprobado el 12 dic («Me gusta»): **la placa de origen**, con
+3. **El logo** — le gustó el 12 dic («Me gusta»), pero el 15 dic dijo «por
+   ahora no esta confirmado ni el logo»: **la placa de origen**, con
    «MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre (11 dic: «que es de
    motores y no de motos»), en siete usos (`docs/logo.md`,
    `marca/propuesta/`). Falta el color: a la primera línea (`docs/linea.md`)
@@ -73,7 +74,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    15 dic a su pedido en seis pantallas (§5), espera al dueño; con ella, los
    archivos finales. Y una idea suya del mismo día, por
    decidir: los repuestos por motor y quién los tiene cerca
-   (`docs/repuestos.md`).
+   (`docs/repuestos.md`). Y el 15 dic, solo en imagen, cómo se vería el
+   inicio de la página y del app con el radar de motores y la consulta por
+   serial (`marca/propuesta/usos/`, 17 y 18; `docs/decisiones.md`): no se
+   construye todavía.
 4. El manual de marca.
 5. La página web.
 6. El CRM.
@@ -144,8 +148,9 @@ etapa de la página web.
 - `docs/nombre.md` — la etapa 2: el nombre elegido, Motorigen, lo que dice y
   su frase, lo que sigue con él, la plataforma de marca, las seis vueltas y
   cómo se revisaron los dominios, para repetirlo.
-- `docs/logo.md` — la etapa 3: el logo, aprobado el 12 dic, sus versiones y
-  sus usos, cómo está hecho, lo que se descartó y por qué, y lo que sigue.
+- `docs/logo.md` — la etapa 3: el logo, que le gustó el 12 dic y sigue sin
+  confirmar (15 dic), sus versiones y sus usos, cómo está hecho, lo que se
+  descartó y por qué, y lo que sigue.
 - `docs/linea.md` — la línea de color, primera versión (12 dic), a la que el
   dueño dijo «No»: los colores con su contraste, las cuatro marcas de las
   marquitas, «Por probar» y las pantallas —la vitrina, la hoja de vida y el
@@ -161,8 +166,9 @@ etapa de la página web.
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).
 - `marca/` — los archivos del logo: `propuesta/` (los SVG, los siete usos,
-  del 7 al 10 las pantallas de la primera línea y, del 11 al 16, las de la
-  luz, hasta que estén los finales),
+  del 7 al 10 las pantallas de la primera línea, del 11 al 16 las de la luz
+  y, el 17 y el 18, el inicio de la página y del app con el radar y la
+  consulta, hasta que estén los finales),
   `herramientas/` (los programas que los dibujan), `letras/` (Barlow, con su
   licencia) y `LEEME.md` (cómo volver a sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el

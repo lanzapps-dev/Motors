@@ -815,9 +815,11 @@ p{margin:0}
 .leyendas span{width:300px;text-align:center;font:500 14px 'Barlow';color:#4a4d52;text-wrap:balance}
 '''
 
-html = (f'<!doctype html><html lang="es"><meta charset="utf-8"><title>Motorigen · la luz de cada motor</title>'
-        f'<style>{FUENTES}{RAIZ}{CSS}</style>{"".join(secciones)}</html>')
-destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), 'motorigen-pantallas-luz.html')
-open(destino, 'w', encoding='utf-8').write(html)
-print(destino)
-print('ok', len(secciones))
+# pantallas_radar.py usa estas piezas y esta hoja: importarlo no escribe nada.
+if __name__ == '__main__':
+    html = (f'<!doctype html><html lang="es"><meta charset="utf-8"><title>Motorigen · la luz de cada motor</title>'
+            f'<style>{FUENTES}{RAIZ}{CSS}</style>{"".join(secciones)}</html>')
+    destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), 'motorigen-pantallas-luz.html')
+    open(destino, 'w', encoding='utf-8').write(html)
+    print(destino)
+    print('ok', len(secciones))

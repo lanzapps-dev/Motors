@@ -283,8 +283,9 @@ El nombre en mayúsculas, con la letra Barlow; la segunda O —donde empieza
 «origen»— con su esquina de arriba a la izquierda cortada; debajo, siempre,
 **«MOTORES DIÉSEL IMPORTADOS»**, para que nadie lo lea como una marca de
 motos; la placa, con la misma esquina, y el símbolo: la placa con esa O.
-Dibujada y enseñada en siete usos (`marca/propuesta/`), y **aprobada el 12
-dic**. El color, propuesto el mismo día: `docs/linea.md`.
+Dibujada y enseñada en siete usos (`marca/propuesta/`); **le gustó el 12
+dic** y el 15 dijo que todavía no está confirmada. El color, propuesto el
+12 dic: `docs/linea.md`.
 
 - **Un símbolo que nazca del negocio: la placa.** La placa del motor, la que
   lleva su serial, une el producto con la marca: el logo vive en la placa de
@@ -337,6 +338,11 @@ donde la van a abrir.
   origen a su camión —llega, se prueba frente a la cámara, recibe su placa,
   viaja y se instala—, contado al bajar por la página y con sus datos de
   verdad.
+- **El radar de motores y la consulta** (idea del dueño, 15 dic; por ahora
+  solo en imagen, la 17 de `marca/propuesta/usos/`): buscar el motor por su
+  referencia —marca, modelo con su dibujo, año y versión— o cerca de su
+  ciudad, y consultar un serial, con las marcas que todavía conocemos poco
+  en gris. Cómo se junta con el viaje en la portada se define con el dueño.
 - **Los motores y las piezas**: el inventario, con las marquitas de cada uno a
   la vista y filtros por ellas (encendido, con garantía, para repuestos…), por
   marca, modelo y dónde está, y el video de su prueba.
@@ -391,6 +397,9 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 
 ## 8 · Etapa 7 · La app.
 
+- **El inicio** (15 dic, solo en imagen, la 18 de `marca/propuesta/usos/`):
+  el radar de su ciudad y dos entradas, por referencia y por serial —la
+  foto de la placa o el número—.
 - **Para el taller (y el camionero)**: lo de su cuenta, con avisos en el
   celular («llegó el motor que busca»), escanear la placa de cualquier motor,
   la garantía a la mano y el taller aliado más cercano.
@@ -426,7 +435,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
-| 3 | El logo | Aprobado el 12 dic. Falta definir el estado de los motores y el color (`docs/estado.md`) para hacer los archivos finales. |
+| 3 | El logo | Le gustó el 12 dic; sin confirmar (15 dic). Falta definir el estado de los motores y el color (`docs/estado.md`) para hacer los archivos finales. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |

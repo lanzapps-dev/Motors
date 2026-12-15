@@ -1,8 +1,9 @@
 # La marca: los archivos del logo.
 
-**El logo, la placa de origen, está aprobado** (12 dic 2026, `docs/logo.md`).
-Lo que hay aquí sigue siendo la propuesta: los archivos finales van a
-`marca/logo/` cuando se defina el color (`docs/estado.md`).
+**El logo, la placa de origen, está sin confirmar**: le gustó el 12 dic 2026
+y el 15 dijo «por ahora no esta confirmado ni el logo» (`docs/logo.md`). Lo
+que hay aquí es la propuesta: los archivos finales van a `marca/logo/`
+cuando se confirme y se defina el color (`docs/estado.md`).
 
 - `propuesta/` — el logo en SVG, un formato de dibujo que se ve nítido en
   cualquier tamaño: `motorigen-horizontal.svg`, `motorigen-vertical.svg`,
@@ -14,7 +15,9 @@ Lo que hay aquí sigue siendo la propuesta: los archivos finales van a
   que el dueño dijo «No» el 12 dic (`docs/estado.md`). Y del 11 al 16, la
   segunda versión, con la luz de cada motor y sus cuatro testigos, que pidió
   ver el 15 dic: la luz, la vitrina, la hoja de vida, el buscador de seriales,
-  los repuestos cerca y el celular (`docs/estado.md` §5).
+  los repuestos cerca y el celular (`docs/estado.md` §5). Y el 17 y el 18,
+  solo en imagen, el inicio de la página y del app con el radar de motores
+  y la consulta por serial (`docs/decisiones.md`, 15 dic).
 - `herramientas/` — los programas que dibujan todo eso:
   - `logo_svg.py` dibuja el logo con las letras de `letras/` convertidas en
     trazos y lo guarda en `propuesta/`.
@@ -23,6 +26,8 @@ Lo que hay aquí sigue siendo la propuesta: los archivos finales van a
   - `pantallas.py` arma otra con la línea de color y sus pantallas.
   - `pantallas_luz.py` arma la segunda versión, con la luz de cada motor, sin
     tocar la primera.
+  - `pantallas_radar.py` arma el inicio de la página y del app, con el radar
+    y la consulta, con las piezas y la hoja de `pantallas_luz.py`.
   - `foto_usos.cjs` fotografía cada página, una imagen por sección.
 - `letras/` — la letra Barlow (Barlow Semi Condensed y Barlow) con su
   licencia, la SIL Open Font License 1.1 (`OFL.txt`): se puede usar, modificar
@@ -77,4 +82,16 @@ Y sus imágenes, desde el 11:
 
 ```bash
 node foto_usos.cjs /tmp/motorigen-pantallas-luz.html ../propuesta/usos 1 11
+```
+
+El inicio de la página y del app, con el radar y la consulta:
+
+```bash
+python3 pantallas_radar.py /tmp/motorigen-pantallas-radar.html
+```
+
+Y sus imágenes, desde el 17:
+
+```bash
+node foto_usos.cjs /tmp/motorigen-pantallas-radar.html ../propuesta/usos 1 17
 ```
