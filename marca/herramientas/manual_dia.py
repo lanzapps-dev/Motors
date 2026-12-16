@@ -126,8 +126,7 @@ def voz():
     cuerpo = (f'<div class="col2" style="grid-template-columns:1fr 1.1fr;align-items:start">'
               f'<div><p style="font:700 40px/1.05 \'Barlow Semi Condensed\';margin:0 0 6mm">De usted, corta, '
               f'concreta y sincera.</p>' + reglas(
-                  '<b>De usted</b>: en el gremio es respeto, en Colombia y en Centroamérica. Lo escogió el dueño '
-                  'el 16 dic.',
+                  '<b>De usted</b>: en el gremio es respeto. Lo escogió el dueño el 16 dic.',
                   '<b>Corta</b>: una idea por frase, y la frase con su punto.',
                   '<b>Concreta</b>: el motor, su luz, su precio, su fecha. Con números, no con adjetivos.',
                   '<b>Sincera</b>: lo malo, tan claro como lo bueno, y nada que no se pueda enseñar.') +
@@ -142,7 +141,7 @@ def voz():
 
 def palabras():
     filas = [
-        ('Separar', 'Pagar la separación para que el motor quede a su nombre. No «apartar».'),
+        ('Separar', 'Pagar la separación para que el motor quede a su nombre. Siempre «separar».'),
         ('Separado', 'El motor ya tiene dueño: lo dice su etiqueta, en grafito.'),
         ('El resto', 'Lo que falta: se le paga al vendedor al recibir el motor.'),
         ('Pago por revisar', 'Llegó un comprobante de transferencia y el equipo lo confirma.'),
@@ -161,7 +160,7 @@ def palabras():
               f'o Detroit Diesel se nombran solo para decir qué motor es o a qué camión le sirve: «motor Cummins '
               f'ISX15», «para NKR». Nunca en nuestro nombre ni como si fuéramos su distribuidor.</p></div>'
               f'<div class="recuadro" style="margin-top:4mm"><h4>Los números.</h4>' + reglas(
-                  'Los precios, en pesos y con sus puntos: <span class="dato">$ 18.500.000</span>.',
+                  'Los precios, en pesos y con sus puntos: <span class="dato">$ XX.XXX.XXX</span>.',
                   'Las fechas, con el mes en letras: «20 de enero»; en una ficha, '
                   '<span class="dato">20 ene 2027</span>.',
                   'El serial, completo y en la letra de los datos: <span class="dato">00000000</span>.') +
@@ -221,7 +220,7 @@ def pl_recibo():
              ('Llega a más tardar', '[20 de enero de 2027]')]
     dl = ''.join(f'<p style="font:500 27px/1.35 \'Barlow\';color:var(--texto2);margin-top:12px">{a}<br>'
                  f'<b style="font:700 33px \'Barlow Semi Condensed\';color:var(--grafito)">{b}</b></p>' for a, b in datos)
-    return (f'<div class="pl" data-plantilla="recibo-de-la-separacion" style="width:1080px;height:1600px;'
+    return (f'<div class="pl" data-plantilla="recibo-de-la-separacion" style="width:1080px;height:1350px;'
             f'padding:56px 60px">{logo("horizontal", ancho=520)}'
             f'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:46px">'
             f'<h1 class="pl-titulo">Recibo de la separación.</h1><span class="dato" style="font:600 30px \'Barlow '
@@ -242,8 +241,7 @@ def pl_marketplace():
              'ISX15</p><p style="font:600 34px \'Barlow\';color:#C9CFD4;margin-top:8px">Medellín · De Motorigen</p>'
              f'</div>{logo("simbolo", C["aluminio"], ancho=96)}</div>')
     return (f'<div class="pl" data-plantilla="publicacion-marketplace" style="width:1080px;height:1080px">'
-            f'<div class="foto" style="position:absolute;inset:0;border-radius:0;clip-path:polygon(60px 0,100% 0,'
-            f'100% 100%,0 100%,0 60px)">{luz_foto("verde")}<span class="texto-foto">Foto real del motor</span>'
+            f'<div class="foto" style="position:absolute;inset:0;border-radius:0;clip-path:none">{luz_foto("verde")}<span class="texto-foto">Foto real del motor</span>'
             f'{banda}</div></div>')
 
 
@@ -304,10 +302,10 @@ TEXTOS = [
      'Recibimos su comprobante, [nombre]. Su motor queda «Pago por revisar» mientras confirmamos el pago, en '
      'horario de atención: de lunes a viernes de 8 a 6 y el sábado de 8 a 2. Apenas se confirme, le llega el '
      'recibo.'),
-    ('Separado', 'Con la foto «Separado» y el recibo.',
+    ('Separado', 'Con la foto «Separado» y el recibo. La videollamada va en los que prenden.',
      'Listo, [nombre]: su [Cummins ISX15] quedó separado a su nombre. Le mando la foto y el recibo. Pagó '
-     '$ [X.XXX.XXX], con el envío; el resto, $ [XX.XXX.XXX], lo paga al recibirlo. Antes de que salga, se lo '
-     'mostramos por videollamada.'),
+     '$ [X.XXX.XXX], con el envío; el resto, $ [XX.XXX.XXX], lo paga al recibirlo. Antes de que salga, lo verá '
+     'encender por videollamada.'),
     ('Cada estación del viaje', 'Comprado, embarcado, en aduana, en bodega, en camino a su ciudad.',
      'Su [Cummins ISX15] ya está [en aduana, en Buenaventura]. Sigue a tiempo: llega a más tardar el '
      '[20 de enero]. Lo sigue en «Mis motores»: [enlace].'),
@@ -318,7 +316,7 @@ TEXTOS = [
     ('El seguimiento del día siguiente', 'A quien preguntó y no separó.',
      'Buenos días, [nombre]. Ayer me preguntó por el [Cummins ISX15]. Sigue disponible, con luz [verde]. '
      '¿Se lo separo?'),
-    ('El seguimiento de la semana', 'El segundo y el último. Si dice que no, nunca más.',
+    ('El seguimiento de la semana', 'El segundo y el último.',
      '[Nombre], ¿sigue buscando el [Cummins ISX15]? Esto es lo que hay hoy: [enlace]. Si ya lo consiguió o no '
      'le interesa, me dice y no le volvemos a escribir.'),
     ('La respuesta de un encargo', 'En las 48 horas hábiles.',
@@ -360,11 +358,12 @@ def whatsapp_1():
 
 
 def whatsapp_2():
-    cuerpo = (f'<div style="display:grid;grid-template-columns:auto auto 1fr;gap:7mm;align-items:start">'
-              f'<div>{_chica(pl_separado(), 1080, 1350, 210)}<p class="pie-foto"><b>La foto «Separado».</b> '
+    cuerpo = (f'<div style="display:grid;grid-template-columns:200px 200px minmax(0,1fr);gap:7mm;'
+              f'align-items:start"><div>{_chica(pl_separado(), 1080, 1350, 200)}<p class="pie-foto"><b>La foto «Separado».</b> '
               f'Con su nombre y su ciudad.</p></div>'
-              f'<div>{_chica(pl_recibo(), 1080, 1600, 196)}<p class="pie-foto"><b>El recibo de la separación.</b> '
-              f'Lo hace el CRM: es el aviso de recibo que pide la ley al día siguiente.</p></div>'
+              f'<div>{_chica(pl_recibo(), 1080, 1350, 200)}<p class="pie-foto"><b>El recibo de la separación.</b> '
+              f'Lo hace el CRM. Es también el aviso de recibo que la ley pide a más tardar al día siguiente.'
+              f'</p></div>'
               f'<div class="chat">{_textos([3, 4, 5])}</div></div>')
     return ('WhatsApp: separado y en camino.', PARTE, cuerpo, '')
 
@@ -373,8 +372,8 @@ def whatsapp_3():
     cuerpo = (f'<div class="col2" style="align-items:start"><div class="chat">{_textos([6, 7])}</div>'
               f'<div class="chat">{_textos([8, 9])}</div></div>'
               f'<div style="margin-top:6mm">' + reglas(
-                  '<b>Los seguimientos son dos, y nada más</b>: al día siguiente y a la semana, con lo que preguntó '
-                  'y lo que hay. Si dice que no, nunca más.',
+                  '<b>Los seguimientos son dos</b>: al día siguiente y a la semana, con lo que preguntó y lo que hay. '
+                  'Si dice que no, ahí terminan.',
                   'Se escribe en el horario de atención: de lunes a viernes de 8 a 6, y el sábado de 8 a 2.') +
               '</div>')
     return ('WhatsApp: los seguimientos y el encargo.', PARTE, cuerpo, '')
@@ -386,11 +385,11 @@ def marketplace():
                    'Arranque: Prende · Garantía: [3 meses] · Completo · Papeles: Al día.\n'
                    'Origen: EE. UU. Serial [00000000].\n'
                    'Precio: $ [XX.XXX.XXX]. Mecánicos y talleres: $ [XX.XXX.XXX].\n'
-                   'Véalo encender en el video de su prueba y sepárelo por WhatsApp. La separación es un solo pago; '
-                   'el resto, al recibirlo.\n'
+                   'Pídanos por WhatsApp el video de su prueba. La separación es un solo pago; el resto, al '
+                   'recibirlo.\n'
                    'Motorigen · Motores diésel importados · Original desde su origen.')
-    cuerpo = (f'<div style="display:grid;grid-template-columns:auto auto 1fr;gap:7mm;align-items:start">'
-              f'<div>{_chica(pl_marketplace(), 1080, 1080, 230)}<p class="pie-foto"><b>La foto de la publicación.</b> '
+    cuerpo = (f'<div style="display:grid;grid-template-columns:230px 120px minmax(0,1fr);gap:7mm;'
+              f'align-items:start"><div>{_chica(pl_marketplace(), 1080, 1080, 230)}<p class="pie-foto"><b>La foto de la publicación.</b> '
               f'1080 por 1080 px, con su luz.</p></div>'
               f'<div>{_chica(pl_perfil(), 1080, 1080, 120)}<p class="pie-foto"><b>La foto de perfil.</b><br>El '
               f'símbolo.</p></div>'
@@ -415,7 +414,7 @@ def papeles():
                   '<b>Lleva</b>: el motor y su serial, quién lo compró, quién lo vende y responde, desde cuándo y '
                   'por cuántos meses, lo que cubre y cómo se reclama.',
                   'Arranca cuando el cliente lo recibe y paga el resto, y los dos lo confirman en la página.',
-                  'La factura no va en el manual: la hace la importadora con su programa, y el CRM la guarda.') +
+                  'La factura la hace la importadora con su programa, y el CRM la guarda.') +
               f'</div><p class="nota" style="margin-top:5mm">Lo que cubre se escribe en cada venta. El texto del '
               f'certificado lo revisa el abogado antes de usarse (docs/estrategia.md §9).</p></div></div>')
     return ('Los papeles.', PARTE, cuerpo, '')
@@ -425,14 +424,14 @@ def _camisa():
     cuerpo = ('M70 20 L110 8 Q130 26 150 8 L190 20 L232 62 L206 92 L190 80 L190 250 L70 250 L70 80 L54 92 '
               'L28 62 Z')
     pl_s, o_s = simbolo(0, 0, 1000)
-    return (f'<svg viewBox="0 0 260 260" width="230"><path d="{cuerpo}" fill="#20262d"/>'
+    return (f'<svg viewBox="0 0 260 260" style="width:100%;max-width:230px"><path d="{cuerpo}" fill="#20262d"/>'
             f'<g transform="translate(140 50)">{logo("horizontal", C["aluminio"], ancho=40)}</g>'
             f'<g transform="translate(206 56) rotate(45) scale(.016)"><path fill="#EEF1F3" fill-rule="evenodd" '
             f'd="{pl_s}{o_s}"/></g></svg>')
 
 
 def _caja():
-    return (f'<svg viewBox="0 0 300 200" width="270"><rect x="10" y="20" width="280" height="170" fill="#c79a63"/>'
+    return (f'<svg viewBox="0 0 300 200" style="width:100%;max-width:270px"><rect x="10" y="20" width="280" height="170" fill="#c79a63"/>'
             + ''.join(f'<line x1="10" y1="{y}" x2="290" y2="{y}" stroke="#a97f4d" stroke-width="2"/>'
                       for y in (62, 104, 146)) +
             f'<g transform="translate(96 38)">{logo("vertical", "#15181C", ancho=110)}</g>'
@@ -441,7 +440,7 @@ def _caja():
 
 
 def _camion():
-    return (f'<svg viewBox="0 0 420 200" width="380"><rect x="10" y="30" width="270" height="130" fill="#EEF1F3" '
+    return (f'<svg viewBox="0 0 420 200" style="width:100%;max-width:380px"><rect x="10" y="30" width="270" height="130" fill="#EEF1F3" '
             f'stroke="#C3C9CE" stroke-width="2"/><path d="M280 72 H350 L392 112 V160 H280 Z" fill="#15181C"/>'
             f'<path d="M300 84 H342 L370 112 H300 Z" fill="#7d8790"/>'
             + ''.join(f'<circle cx="{x}" cy="164" r="20" fill="#2b3035"/><circle cx="{x}" cy="164" r="8" '
@@ -462,7 +461,7 @@ def calle():
     celdas = ''.join(f'<div><div class="recuadro" style="height:66mm;display:flex;align-items:center;'
                      f'justify-content:center">{s}</div><p class="pie-cuadro"><b>{t}</b>{d}</p></div>'
                      for s, t, d in piezas)
-    cuerpo = (f'<div style="display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:6mm">{celdas}</div>'
+    cuerpo = (f'<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.35fr);gap:6mm">{celdas}</div>'
               f'<div style="margin-top:6mm">' + reglas(
                   'Lo que se pinta, se borda o se graba va en un solo color, con el aire del logo alrededor.',
                   'El color de cada material se escoge con su muestra, contra el CMYK de la página del color.') +

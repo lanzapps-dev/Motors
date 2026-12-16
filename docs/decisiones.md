@@ -17,7 +17,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 ## Por decidir
 
 - **El manual de marca: aprobado el 16 dic** (abajo), en dos partes —la marca y
-  el día a día— y de usted (`docs/manual.md`). Se hace en `marca/manual/`.
+  el día a día— y de usted (`docs/manual.md`). Hecho ese día en
+  `marca/manual/`.
 - **La estrategia de la página: decidida el 16 dic** (abajo), menos la
   pregunta 41, y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
   pidió definirla entera antes de construir —lo que dice la página del
@@ -1568,5 +1569,6 @@ ventana de preguntas:
   cliente —WhatsApp, Marketplace y la página— le hablan de usted, como ya los de
   la estrategia («Sepárelo», «Encárguelo»).
 
-Afecta a: el manual, que se hace ahora, una vez, en `marca/manual/`; y a todos
-los textos para el cliente, de usted (`CLAUDE.md` §4).
+Afecta a: el manual, que se hace ahora, una vez, en `marca/manual/` (**hecho el
+mismo 16 dic**); y a todos los textos para el cliente, de usted (`CLAUDE.md`
+§4).

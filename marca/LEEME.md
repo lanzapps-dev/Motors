@@ -1,4 +1,4 @@
-# La marca: los archivos del logo.
+# La marca: el logo y su manual.
 
 **El logo es la placa de origen**: el dueño la eligió el 16 dic 2026 entre
 tres conceptos («si creo que la A es la mejor»; `docs/logo.md`). Lo que hay
@@ -23,6 +23,19 @@ abogado confirme el nombre.
   se le dieron a elegir —la placa de origen, la elegida; el bloque y la marca de
   embarque—, cada uno en su hoja, y los tres en la caja, en el motor y en la
   pantalla (`docs/logo.md`, «Los tres conceptos»).
+- `manual/` — **el manual de marca**, hecho el 16 dic 2026 como se aprobó
+  (`docs/manual.md`): `index.html`, para verlo en el navegador, y
+  `motorigen-manual.pdf`, el mismo en 28 hojas A4 acostadas, en dos partes —la
+  marca y el día a día—. Y `plantillas/`: cada plantilla en PNG, a su tamaño
+  real —la tarjeta de un motor, la foto «Separado», el recibo de la separación,
+  la publicación de Marketplace, la foto de perfil y el certificado de
+  garantía—, y `whatsapp.md`, los textos de WhatsApp para copiarlos.
+  `plantillas.html` las tiene juntas.
+- `tokens/` — la fuente de la marca: `motorigen.json` dice los colores, la luz
+  y sus testigos, los tres precios, los estados de la venta, las letras, la
+  escala, la esquina cortada y el tamaño más pequeño del logo. De él leen el
+  manual, la página, el CRM y la app; `motorigen.css` es lo mismo en variables
+  de CSS, y lo escribe el manual.
 - `herramientas/` — los programas que dibujan todo eso:
   - `logo_svg.py` dibuja el logo con las letras de `letras/` convertidas en
     trazos y lo guarda en `propuesta/`.
@@ -37,6 +50,11 @@ abogado confirme el nombre.
     `logo_svg.py` y de `usos.py`, y corta la letra de plantilla con
     skia-pathops.
   - `foto_usos.cjs` fotografía cada página, una imagen por sección.
+  - `manual.py` arma el manual con sus tres partes: `manual_piezas.py` (lo
+    común: la hoja, los colores y el tamaño más pequeño del logo),
+    `manual_marca.py` (la marca) y `manual_dia.py` (el día a día y las
+    plantillas).
+  - `manual_pdf.cjs` saca del manual el PDF y cada plantilla en PNG.
 - `letras/` — la letra Barlow (Barlow Semi Condensed y Barlow) con su
   licencia, la SIL Open Font License 1.1 (`OFL.txt`): se puede usar, modificar
   y repartir, también en un logo comercial, sin pagar.
@@ -115,4 +133,18 @@ Y sus imágenes, desde el 19:
 
 ```bash
 node foto_usos.cjs /tmp/motorigen-conceptos.html ../propuesta/usos 1 19
+```
+
+El manual de marca, después de cambiar algo en `tokens/motorigen.json` o en
+sus programas:
+
+```bash
+python3 manual.py
+```
+
+Y su PDF y sus plantillas en PNG (con una carpeta al final, además, una
+captura de cada página, para mirarlas):
+
+```bash
+node manual_pdf.cjs
 ```

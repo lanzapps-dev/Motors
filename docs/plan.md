@@ -321,8 +321,9 @@ dic** y el 15 dijo que todavía no está confirmada. El color, propuesto el
 
 ## 5 · Etapa 4 · El manual de marca.
 
-**Aprobado el 16 dic: `docs/manual.md`**, en dos partes —la marca y el día a
-día— y de usted.
+**Aprobado y hecho el 16 dic: `docs/manual.md`**, en dos partes —la marca y el
+día a día— y de usted, en `marca/manual/`: la página, el PDF, las plantillas y
+los textos de WhatsApp.
 
 Un documento, en la web y en PDF, que dice cómo se usa todo, para que la marca
 se vea igual la haga quien la haga. Su vara es la del dueño: «que desde el
@@ -474,7 +475,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
 | 3 | El logo | Elegido el 16 dic, entre tres conceptos: la placa de origen; ese día aprobó también la luz de cada motor y el color (`docs/estado.md`). Faltan el abogado de marcas y los archivos finales. |
-| 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
+| 4 | El manual de marca | Hecho el 16 dic (`marca/manual/`). Faltan las fotos reales —de los motores, el equipo y la bodega— y, al imprimir, el Pantone con su muestra. |
 | 5 | La página web | La estrategia, decidida el 16 dic menos la pregunta 41 (`docs/estrategia.md`), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y sus precios, hasta tres por motor. |
 | 6 | El CRM | Decidido el 16 dic quién lo usa y cómo (`docs/estrategia.md` §10). |
 | 7 | La app | Las cuentas de Apple y Google de la empresa. |

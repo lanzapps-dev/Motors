@@ -80,6 +80,8 @@
     "garantia": {
       "nombre": "Garantía",
       "dice": [
+        "1 mes",
+        "2 meses",
         "3 meses",
         "Sin garantía",
         "Al probarlo"

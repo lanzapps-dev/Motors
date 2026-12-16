@@ -84,10 +84,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    pensadas y eligió entre las tres —A, la placa de origen; B, el bloque;
    C, la marca de embarque—, del 19 al 24 en `marca/propuesta/usos/`
    (`docs/logo.md`, «Los tres conceptos»).
-4. El manual de marca — **aprobado el 16 dic** (`docs/manual.md`): en dos
-   partes, la marca y el día a día —las fotos y el video de cada motor, la voz y
-   las plantillas de WhatsApp y Marketplace—, y de usted. Se hace en
-   `marca/manual/`, una vez.
+4. El manual de marca — **hecho el 16 dic** (`docs/manual.md`): en dos partes,
+   la marca y el día a día —las fotos y el video de cada motor, la voz y las
+   plantillas de WhatsApp y Marketplace—, y de usted. Vive en `marca/manual/`
+   —la página, el PDF y las plantillas—, y su fuente, en
+   `marca/tokens/motorigen.json`.
 5. La página web — **su estrategia, decidida el 16 dic** (`docs/estrategia.md`):
    lo nuestro primero y, si no lo tenemos, los aliados certificados y el
    encargo; hasta tres precios por motor; separar, pagar el resto al recibirlo y
@@ -137,7 +138,7 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   palabras y a la misma vista (`docs/plan.md` §1). Ninguna se esconde.
 - **Los textos, súper concretos y sinceros** (el dueño, 4 dic: «que desde el
   diseño y cada boton o color genere confianza, los textos super concretos,
-    sinceros y generando confianza tambien»). Al cliente se le habla de usted
+  sinceros y generando confianza tambien»). Al cliente se le habla de usted
   (16 dic, `docs/manual.md`).
 - **El precio, a la vista de todos, y debajo el de mecánicos y talleres**
   (16 dic: «el precio lo ven todos, pero tambien abajo sale el precio con
@@ -149,6 +150,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   preguntas 9, 11 y 25, y sus datos). ~~Solo para los talleres registrados
   (4 dic).~~ Cada motor lleva hasta tres precios: sin probar, prendido y
   con garantía (pregunta 37).
+- **La marca sale de su manual** (`marca/manual/`, 16 dic): los colores, las
+  letras y las medidas, de `marca/tokens/motorigen.json`, y cada pantalla,
+  plantilla o papel los lee de ahí. El verde, el amarillo y el rojo son solo de
+  la luz de cada motor.
 - **Lo nuestro primero** (16 dic: «primero vendemos lo de nosotros, aunque no
   este alla»). Si Motorigen tiene el motor —en la bodega, en otra ciudad o en
   camino—, se vende el nuestro con su transporte; los aliados y el encargo salen
@@ -198,8 +203,9 @@ etapa de la página web.
   pagar al recibir; el viaje de lo que viene; lo que dice la ley del consumidor;
   lo que le pide al CRM; y las preguntas y las dudas al dueño (§11 y §12),
   contestadas menos la 41.
-- `docs/manual.md` — la etapa 4: la propuesta del manual de marca (16 dic), en
-  dos partes —la marca y el día a día—, y lo que se le pregunta.
+- `docs/manual.md` — la etapa 4: la propuesta del manual de marca, aprobada y
+  hecha el 16 dic, en dos partes —la marca y el día a día—, y lo que se le
+  preguntó.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).
@@ -207,9 +213,12 @@ etapa de la página web.
   del 7 al 10 las pantallas de la primera línea, del 11 al 16 las de la luz
   y, el 17 y el 18, el inicio de la página y del app con el radar y la
   consulta; y del 19 al 24, los tres conceptos de logo, con la A elegida,
-  hasta que estén los finales),
-  `herramientas/` (los programas que los dibujan), `letras/` (Barlow, con su
-  licencia) y `LEEME.md` (cómo volver a sacarlos).
+  hasta que estén los finales), `manual/` (el manual de marca: la página, el
+  PDF, las plantillas en PNG y los textos de WhatsApp), `tokens/` (la fuente
+  de la marca: los colores, la luz, las letras y las medidas, de la que leen
+  la página, el CRM y la app), `herramientas/` (los programas que los
+  dibujan), `letras/` (Barlow, con su licencia) y `LEEME.md` (cómo volver a
+  sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
   serial de cada marca, de dónde sale cada dato y qué se puede montar; y, del
   15 dic, el historial y la referencia por el serial, en diésel y en

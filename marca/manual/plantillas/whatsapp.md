@@ -23,9 +23,9 @@ Recibimos su comprobante, [nombre]. Su motor queda «Pago por revisar» mientras
 
 ## Separado.
 
-Con la foto «Separado» y el recibo.
+Con la foto «Separado» y el recibo. La videollamada va en los que prenden.
 
-Listo, [nombre]: su [Cummins ISX15] quedó separado a su nombre. Le mando la foto y el recibo. Pagó $ [X.XXX.XXX], con el envío; el resto, $ [XX.XXX.XXX], lo paga al recibirlo. Antes de que salga, se lo mostramos por videollamada.
+Listo, [nombre]: su [Cummins ISX15] quedó separado a su nombre. Le mando la foto y el recibo. Pagó $ [X.XXX.XXX], con el envío; el resto, $ [XX.XXX.XXX], lo paga al recibirlo. Antes de que salga, lo verá encender por videollamada.
 
 ## Cada estación del viaje.
 
@@ -47,7 +47,7 @@ Buenos días, [nombre]. Ayer me preguntó por el [Cummins ISX15]. Sigue disponib
 
 ## El seguimiento de la semana.
 
-El segundo y el último. Si dice que no, nunca más.
+El segundo y el último.
 
 [Nombre], ¿sigue buscando el [Cummins ISX15]? Esto es lo que hay hoy: [enlace]. Si ya lo consiguió o no le interesa, me dice y no le volvemos a escribir.
 

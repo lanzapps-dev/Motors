@@ -113,6 +113,7 @@ RAIZ = ':root{' + ''.join(f'--{k}:{v};' for k, v in C.items()) + '}'
 
 CSS = '''
 @page{size:297mm 210mm;margin:0}
+*,*:before,*:after{box-sizing:border-box}
 html{background:#cfccc5}
 body{margin:0;padding:24px 0;font-family:'Barlow',sans-serif;color:var(--grafito);font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pagina{position:relative;width:297mm;height:210mm;margin:0 auto 24px;background:#fff;overflow:hidden;padding:13mm 16mm 17mm;display:flex;flex-direction:column;box-shadow:0 2px 14px rgba(0,0,0,.16)}
@@ -172,6 +173,18 @@ p{margin:0}
 CSS_LUZ = '\n'.join(l for l in CSS_PANTALLAS.split('\n')
                     if l.startswith(('.lampara', '.luz', '.semaforo', '.tablero', '.testigo',
                                      '.foto', '.boton', '.precio')))
+
+
+def con_linea(estilo, corte, radio, contenido='', linea='var(--linea)', alto=None):
+    """Un fondo claro con una línea de 1 px alrededor, también en la esquina
+    cortada: un borde o un outline los recorta el clip-path. La de dentro se
+    corta 0,59 px menos, para que la línea de la diagonal mida lo mismo."""
+    a = f'height:{alto};' if alto else ''
+    c2 = n(corte - 0.59)
+    return (f'<div style="{a}padding:1px;background:{linea};border-radius:{radio}px;'
+            f'clip-path:polygon({corte}px 0,100% 0,100% 100%,0 100%,0 {corte}px)">'
+            f'<div style="height:100%;border-radius:{radio - 1}px;{estilo};'
+            f'clip-path:polygon({c2}px 0,100% 0,100% 100%,0 100%,0 {c2}px)">{contenido}</div></div>')
 
 
 def pagina(num, titulo, parte, cuerpo, clase='', pie=True):

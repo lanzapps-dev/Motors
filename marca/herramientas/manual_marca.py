@@ -2,7 +2,7 @@
 # diseña o imprime (docs/manual.md §2). Cada función es una página y devuelve
 # (título, parte, cuerpo, clase); manual.py las numera y las junta.
 from manual_piezas import (FUENTE, C, LUZ, VERSION, rgb, cmyk, contraste, logo, minimos,
-                           reglas, lampara, semaforo, tablero, luz_foto, qr, CAP, n)
+                           reglas, lampara, semaforo, tablero, luz_foto, qr, CAP, n, con_linea)
 from logo_svg import nombre, descriptor, o_del_origen, placa, simbolo
 
 PARTE = 'La marca'
@@ -110,8 +110,8 @@ def logo_versiones():
         ('horizontal', 'La horizontal', 'La de siempre: la página, los papeles, la camisa y el camión.', 250),
         ('vertical', 'La vertical', 'Donde hay más alto que ancho: la caja de madera, el aviso, una portada.', 150),
         ('nombre', 'El nombre', 'Con su descriptor y sin el símbolo, en una franja larga y baja.', 210),
-        ('compacta', 'La compacta', 'Sin el descriptor, solo en tamaños chicos, con el texto de al lado '
-                                    'diciendo qué hacemos: la barra de la página y de la app.', 200),
+        ('compacta', 'La compacta', 'Sin el descriptor, para los tamaños chicos, donde el texto de al '
+                                    'lado ya dice qué hacemos: la barra de la página y de la app.', 200),
         ('simbolo', 'El símbolo', 'El ícono de la app y de la página, la foto de perfil y el sello grabado en '
                                   'metal.', 92),
     ]
@@ -137,7 +137,7 @@ def logo_aire():
     m = minimos()
     # El aire alrededor es la altura de las mayúsculas del nombre: 700 de las
     # 1000 unidades de alto del logo horizontal.
-    ancho = 470
+    ancho = 380
     alto = ancho * 1000 / 6274
     aire = alto * CAP / 1000
     caja = (f'<div style="position:relative;width:{n(ancho + 2 * aire)}px;height:{n(alto + 2 * aire)}px;'
@@ -145,6 +145,8 @@ def logo_aire():
             f'var(--petroleo-claro) 6px 7px)"><div style="position:absolute;left:{n(aire)}px;top:{n(aire)}px;'
             f'background:#fff;outline:1px solid var(--linea)">{logo("horizontal", ancho=ancho)}</div>'
             f'<span class="dato" style="position:absolute;left:{n(aire / 2 - 6)}px;top:{n(aire + alto / 2 - 9)}px;'
+            f'font:700 14px \'Barlow Semi Condensed\';color:var(--petroleo)">x</span>'
+            f'<span class="dato" style="position:absolute;left:{n(aire + ancho / 2 - 4)}px;top:{n(aire / 2 - 9)}px;'
             f'font:700 14px \'Barlow Semi Condensed\';color:var(--petroleo)">x</span></div>')
     filas = ''.join(
         f'<tr><td>{nom}</td><td class="dato">{m[t][0]} px</td><td class="dato">{m[t][1]} mm</td></tr>'
@@ -159,8 +161,8 @@ def logo_aire():
                              'font-size:15px;font-weight:600">')
     lg = FUENTE['logo']
     cuerpo = (f'<div class="col2" style="grid-template-columns:1.15fr 1fr;align-items:start">'
-              f'<div><div class="recuadro blanco" style="display:flex;justify-content:center;padding:8mm 0;'
-              f'outline:1px solid var(--linea)">{caja}</div>'
+              f'<div>' + con_linea('display:flex;justify-content:center;align-items:center;padding:8mm 0;background:#fff', 14, 8,
+                                   caja) +
               f'<p class="texto" style="margin-top:5mm"><b>El aire.</b> Alrededor del logo queda libre, como '
               f'mínimo, la altura de las mayúsculas del nombre —la x del dibujo—, de cada lado. Ahí no entra '
               f'ningún texto, foto ni borde.</p>'
@@ -185,10 +187,14 @@ def logo_fondos():
         ('#fff', C['grafito'], 'Sobre blanco', 'El logo en grafito, con su aire.'),
         (foto_fondo, '#fff', 'Sobre una foto', 'En blanco, en su parte oscura o sobre un degradado.'),
     ]
-    celdas = ''.join(
-        f'<div><div class="cuadro-logo" style="height:40mm;background:{f};'
-        f'{"outline:1px solid var(--linea);" if f == "#fff" else ""}">{logo("horizontal", t, ancho=230)}</div>'
-        f'<p class="pie-cuadro"><b>{nom}</b>{d}</p></div>' for f, t, nom, d in fondos)
+    def cuadro(f, t):
+        if f == '#fff':
+            return con_linea('display:flex;align-items:center;justify-content:center;background:#fff', 14, 8,
+                             logo('horizontal', t, ancho=230), alto='40mm')
+        return (f'<div class="cuadro-logo" style="height:40mm;background:{f}">'
+                f'{logo("horizontal", t, ancho=230)}</div>')
+    celdas = ''.join(f'<div>{cuadro(f, t)}<p class="pie-cuadro"><b>{nom}</b>{d}</p></div>'
+                     for f, t, nom, d in fondos)
     metal = ('linear-gradient(100deg,#c9ced2 0%,#eef1f3 18%,#b9bfc4 34%,#e4e8eb 52%,#aeb5bb 70%,#dde1e4 86%,'
              '#c3c9ce 100%)')
     un_color = [
@@ -214,9 +220,12 @@ def color_marca():
         h = d['hex']
         r, g, b = rgb(h)
         c, m_, y, k = cmyk(h)
-        borde = 'outline:1px solid var(--linea);' if clave in ('blanco', 'aluminio') else ''
-        return (f'<div><div style="height:24mm;background:{h};border-radius:7px;{borde}'
-                f'clip-path:polygon(12px 0,100% 0,100% 100%,0 100%,0 12px)"></div>'
+        if clave in ('blanco', 'aluminio'):
+            caja = con_linea(f'background:{h}', 12, 7, alto='24mm')
+        else:
+            caja = (f'<div style="height:24mm;background:{h};border-radius:7px;'
+                    f'clip-path:polygon(12px 0,100% 0,100% 100%,0 100%,0 12px)"></div>')
+        return (f'<div>{caja}'
                 f'<p class="pie-cuadro"><b>{d["nombre"]}</b><span class="dato" style="font-size:12.5px;'
                 f'font-weight:600">{h}</span> · <span class="dato">RGB {r} {g} {b}</span><br>'
                 f'<span class="dato">CMYK {c} {m_} {y} {k}</span><br>{d["uso"]}</p></div>')
@@ -250,7 +259,7 @@ def color_luz():
     filas = ''.join(f'<div style="display:flex;justify-content:space-between;padding:5px 0;border-top:1px solid '
                     f'var(--linea);font:500 12.5px \'Barlow\'"><span><i style="display:inline-block;width:11px;'
                     f'height:11px;background:{b};outline:1px solid var(--linea);vertical-align:-1px;margin-right:2px">'
-                    f'</i><i style="display:inline-block;width:11px;height:11px;background:{a};vertical-align:-1px;'
+                    f'</i><i style="display:inline-block;width:11px;height:11px;background:{a};outline:1px solid var(--linea);vertical-align:-1px;'
                     f'margin-right:7px"></i>{nom}</span><b class="dato">{contraste(a, b)}</b></div>'
                     for nom, a, b in pares)
     cuerpo = (f'<div class="col3" style="grid-template-columns:1fr 1.05fr 1fr;align-items:start">'
@@ -286,7 +295,7 @@ def letra():
               f'16 dic 2026</p><p class="nota" style="margin-top:4px">Los números van del mismo ancho, para que '
               f'los seriales y los precios no bailen de una línea a otra.</p></div></div></div>'
               f'<div style="margin-top:6mm">' + reglas(
-                  '<b>Los titulares, con punto final: dicen algo.</b> «Lo tenemos.», no «¡Encuéntralo ya!»',
+                  '<b>Los titulares, con punto final: dicen algo.</b> «Lo tenemos.» «Lo traemos desde su origen.»',
                   'Las mayúsculas, solo en el logo, en el descriptor y en las etiquetas cortas.',
                   'Las dos letras están en <span class="dato">marca/letras/</span>, con su licencia.') + '</div>')
     return ('La letra.', PARTE, cuerpo, '')

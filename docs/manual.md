@@ -6,6 +6,11 @@ propuesta, se define con él y solo entonces se hace, una vez. Lo que ya está
 decidido —el nombre, el logo, el color, la luz de cada motor y la estrategia de
 la página— no cambia aquí: el manual lo fija.
 
+**Hecho el 16 dic**, una vez, como dice esta propuesta: `marca/manual/` —la
+página, el PDF de 28 hojas, las plantillas en PNG y los textos de WhatsApp—,
+con su fuente en `marca/tokens/motorigen.json` (`marca/LEEME.md` dice cómo
+volver a sacarlo).
+
 Su vara, la del dueño (`docs/plan.md` §5): «que desde el diseño y cada boton o
 color genere confianza, los textos super concretos, sinceros y generando
 confianza tambien».
