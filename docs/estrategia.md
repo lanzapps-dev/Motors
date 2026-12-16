@@ -739,6 +739,7 @@ que no sea así se cambia.
     envío?** (a) La transportadora de Motorigen, con la misma tabla, el mismo
     seguro y el viaje a la vista; vale el 20 % de mecánicos y talleres. (b) El
     aliado, con la suya y su precio, que la página dice antes de separar.
+    **Escogió la (a), el 16 dic.**
 43. **Hoy, cuando un motor llega a otra ciudad, ¿cómo se asegura que el cliente
     pague el resto antes de bajarlo?** Es un dato: no lleva recomendada. (a) El
     conductor espera a que se confirme el pago. (b) La transportadora cobra

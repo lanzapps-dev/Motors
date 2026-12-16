@@ -1462,3 +1462,6 @@ Las 29 dudas:
 - **69. Cómo se busca un motor de generador:** «Marca, modelo y potencia»,
   la recomendada: también por potencia, en kVA o kW, que es como lo pide
   quien tiene una planta.
+- **42. Quién despacha y cobra el envío de lo de un aliado:** «Nuestra
+  transportadora», la recomendada: la misma tabla, el mismo seguro y el
+  viaje a la vista, con el 20 % de mecánicos y talleres.
