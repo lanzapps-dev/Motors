@@ -1182,3 +1182,13 @@ preguntas. Lo que escogió, con las palabras de la opción:
     porque quien importa no puede ser «no responsable» de IVA (art. 437,
     parágrafo 3). Se le preguntó otra vez, con la opción de que primero lo
     confirme su contador.
+
+    Escribió: «yo no quiero cobrar mas del 15% pero quiero que quede libre, pues
+    la factura la entrega el vendedor al cliente, si es que la pide muchas veces
+    pagan en efectivo y no la necesitan». Se entendió que el aliado nunca pague
+    más del 15 % y que a Motorigen le quede libre. Se le explicó que sin IVA no
+    se puede: Motorigen cobra por la pasarela, a nombre de la empresa, y debe
+    facturar y declarar el IVA de su comisión; y que el aliado que vende sin
+    factura no puede descontar ese IVA. Se le preguntó cuál pesa más: que el
+    aliado pague 15 con el IVA adentro (a Motorigen le quedan 12,6; la
+    recomendada) o que a Motorigen le queden 15 (el aliado paga 17,85).
