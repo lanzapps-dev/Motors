@@ -1342,3 +1342,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     15).
 34. **¿En qué idioma?** «Español», la recomendada: el inglés, cuando
     lleguen clientes de EE. UU. que no lo hablen.
+35. **¿Las cajas, los diferenciales y las partes van por el mismo
+    camino?** «Sí, el mismo camino», la recomendada: la misma luz con su
+    prueba, la misma separación (15 %; 30 % en un encargo) y el mismo
+    encargo.

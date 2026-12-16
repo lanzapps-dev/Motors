@@ -599,6 +599,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 35. **¿Las cajas, los diferenciales y las partes van por el mismo camino?**
     (a) Sí: la misma luz, separar y encargar. (b) Primero los motores; lo
     demás, después.
+    **Escogió la (a), el 16 dic.**
 36. **¿«Original desde su origen.» se queda como la frase de la marca?**
     (a) Sí. (b) Otra.
 
