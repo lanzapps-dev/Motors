@@ -606,9 +606,10 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 
 ### Lo que solo sabe el dueño.
 
-Sin opciones, con lo que sea verdad hoy: nada de esto se inventa.
+Con lo que sea verdad hoy: nada de esto se inventa. Se preguntan uno por uno
+desde el 16 dic, para seleccionar donde se pueda.
 
-- Desde qué año traen motores.
+- Desde qué año traen motores. **Más de 10 años (16 dic).**
 - De dónde salen en EE. UU.: subastas, flotas que cambian sus camiones,
   desarmaderos o proveedores de usados (sin nombres).
 - Si tienen bodega o gente en EE. UU., y en qué estado.

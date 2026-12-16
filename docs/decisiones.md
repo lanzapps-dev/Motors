@@ -1361,3 +1361,10 @@ preguntas. Lo que escogió, con las palabras de la opción:
     originales sacadas de otros motores que tienen otros daños. Como ya decía el
     plan, la hoja de vida de cada remanufacturado dice las piezas nuevas y el
     trabajo hecho (`docs/plan.md`, «La prueba»).
+
+Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
+(`docs/estrategia.md` §11), también uno por uno y para seleccionar
+(«Seguimos ahora», la recomendada):
+
+- **Desde cuándo traen motores:** «Más de 10 años». En la página puede
+  salir como «Más de 10 años trayendo motores».
