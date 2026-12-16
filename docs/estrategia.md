@@ -511,6 +511,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) La de Colombia, en Colombia y en pesos; la de EE. UU., en EE. UU. y
     afuera, en dólares; lo confirma el contador. (b) Todo por la de EE. UU.
     (c) Otra forma.
+    **Escogió el 16 dic: los nuestros los vende y factura la importadora.**
 
 ### El envío a otra ciudad.
 

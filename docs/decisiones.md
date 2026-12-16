@@ -1257,3 +1257,9 @@ preguntas. Lo que escogió, con las palabras de la opción:
     tarjeta, Nequi y Bre-B) o por transferencia con el comprobante subido
     en la página, siempre a nombre de Motorigen, nunca a una cuenta suelta.
     El resto se le paga a quien vende el motor, al recibirlo.
+17. **¿Qué empresa vende y factura?** «Nuestra importadora», la
+    recomendada: los motores «de nosotros» los vende y los factura la
+    empresa que los importa, como un aliado más pero con prioridad en la
+    lista; Motorigen, el negocio de la página, solo cobra su comisión. Cada
+    uno factura lo suyo; lo confirma el contador. En otros países, los
+    precios se ponen según su mercado (pregunta 15).
