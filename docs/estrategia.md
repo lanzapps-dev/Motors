@@ -478,6 +478,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     **Contestó con sus palabras el 16 dic: lo nuestro primero, y el 15 %.**
     **11b: el 15 % sale del precio del aliado, y compiten entre ellos.**
     **11c: el motor lo factura el aliado; Motorigen solo cobra su comisión.**
+    **11c, al final: se separa con el 15 %, y los impuestos los cuadra él.**
 12. **¿Cuándo se paga el resto?**
     (a) Al recibirlo, como dijo el dueño: lo ve encender por videollamada
     antes de que salga; al llegar, compara el serial y paga el resto desde
@@ -589,10 +590,11 @@ Sin opciones, con lo que sea verdad hoy: nada de esto se inventa.
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
 - Con qué transportadora envían a otras ciudades, y cuánto tarda.
 - Cuánto piden hoy para separar un motor.
-- El porcentaje de descuento de mecánicos y talleres (pregunta 9), y el
-  del envío (pregunta 8).
-- La comisión de los aliados, que es el adelanto que paga el cliente al
-  separar uno de sus motores (pregunta 3).
+- El porcentaje de descuento de mecánicos y talleres: el 5 %, en todos los
+  motores (contestado el 16 dic, preguntas 9 y 11). Falta el del envío
+  (pregunta 8).
+- La comisión de los aliados: el 15 % del precio que pone el aliado, y es
+  lo que paga el cliente al separar (contestado el 16 dic, pregunta 11).
 - Si ya tienen pasarela de pagos y cuentas a nombre de la empresa (solo sí
   o no: los números de las cuentas no van aquí).
 - La lista de marcas y modelos que manejan, para el radar.

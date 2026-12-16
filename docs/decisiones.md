@@ -1192,3 +1192,14 @@ preguntas. Lo que escogió, con las palabras de la opción:
     factura no puede descontar ese IVA. Se le preguntó cuál pesa más: que el
     aliado pague 15 con el IVA adentro (a Motorigen le quedan 12,6; la
     recomendada) o que a Motorigen le queden 15 (el aliado paga 17,85).
+
+    Escribió: «no me pongas eso simplemente que paguen 15% de la separacion y
+    luego yo cuadro a mi no me cobran iva aun es un negocio como persona natural
+    que lo voy a presentar». Queda así: el cliente separa con el 15 % del precio
+    del aliado, que es la comisión de Motorigen, y los impuestos los cuadra él;
+    hoy el negocio es de una persona natural, que no cobra IVA. Se le dejó un
+    solo dato: la persona natural no cobra IVA mientras cumpla las condiciones
+    del parágrafo 3 del artículo 437 del Estatuto Tributario, entre ellas
+    ingresos y consignaciones del año por debajo de 3.500 UVT y no ser usuario
+    aduanero (importar a su nombre). Con la 9, el 5 % de mecánicos y talleres
+    vale en todos los motores.
