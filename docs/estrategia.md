@@ -542,6 +542,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 22. **¿Y si llega peor de lo que se sabía cuando se separó o se encargó?**
     (a) El cliente decide: se lo lleva con su luz nueva y su precio nuevo, o
     se le devuelve todo. (b) Se le devuelve todo, sin escoger.
+    **Escogió la (a) el 16 dic, y también se le puede buscar otro.**
 23. **¿Qué pasos del viaje se cuentan?**
     (a) Cinco, cada uno con su fecha y una foto cuando la hay: Comprado ·
     Embarcado · En aduana · En bodega · Entregado. (b) Solo «En camino» y la

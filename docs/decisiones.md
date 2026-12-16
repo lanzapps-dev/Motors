@@ -1281,3 +1281,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     quién», la recomendada: con nuestras reglas, el video sin cortes y el
     serial a la vista; la luz se prende allá y se confirma al llegar, para
     vender con más confianza mientras viene.
+22. **¿Y si llega peor de lo que se sabía?** «El cliente decide», la
+    recomendada: se lo lleva con su luz nueva y su precio nuevo, se le
+    busca otro, o se le devuelve todo, también el envío, porque es por
+    causa del motor.
