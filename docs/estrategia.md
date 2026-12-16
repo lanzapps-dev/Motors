@@ -576,6 +576,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     **Escogió la (a), el 16 dic.**
 29. **¿Se pide el VIN del camión de donde sale cada motor?** (a) Sí, cuando
     se sabe: va en su hoja de vida. (b) No.
+    **Escogió la (a), el 16 dic.**
 30. **¿Cómo se consulta un serial?** (a) Una sola casilla: el serial, el VIN
     o la foto de la placa, y la página reconoce la marca. (b) Primero la
     marca. (c) Solo el serial.
