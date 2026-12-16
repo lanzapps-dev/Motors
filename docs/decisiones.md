@@ -1468,3 +1468,6 @@ Las 29 dudas:
 - **43. Hoy, el resto al llegar a otra ciudad:** «El conductor espera el
   pago»: se confirma y se baja. Es lo mismo que decidió para la página
   (pregunta 12).
+- **44. La fecha que se promete:** «La de cada motor, +2 semanas», la
+  recomendada: el equipo calcula la llegada y la página suma dos semanas de
+  margen.

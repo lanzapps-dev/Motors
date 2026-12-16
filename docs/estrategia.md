@@ -749,6 +749,7 @@ que no sea así se cambia.
     encargado?** Si se pasa, la ley le da al cliente derecho a que le devuelvan
     todo (§9). (a) La de cada motor, que calcula el equipo, con dos semanas de
     margen. (b) Siempre ocho semanas desde la compra. (c) Siempre seis.
+    **Escogió la (a), el 16 dic.**
 45. **Si quien encargó se arrepiente después de que se compró su motor, ¿qué
     pasa con su 30 %?** (a) Lo pierde, porque cubre la compra y el viaje: se le
     dice antes de pagar, y lo revisa el abogado. (b) Se le devuelve cuando el
