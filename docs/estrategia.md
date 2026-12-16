@@ -465,6 +465,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     por el enlace de un taller, la venta es de ese taller, que gana la
     diferencia entre el precio general y el suyo. (b) No: siempre por medio
     de un taller. (c) Sí, sin talleres de por medio.
+    **Escogió el 16 dic, sin taller aliado: el mecánico gana la diferencia.**
 
 ### Separar y pagar.
 

@@ -1088,3 +1088,10 @@ preguntas. Lo que escogió, con las palabras de la opción:
    porcentaje lo dice el dueño: se sumó a lo que solo él sabe
    (`docs/estrategia.md` §11), con el del envío y la comisión de los
    aliados.
+10. **¿El camionero puede comprar directo?** Se le preguntó ya con lo que
+    había dicho: el dueño de camiones se registra normal y paga el precio
+    general; y si llega por el enlace que le mandó su mecánico o su taller
+    y compra, «El mecánico gana la diferencia», la recomendada: la venta
+    cuenta para él, el cliente paga el precio general y al mecánico o al
+    taller le queda la diferencia con su precio, sin poner la plata él. Se
+    le preguntó cómo la recibe (10b).
