@@ -1336,3 +1336,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     separar» (la recomendada era no hacerlo en la página): el cliente dice
     qué motor tiene, y el vendedor —la importadora o el aliado— dice
     cuánto le da por él.
+33. **¿Con qué países arranca la página?** «Colombia primero», la
+    recomendada: con el pago y el envío en la página. Los demás países
+    entran después, cada uno con sus precios según su mercado (pregunta
+    15).

@@ -592,6 +592,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     envío en la página; en los demás se ven los motores y se separa con un
     asesor por WhatsApp, en dólares. (b) Colombia y EE. UU. (c) Todos los
     de la lista.
+    **Escogió el 16 dic: Colombia primero; los demás, con su mercado.**
 34. **¿En qué idioma?** (a) Español; el inglés cuando lleguen clientes de
     EE. UU. que no lo hablen. (b) Español e inglés desde el principio.
 35. **¿Las cajas, los diferenciales y las partes van por el mismo camino?**
