@@ -580,6 +580,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 30. **¿Cómo se consulta un serial?** (a) Una sola casilla: el serial, el VIN
     o la foto de la placa, y la página reconoce la marca. (b) Primero la
     marca. (c) Solo el serial.
+    **Escogió la (a), el 16 dic.**
 31. **¿Siguen los remanufacturados?** (a) No: todos son usados, como dijo
     el 11 dic. (b) Sí, también.
 32. **¿Se recibe el motor viejo como parte de pago?** (a) No en la página;

@@ -1323,3 +1323,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
 29. **¿Se pide el VIN del camión?** «Sí, cuando se sabe», la recomendada:
     va en la hoja de vida de cada motor y dice el año y el modelo del
     camión de donde salió; los aliados lo ponen si lo tienen.
+30. **¿Cómo se consulta un serial?** «Una sola casilla», la recomendada:
+    escribe el serial o el VIN, o sube la foto de la placa, y la página
+    reconoce la marca. Debajo, las marcas que se consultan; las de poca
+    información, en gris, como él propuso el 15 dic.
