@@ -852,6 +852,7 @@ las dudas son 33:
     **Escogió la (a), el 16 dic.**
 67. **¿Venden el motor de generador solo, o la planta completa?** Es un dato: no
     lleva recomendada. (a) Solo el motor. (b) La planta completa. (c) Los dos.
+    **Escogió la (a), el 16 dic: solo el motor.**
 68. **Además de camión y generador, ¿para qué más venden motores?** Es un dato,
     y puede ser más de uno: solo esos dos, maquinaria pesada, barcos, bombas o
     compresores, u otro.
