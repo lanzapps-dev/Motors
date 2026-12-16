@@ -1149,3 +1149,24 @@ preguntas. Lo que escogió, con las palabras de la opción:
     responsabilidad, la plataforma, la seguridad de los pagos y la comisión de
     la pasarela: se le contestó en el chat con la cuenta de cada 100 pesos, y se
     le preguntó por el IVA (11c).
+
+    **11c. La comisión y el IVA:** se le recomendó primero el 15 % con el IVA
+    incluido. Preguntó «el servicio que prestamos tiene iva? y los motores
+    usados pagan iva?». Se le contestó que sí a las dos: los servicios y la
+    venta de bienes muebles, usados o nuevos, pagan IVA, del 19 % en 2026 (art.
+    420 del Estatuto Tributario; oficios de la DIAN 906696 de 2022 y 4031 de
+    2026), y el aliado que es empresa recupera el IVA de la comisión. La
+    recomendación pasó a 15 % más IVA. No escogió; escribió:
+
+    > «eso lo va a facturar es el aliado, a nosotros solo nos paga la comision
+    > que se cobra adelantada y sobre eso nosotros pagamos impuestos al final el
+    > 35% que pagan las empresas de colombia sobrea las utilidades, pero
+    > nosotros no cobramos nada a clientes, solo recibimos pagos por servicios
+    > digitales de importadores que les vendemos sus productos.»
+
+    Se entendió: el motor lo factura el aliado. Motorigen no le cobra nada al
+    cliente: solo recibe la comisión, adelantada, como pago de un servicio
+    digital del importador cuyos productos vende, y sobre lo que gana paga el
+    impuesto de renta. Se le explicó que esa comisión, como servicio, lleva IVA
+    aparte de la renta, aunque la pague el importador, y se le volvió a
+    preguntar si va encima o adentro.
