@@ -1065,3 +1065,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
      instala al mes, más o menos.
 
    Se le preguntó cuándo se le abren sus descuentos (7b).
+
+   **7b. Cuándo se le abren sus descuentos:** «Al instante, y se revisa
+   después», la recomendada: llena el formulario y ya ve su precio; el
+   equipo lo confirma en su primer pedido, y si algo no cuadra, se le
+   quitan los beneficios.

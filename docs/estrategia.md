@@ -447,6 +447,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    y una videollamada corta. (b) Solo con RUT: quien no lo tiene entra como
    «Tengo camiones». (c) Con la recomendación de un taller ya verificado.
    **Contestó con sus palabras el 16 dic: sin documentos.**
+   **7b: los descuentos se abren al instante y se revisan después.**
 8. **¿Quién ve el precio?** El 4 dic: solo los talleres registrados. El 16
    habló de descuentos, y un descuento es sobre un precio que ven los demás.
    (a) Todo el que se registra ve el precio general; el taller y el mecánico
