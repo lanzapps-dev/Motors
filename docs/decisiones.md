@@ -1213,3 +1213,27 @@ preguntas. Lo que escogió, con las palabras de la opción:
     (encendido, si prende); al llegar, compara el serial y paga el resto
     antes de bajarlo, a quien lo vende. Si va a la bodega del aliado, paga
     allá al verlo.
+13. **¿Y si no paga el resto, o se arrepiente sin que hayamos fallado?** No
+    escogió; escribió:
+
+    > «depende por que el envio es aparte, si por alguna razon no lo quiere
+    > antes del envio pues se le devuelve y se libera el motor, entonces en la
+    > lista pueden salir la casilla de separado, para que la gente sepa que si
+    > quizas es el ultimo esta separado pero aun no vendido y eso aumenta la
+    > cantidad de personas que separan el motor ya que ven que se vende
+    > bastante, pero el tema de envio se cobra aparte del 15% de separarlo y eso
+    > lo peirden pero si aparte toca devolverlo ejemplo de medellin a cucuta eso
+    > se descuenta del 15% y se le da el resto a menos que sea por causa del
+    > motor»
+
+    Se entendió: depende de si el motor ya salió. Si no lo quiere antes del
+    envío, se le devuelve la separación y el motor se libera. El envío se cobra
+    aparte del 15 % y no se devuelve; y si además toca devolver el motor (su
+    ejemplo: de Medellín a Cúcuta), ese viaje se descuenta del 15 % y se le
+    devuelve el resto. Si es por causa del motor, no se descuenta nada. Y en la
+    lista, el motor separado lleva la casilla «Separado»: se sabe que está
+    separado pero no vendido —quizás era el último—, y eso anima a separar,
+    porque se ve que se vende. Sale solo cuando de verdad lo está. Queda para el
+    abogado: en una venta a distancia, la ley pone a cargo del cliente el envío
+    de vuelta y pide devolverle lo demás que pagó (art. 47 de la Ley 1480); el
+    envío de ida puede caer ahí.

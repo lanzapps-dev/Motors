@@ -490,6 +490,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) El motor vuelve, y se le devuelve la separación menos el envío de
     ida y vuelta, que se le dijo antes de pagar; lo ajusta el abogado. (b)
     Pierde la separación. (c) Se le devuelve todo.
+    **Contestó con sus palabras el 16 dic: antes del envío, se devuelve todo.**
 14. **¿Cuánto se queda separado un motor disponible?**
     (a) Una semana, para verlo encender y despacharlo. (b) Dos semanas. (c)
     Lo que diga el equipo en cada caso.
