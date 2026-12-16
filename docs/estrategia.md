@@ -850,6 +850,7 @@ que no sea así se cambia.
 65. **¿El CRM hace las facturas de la importadora?** (a) No: la importadora
     sigue con su programa de facturación, y el CRM guarda la factura de cada
     venta. (b) Sí, conectado a su programa.
+    **Contestó el 16 dic: guarda facturas; hace el recibo de la separación.**
 
 ### Lo que trajeron dos mensajes suyos, el 16 dic.
 

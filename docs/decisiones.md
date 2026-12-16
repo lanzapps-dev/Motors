@@ -28,7 +28,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   negocio. Se le hacen una por una, y con sus respuestas la página se
   construye una vez. El 16 dic contestó las 36 y pidió que se analizara
   todo y se le hicieran las dudas que quedan —del negocio, la página, las
-  cuentas y el CRM—: están en `docs/estrategia.md` §12.
+  cuentas y el CRM—: están en `docs/estrategia.md` §12, contestadas el mismo
+  día, menos la 41.
 - **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
   Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
   todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
@@ -1527,3 +1528,8 @@ Las 29 dudas:
 - **64. Quién pone y quién baja los precios de lo nuestro:** «Tú, y los
   vendedores con tope» (la recomendada era solo él): él pone los precios, y
   los vendedores pueden bajar hasta un tope que él fija en el CRM.
+- **65. Las facturas en el CRM:** escribió «solo guarda las facturas, pero
+  genera si un recibo del apartado». La importadora factura con su programa;
+  el CRM guarda la factura de cada venta y hace el recibo de la separación.
+
+Las 33, contestadas el 16 dic, menos la 41, que se cerró sin respuesta.
