@@ -824,6 +824,7 @@ que no sea así se cambia.
 59. **¿Con qué número de WhatsApp atiende Motorigen?** (a) El del negocio de
     hoy, que los clientes ya conocen, conectado al CRM sin dejar de usarlo en el
     celular. (b) Uno nuevo, solo para Motorigen.
+    **Escogió la (a), el 16 dic.**
 60. **¿Un asistente contesta primero por WhatsApp?** (a) Sí: contesta al momento
     lo que dice la página —qué hay, el precio, cómo separar— y pasa a una
     persona en lo demás. (b) No: solo personas. (c) Más adelante.

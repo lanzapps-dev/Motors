@@ -1510,3 +1510,5 @@ Las 29 dudas:
   vendedores, la bodega y las pruebas, y la gente de Florida.
 - **58. Cómo se reparten las consultas:** «Por turno», la recomendada: una a
   cada vendedor, y él lo ve todo.
+- **59. El número de WhatsApp:** «El de hoy», la recomendada: el que los
+  clientes ya conocen, conectado al CRM sin dejar de usarlo en el celular.
