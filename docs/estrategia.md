@@ -860,6 +860,7 @@ las dudas son 33:
 69. **¿Cómo se busca en el radar un motor de generador?** (a) Por marca y
     modelo, y también por potencia, en kVA o kW, que es como lo pide quien tiene
     una planta. (b) Solo por marca y modelo.
+    **Escogió la (a), el 16 dic.**
 
 ---
 

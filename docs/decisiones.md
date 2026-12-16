@@ -1459,3 +1459,6 @@ Las 29 dudas:
   nuestro, con su fecha», la recomendada: primero lo nuestro.
 - **67. Los motores de generador:** «Solo el motor», sin el generador.
 - **68. Para qué más venden motores:** «Solo esos dos»: camión y generador.
+- **69. Cómo se busca un motor de generador:** «Marca, modelo y potencia»,
+  la recomendada: también por potencia, en kVA o kW, que es como lo pide
+  quien tiene una planta.
