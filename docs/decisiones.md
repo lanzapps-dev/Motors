@@ -1488,3 +1488,6 @@ Las 29 dudas:
   separar o encargar, pero los mecanicos pues pueden ya tener cuenta, pero
   solo si lo deciden». El cliente, al separar o encargar, con su número y un
   código por WhatsApp; el mecánico y el taller, antes, si se inscriben.
+- **50. Lo que llega, primero para mecánicos y talleres:** «Sí, 24 horas
+  antes», la recomendada: un beneficio de inscribirse, con su precio y
+  «Avísame cuando llegue».

@@ -779,6 +779,7 @@ que no sea así se cambia.
 50. **¿Mecánicos y talleres ven lo que llega antes que los demás?** (a) Sí, 24
     horas antes: es uno de sus beneficios, con su precio y «Avísame cuando
     llegue». (b) No: todos al tiempo. (c) Sí, 48 horas antes.
+    **Escogió la (a), el 16 dic.**
 51. **¿Los motores vendidos se quedan a la vista?** (a) Una semana, con
     «Vendido», y su hoja de vida siempre, por su QR: se ve que se vende, sin
     inventar nada. (b) Salen de la vitrina al venderse; la hoja de vida sigue
