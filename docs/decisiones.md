@@ -1005,3 +1005,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
    el motor no se envía: el radar busca uno cerca del cliente para que vaya
    a la bodega y lo revise allá. Se le preguntó cómo se cobra la comisión
    en ese caso (3b).
+
+   **3b. Y cuando el cliente va a la bodega del aliado a revisarlo:**
+   «Separa en la página igual», la recomendada: paga el adelanto en la
+   página para que se lo guarden mientras va a verlo; ese adelanto es la
+   comisión de Motorigen, y el resto se lo paga al aliado allá.
