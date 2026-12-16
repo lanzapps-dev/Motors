@@ -475,6 +475,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     un encargo, porque ahí se compra para él; nunca menos que el envío de
     ida y vuelta. Los dos números los pone el dueño. (b) Un solo porcentaje
     para todo. (c) Un monto fijo por motor, que pone el equipo.
+    **Contestó con sus palabras el 16 dic: lo nuestro primero, y el 15 %.**
 12. **¿Cuándo se paga el resto?**
     (a) Al recibirlo, como dijo el dueño: lo ve encender por videollamada
     antes de que salga; al llegar, compara el serial y paga el resto desde

@@ -1103,3 +1103,30 @@ preguntas. Lo que escogió, con las palabras de la opción:
     contador. Si el cliente se arrepiente dentro del retracto (art. 47), no
     hay venta ni ganancia: cuándo se le paga exactamente lo ajusta el
     abogado.
+11. **¿Cuánto se paga para separar?** Se le preguntó dos veces: primero con un
+    porcentaje para todo, y después con cifras para escoger (10 % para separar y
+    30 % en un encargo, la recomendada). La primera vez preguntó «que porcentaje
+    me recomiendas cobrar?»; la segunda no escogió y escribió:
+
+    > «no hay varias cosas diferentes, una cosa es los motores de nosotros que
+    > siempre tienen prioridad, al ofrecerse en la pagina en caso de que no
+    > tengamos hay dos opciones o lo podemos traer al precio corriente solo que
+    > se demora por que normalmente viene de estados unidos o le mostramos
+    > opciones que ya tienen nuestros aliados publicados en sus redes ellos
+    > ponen sus precios, ponen si tienen garantia o no, normalmente tienen un
+    > precio si acaban de llegar sin probar otro ams alto si esta prendido y
+    > otro mas alto si tiene garantia ellos ponen los precios y nosotros sobre
+    > ese precio debemos cobrarle el 15% con eso le podemos dar el 5% de
+    > comision o de descuento a los talleres y mecanicos.»
+
+    Se entendió: son tres cosas distintas. Los motores de Motorigen salen
+    siempre primero en la página. Si no tenemos el que busca, hay dos caminos:
+    traérselo al precio corriente, que se demora porque casi siempre viene de
+    EE. UU. (el encargo), o mostrarle lo que ya tienen publicado los aliados. El
+    aliado pone sus precios y dice si da garantía; casi siempre tiene tres: uno
+    si el motor acaba de llegar sin probar, otro más alto si ya está prendido y
+    otro más alto con garantía. Motorigen cobra el 15 % sobre ese precio, y de
+    ahí les da el 5 % a talleres y mecánicos, de comisión o de descuento: es el
+    porcentaje de la pregunta 9. Se le preguntó si el 15 % se suma al precio del
+    aliado o sale de él (11b). Falta con cuánto se separa un motor nuestro y uno
+    encargado: se le pregunta después.
