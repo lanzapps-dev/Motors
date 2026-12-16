@@ -1465,3 +1465,6 @@ Las 29 dudas:
 - **42. Quién despacha y cobra el envío de lo de un aliado:** «Nuestra
   transportadora», la recomendada: la misma tabla, el mismo seguro y el
   viaje a la vista, con el 20 % de mecánicos y talleres.
+- **43. Hoy, el resto al llegar a otra ciudad:** «El conductor espera el
+  pago»: se confirma y se baja. Es lo mismo que decidió para la página
+  (pregunta 12).

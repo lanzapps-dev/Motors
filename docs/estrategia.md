@@ -744,6 +744,7 @@ que no sea así se cambia.
     pague el resto antes de bajarlo?** Es un dato: no lleva recomendada. (a) El
     conductor espera a que se confirme el pago. (b) La transportadora cobra
     contraentrega y gira el dinero. (c) Hoy se paga todo antes de despacharlo.
+    **Contestó el 16 dic: el conductor espera el pago.**
 44. **¿Qué fecha de llegada se promete en lo que viene en camino y en lo
     encargado?** Si se pasa, la ley le da al cliente derecho a que le devuelvan
     todo (§9). (a) La de cada motor, que calcula el equipo, con dos semanas de
