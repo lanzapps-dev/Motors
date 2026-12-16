@@ -1340,3 +1340,5 @@ preguntas. Lo que escogió, con las palabras de la opción:
     recomendada: con el pago y el envío en la página. Los demás países
     entran después, cada uno con sus precios según su mercado (pregunta
     15).
+34. **¿En qué idioma?** «Español», la recomendada: el inglés, cuando
+    lleguen clientes de EE. UU. que no lo hablen.
