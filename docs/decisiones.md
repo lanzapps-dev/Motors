@@ -24,12 +24,12 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   recomendada; primero la marca, o solo el serial. Revisar las bases de
   cada marca, gratis o pagando la cuenta, queda en pausa hasta que él lo
   pida.
-- **El logo, entre tres conceptos** (16 dic, abajo). El 15 dic dijo «por
-  ahora no esta confirmado ni el logo», y el 16 pidió la explicación del
-  logo como la daría su diseñador y otras dos opciones igual de pensadas:
-  A, la placa de origen (la de antes, la recomendada); B, el bloque, y C, la
-  marca de embarque, en las imágenes 19 a 24 de `marca/propuesta/usos/`
-  (`docs/logo.md`, «Los tres conceptos»). Se le pregunta cuál sigue.
+- **El logo: elegido el 16 dic, la A, la placa de origen** («si creo que la
+  A es la mejor», abajo), entre los tres conceptos de las imágenes 19 a 24
+  de `marca/propuesta/usos/` (`docs/logo.md`). Lo que queda: el color, que
+  espera su sí a la luz de cada motor (abajo), y los archivos finales en
+  `marca/logo/`, después del abogado de marcas (`docs/logo.md`, «Lo que
+  sigue»).
 - **Solo diésel, o también gasolina** (15 dic, abajo). Preguntó si con el
   serial se ve el historial o la referencia de los motores de los vehículos
   y, si no, «mejor solo diésel». La respuesta: ninguna base pública guarda
@@ -752,7 +752,8 @@ Y, mientras se dibujaba:
   pagando la cuenta. La revisión de esas bases, que había empezado, se
   detuvo sin resultados; se retoma cuando él lo pida.
 - **El logo, sin confirmar**, lo que cambia lo del 12 dic (arriba): le gustó,
-  pero todavía no está confirmado.
+  pero todavía no está confirmado. (El 16 dic eligió la A, la placa de
+  origen, entre tres conceptos: abajo.)
 
 **Lo que se hizo:** dos imágenes en `marca/propuesta/usos/`, que dibuja
 `marca/herramientas/pantallas_radar.py`:
@@ -843,3 +844,27 @@ Afecta a: `marca/herramientas/conceptos.py` (nuevo) y `usos.py` (se deja
 usar sin cambiar lo que dibuja), las imágenes 19 a 24 de
 `marca/propuesta/usos/`, `marca/LEEME.md`, `docs/logo.md`, `CLAUDE.md` y
 `README.md`.
+
+---
+
+## 16 dic 2026 · El logo: la A, la placa de origen
+
+**Lo que dijo**, después de ver los tres conceptos (del 19 al 24 en
+`marca/propuesta/usos/`) y la explicación de cada uno:
+
+> «si creo que la A es la mejor»
+
+**Lo que decidió:** el logo es **la A, la placa de origen**, la que se le
+recomendó: la placa con la O de Origen calada, la esquina cortada en todo y
+«MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre. Queda como estaba: no
+pidió tomar nada de B ni de C, así que la letra de plantilla de C tampoco pasa
+a los rótulos de la caja.
+
+**Lo que sigue:** el color de la marca y la luz de cada motor esperan su sí
+(`docs/estado.md`, imágenes 11 a 16); con él siguen el manual de marca y los
+archivos finales del logo, en `marca/logo/`, que van después de que el
+abogado de marcas confirme el nombre (`docs/logo.md`, «Lo que sigue»). B y C
+se quedan en las imágenes 20 a 24 como lo que se pensó.
+
+Afecta a: `docs/logo.md`, `docs/plan.md` §10, `docs/buscador-de-seriales.md`,
+`marca/LEEME.md`, `CLAUDE.md` y `README.md`.

@@ -4,12 +4,12 @@ Etapa 3 del plan (`docs/plan.md` §4). **La dirección, la placa de origen, se
 propuso en texto el 11 dic 2026 y el mismo día se dibujó una vez, en SVG, y
 se enseñó en siete usos** (abajo, «Los usos»), porque el dueño pidió verla
 antes de aprobarla: «Déjame ver cómo se ve tu idea en el uso práctico».
-**Le gustó el 12 dic** («Me gusta»), en un solo color y con su descriptor,
-y **sigue sin confirmar**: el 15 dic dijo «por ahora no esta confirmado ni
-el logo». El 16 dic pidió otras dos opciones igual de pensadas, para elegir
-entre tres conceptos (abajo, «Los tres conceptos»). Los archivos están en
-`marca/propuesta/`; los finales se hacen cuando se elija y se defina el
-color (`docs/estado.md` y `docs/linea.md`).
+**Le gustó el 12 dic** («Me gusta»), en un solo color y con su descriptor;
+el 15 dic dijo «por ahora no esta confirmado ni el logo», y el 16 pidió otras
+dos opciones igual de pensadas (abajo, «Los tres conceptos»). **Ese mismo día
+la eligió entre las tres**: «si creo que la A es la mejor». Los archivos
+están en `marca/propuesta/`; los finales se hacen cuando se defina el color
+(`docs/estado.md` y `docs/linea.md`) y el abogado confirme el nombre.
 
 El nombre es **Motorigen** (`docs/nombre.md`, «El elegido»), y el dueño vio en
 él tres lecturas: motor y origen; motor y original, también en inglés
@@ -169,14 +169,17 @@ maneras, y cada concepto toma una:
 | B | El bloque | Grabado: el número que la fábrica le marca al bloque | 20 |
 | C | La marca de embarque | Pintado: la marca de su caja al salir de su país | 21 |
 
+**El dueño eligió la A** el mismo 16 dic («si creo que la A es la mejor»); B
+y C se quedan aquí como lo que se pensó.
+
 Los tres van con la misma letra, Barlow, y los mismos colores, para que se
 compare la idea y no el color. Las imágenes 22, 23 y 24 los ponen en lo
 mismo: la caja que sale de EE. UU., el motor, y el celular con la página.
 
-**A · La placa de origen** (la de arriba, la recomendada). El gremio dibuja
-el objeto o la velocidad; nadie dibuja la procedencia, que es lo que pide la
-ley (`docs/cliente.md` §3). El símbolo es la placa misma, y su esquina
-cortada pasa a todo: la O de Origen, los botones, las fotos. Es la más
+**A · La placa de origen** (la de arriba, la recomendada y la elegida). El
+gremio dibuja el objeto o la velocidad; nadie dibuja la procedencia, que es lo
+que pide la ley (`docs/cliente.md` §3). El símbolo es la placa misma, y su
+esquina cortada pasa a todo: la O de Origen, los botones, las fotos. Es la más
 completa: se lee a 16 píxeles, va grabada, bordada o pintada, y trae su
 sistema. Su riesgo: la esquina hay que cuidarla en todo, y la placa tiene que
 existir de verdad en cada motor para que el logo diga la verdad.
@@ -297,8 +300,8 @@ de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
 1. Hecho el 11 dic: se dibujó una vez, en SVG, y se enseñó en siete usos
    (arriba).
 2. El 12 dic le gustó al dueño, con su descriptor («Me gusta»); el 15 dic
-   dijo que todavía no está confirmado, y el 16 pidió otras dos opciones:
-   elige entre los tres conceptos (arriba).
+   dijo que todavía no está confirmado, y el 16 pidió otras dos opciones y,
+   entre los tres conceptos, eligió la A, la placa de origen (arriba).
 3. El dueño define el estado de los motores y el color (`docs/estado.md`):
    a la primera línea (`docs/linea.md`) le dijo «No» el 12 dic.
 4. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el

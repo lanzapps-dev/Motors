@@ -435,7 +435,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 |---|---|---|
 | 1 | El negocio | Hecho el 4 dic: las 16 respuestas. Lo que falta se pregunta en su etapa (§12). |
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
-| 3 | El logo | Le gustó el 12 dic; sin confirmar (15 dic). Falta definir el estado de los motores y el color (`docs/estado.md`) para hacer los archivos finales. |
+| 3 | El logo | Elegido el 16 dic, entre tres conceptos: la placa de origen. Falta definir el estado de los motores y el color (`docs/estado.md`) para hacer los archivos finales. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
 | 5 | La página web | Los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
 | 6 | El CRM | Quién del equipo usa qué. |
