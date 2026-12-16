@@ -1484,3 +1484,7 @@ Las 29 dudas:
   se entregan probados y luego los que no se han probado». Tres grupos, en
   ese orden —con garantía, probados y sin probar—, y en cada uno, del más
   barato al más caro.
+- **49. Cuándo se crea la cuenta:** escribió «si es solo cliente pues al
+  separar o encargar, pero los mecanicos pues pueden ya tener cuenta, pero
+  solo si lo deciden». El cliente, al separar o encargar, con su número y un
+  código por WhatsApp; el mecánico y el taller, antes, si se inscriben.

@@ -775,6 +775,7 @@ que no sea así se cambia.
 49. **¿Cuándo se crea la cuenta del cliente?** (a) Al separar o encargar: su
     número y un código por WhatsApp, sin contraseña; antes, todo se ve sin
     cuenta. (b) Antes, con un registro aparte. (c) Con correo y contraseña.
+    **Contestó el 16 dic: el cliente, al separar; el mecánico, cuando quiera.**
 50. **¿Mecánicos y talleres ven lo que llega antes que los demás?** (a) Sí, 24
     horas antes: es uno de sus beneficios, con su precio y «Avísame cuando
     llegue». (b) No: todos al tiempo. (c) Sí, 48 horas antes.
