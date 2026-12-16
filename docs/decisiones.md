@@ -1374,3 +1374,4 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   compra y prueba allá. Así se cumple la pregunta 21: los motores se
   prueban allá antes de embarcarlos.
   La bodega está en Florida.
+- **Qué traen de Europa y de China:** motores de los dos; partes, no.
