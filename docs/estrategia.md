@@ -619,6 +619,7 @@ desde el 16 dic, para seleccionar donde se pueda.
   **Motores de los dos; partes, no (16 dic).**
 - En qué ciudad está la bodega de Colombia, y si se puede visitar.
   **La principal, en Medellín; aliados en Cúcuta, Cali y Bogotá (16 dic).**
+  **Se visita con cita.**
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
 - Con qué transportadora envían a otras ciudades, y cuánto tarda.
 - ~~Cuánto piden hoy para separar un motor.~~ Ya no hace falta: el 16 dic

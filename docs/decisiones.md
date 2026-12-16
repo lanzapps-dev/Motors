@@ -1378,3 +1378,5 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
 - **La bodega de Colombia:** escribió «Principal en medellin pero ya
   tenemos aliados en cucuta, cali y bogota». La principal, en Medellín; y
   ya hay aliados en Cúcuta, Cali y Bogotá (toca también el último dato).
+  Se puede visitar con cita (5b, la recomendada), pedida en la página o por
+  WhatsApp.
