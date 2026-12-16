@@ -564,6 +564,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) El cliente, entre los que se consiguieron, con lo que se sabe de
     cada uno y su precio puesto en su ciudad. (b) Motorigen, el mejor dentro
     de lo que pidió.
+    **Escogió la (a), el 16 dic.**
 27. **¿Qué se puede encargar?**
     (a) Motores desde EE. UU., como dijo el dueño; lo demás, después. (b)
     Motores y lo demás desde el principio. (c) También desde Europa y China.
