@@ -849,6 +849,7 @@ las dudas son 33:
 66. **Si el nuestro viene en camino y un aliado tiene uno disponible ya, ¿qué se
     ofrece?** (a) Solo el nuestro, con su fecha: primero lo nuestro, como dijo.
     (b) El nuestro primero, y el del aliado para quien no puede esperar.
+    **Escogió la (a), el 16 dic.**
 67. **¿Venden el motor de generador solo, o la planta completa?** Es un dato: no
     lleva recomendada. (a) Solo el motor. (b) La planta completa. (c) Los dos.
 68. **Además de camión y generador, ¿para qué más venden motores?** Es un dato,

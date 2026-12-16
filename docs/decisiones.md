@@ -1455,3 +1455,5 @@ Las 29 dudas:
 - **También motores de generador:** «tambien vendemos motores generadores,
   como kta 38 y otros». Entran con los de camión; lo que falta saber, en las
   preguntas 67 a 69 de §12.
+- **66. Si el nuestro viene en camino y un aliado tiene uno ya:** «Solo el
+  nuestro, con su fecha», la recomendada: primero lo nuestro.
