@@ -84,9 +84,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    pensadas y eligió entre las tres —A, la placa de origen; B, el bloque;
    C, la marca de embarque—, del 19 al 24 en `marca/propuesta/usos/`
    (`docs/logo.md`, «Los tres conceptos»).
-4. El manual de marca — **en propuesta desde el 16 dic** (`docs/manual.md`): en
-   dos partes, la marca y el día a día —las fotos y el video de cada motor, la
-   voz y las plantillas de WhatsApp y Marketplace—. Se hace con su sí, una vez.
+4. El manual de marca — **aprobado el 16 dic** (`docs/manual.md`): en dos
+   partes, la marca y el día a día —las fotos y el video de cada motor, la voz y
+   las plantillas de WhatsApp y Marketplace—, y de usted. Se hace en
+   `marca/manual/`, una vez.
 5. La página web — **su estrategia, decidida el 16 dic** (`docs/estrategia.md`):
    lo nuestro primero y, si no lo tenemos, los aliados certificados y el
    encargo; hasta tres precios por motor; separar, pagar el resto al recibirlo y
@@ -136,7 +137,8 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   palabras y a la misma vista (`docs/plan.md` §1). Ninguna se esconde.
 - **Los textos, súper concretos y sinceros** (el dueño, 4 dic: «que desde el
   diseño y cada boton o color genere confianza, los textos super concretos,
-  sinceros y generando confianza tambien»).
+    sinceros y generando confianza tambien»). Al cliente se le habla de usted
+  (16 dic, `docs/manual.md`).
 - **El precio, a la vista de todos, y debajo el de mecánicos y talleres**
   (16 dic: «el precio lo ven todos, pero tambien abajo sale el precio con
   descuento para los mecanicos, como hacen los almacenes»). Lo paga quien se

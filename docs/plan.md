@@ -321,8 +321,8 @@ dic** y el 15 dijo que todavía no está confirmada. El color, propuesto el
 
 ## 5 · Etapa 4 · El manual de marca.
 
-**La propuesta, del 16 dic, está en `docs/manual.md`**: en dos partes —la marca
-y el día a día— y de usted, por preguntar.
+**Aprobado el 16 dic: `docs/manual.md`**, en dos partes —la marca y el día a
+día— y de usted.
 
 Un documento, en la web y en PDF, que dice cómo se usa todo, para que la marca
 se vea igual la haga quien la haga. Su vara es la del dueño: «que desde el
@@ -340,7 +340,7 @@ sinceros y generando confianza tambien». Lleva:
 - Las marquitas: su orden, sus palabras, su color y su ícono, iguales en la
   web, la app, la placa y los mensajes.
 - La voz. Recomiendo hablarle al cliente **de usted**: en el gremio es respeto,
-  en Colombia y en Centroamérica.
+  en Colombia y en Centroamérica. Lo escogió el 16 dic.
 - Las plantillas: mensajes de WhatsApp, ~~cotización, factura~~ la respuesta de
   un encargo —la factura la hace la importadora con su programa (16 dic)—,
   certificado de garantía, publicaciones, camisas, el vehículo de reparto, el

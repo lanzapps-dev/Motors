@@ -9,7 +9,7 @@ trabajo, Motors. Se construye desde cero.
 - **El plan**: [`docs/plan.md`](docs/plan.md)
 - **Lo decidido**: [`docs/decisiones.md`](docs/decisiones.md)
 - **La estrategia de la página, decidida el 16 dic**: [`docs/estrategia.md`](docs/estrategia.md)
-- **El manual de marca, en propuesta**: [`docs/manual.md`](docs/manual.md)
+- **El manual de marca, aprobado el 16 dic**: [`docs/manual.md`](docs/manual.md)
 - **El nombre, elegido**: [`docs/nombre.md`](docs/nombre.md)
 - **El logo, elegido: la placa de origen**: [`docs/logo.md`](docs/logo.md),
   con sus usos y, del 19 al 24, los tres conceptos que se compararon, en

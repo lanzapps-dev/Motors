@@ -16,8 +16,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El manual de marca, en propuesta** (16 dic): `docs/manual.md`, en dos partes
-  —la marca y el día a día— y de usted. Espera su sí; se le pregunta en el chat.
+- **El manual de marca: aprobado el 16 dic** (abajo), en dos partes —la marca y
+  el día a día— y de usted (`docs/manual.md`). Se hace en `marca/manual/`.
 - **La estrategia de la página: decidida el 16 dic** (abajo), menos la
   pregunta 41, y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
   pidió definirla entera antes de construir —lo que dice la página del
@@ -1550,3 +1550,23 @@ al día. Después, el manual de marca. Se le envió la estrategia en un archivo 
 se le preguntó cómo seguir: escogió «El manual de marca» (la recomendada), y no
 «Antes leo la estrategia». Como es trabajo creativo, primero se le propone en
 texto lo que llevará y, cuando lo apruebe, se hace una vez.
+
+---
+
+## 16 dic 2026 · El manual de marca
+
+Con la estrategia en limpio, escogió seguir con el manual de marca (arriba). Se
+le propuso en texto (`docs/manual.md`) y se le hicieron sus dos preguntas, en la
+ventana de preguntas:
+
+- **¿Así el manual, en dos partes?** Escogió «En dos partes», la recomendada: la
+  marca —el logo, el color, la letra, la luz de cada motor, la placa y el sello
+  del aliado— y el día a día —las fotos y el video de cada motor, cómo se
+  escribe y las plantillas de WhatsApp y Marketplace—. La otra era solo la
+  marca.
+- **¿De usted o de tú?** Escogió «De usted», la recomendada: los textos para el
+  cliente —WhatsApp, Marketplace y la página— le hablan de usted, como ya los de
+  la estrategia («Sepárelo», «Encárguelo»).
+
+Afecta a: el manual, que se hace ahora, una vez, en `marca/manual/`; y a todos
+los textos para el cliente, de usted (`CLAUDE.md` §4).

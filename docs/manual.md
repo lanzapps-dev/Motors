@@ -1,6 +1,6 @@
 # El manual de marca: la propuesta.
 
-**La etapa 4 del orden del dueño, propuesta el 16 dic 2026**
+**La etapa 4 del orden del dueño, propuesta y aprobada el 16 dic 2026**
 (`docs/decisiones.md`). Es texto, como se trabaja lo creativo con él: primero la
 propuesta, se define con él y solo entonces se hace, una vez. Lo que ya está
 decidido —el nombre, el logo, el color, la luz de cada motor y la estrategia de
@@ -111,7 +111,7 @@ día, con el celular acostado y sin filtros. Y el video de la prueba: una sola
 toma, con el serial en el cuadro al empezar, el arranque con su sonido y las
 lecturas (`docs/estado.md`). Siempre el motor de verdad.
 
-**La voz y las palabras.** De usted (se le pregunta, §5). Corta, concreta y
+**La voz y las palabras.** De usted (16 dic, §5). Corta, concreta y
 sincera: lo malo, tan claro como lo bueno. Las palabras de la casa, siempre las
 mismas: separar, «Prende, con garantía», «Prende, con aviso», «Así como está»,
 «Por probar», «De Motorigen», «Aliado certificado», «Encárguelo», «Pago por
@@ -155,10 +155,12 @@ muestra la página.»
 
 ---
 
-## 5 · Lo que se le pregunta.
+## 5 · Lo que se le preguntó.
 
 1. **¿Así el manual, en dos partes —la marca y el día a día—?** La recomendada.
-   La otra: solo la marca, y lo del día a día cuando se construya la página.
+      La otra: solo la marca, y lo del día a día cuando se construya la página.
+   **Escogió «En dos partes», la recomendada, el 16 dic.**
 2. **¿De usted o de tú?** La recomendada: de usted, que en el gremio es respeto,
    en Colombia y en Centroamérica (`docs/plan.md` §5), y es como ya hablan los
-   textos de la estrategia («Sepárelo», «Encárguelo»).
+      textos de la estrategia («Sepárelo», «Encárguelo»).
+   **Escogió «De usted», la recomendada, el 16 dic.**
