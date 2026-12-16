@@ -1508,3 +1508,5 @@ Las 29 dudas:
   cliente se le devuelve todo y se le ofrece otro.
 - **57. Quiénes usan el CRM:** los cuatro que se le ofrecieron: él, los
   vendedores, la bodega y las pruebas, y la gente de Florida.
+- **58. Cómo se reparten las consultas:** «Por turno», la recomendada: una a
+  cada vendedor, y él lo ve todo.

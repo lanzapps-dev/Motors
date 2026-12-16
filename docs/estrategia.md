@@ -820,6 +820,7 @@ que no sea así se cambia.
 58. **¿Cómo se reparten las consultas que llegan?** (a) Por turno, una a cada
     vendedor, y el dueño lo ve todo. (b) Las ve todo el equipo, y la toma el
     primero. (c) Por ciudad o por zona.
+    **Escogió la (a), el 16 dic.**
 59. **¿Con qué número de WhatsApp atiende Motorigen?** (a) El del negocio de
     hoy, que los clientes ya conocen, conectado al CRM sin dejar de usarlo en el
     celular. (b) Uno nuevo, solo para Motorigen.
