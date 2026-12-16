@@ -1437,3 +1437,6 @@ Las 29 dudas:
   recomendada: una transferencia a la cuenta que el vendedor verificó en
   Motorigen o efectivo en su bodega, y los dos confirman en la página que se
   pagó; así arranca la garantía y se le paga al mecánico.
+- **39. El teléfono y la dirección de un aliado:** «Al separar», la
+  recomendada. Antes, el cliente ve su ciudad, su sello y su luz, y pregunta
+  por el WhatsApp de Motorigen: así no le compran por fuera.

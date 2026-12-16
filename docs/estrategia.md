@@ -723,6 +723,7 @@ que no sea así se cambia.
     separar. Antes ve su ciudad, su sello y su luz, y pregunta por el WhatsApp
     de Motorigen: así no le compran por fuera, y la comisión no se pierde. (b)
     Siempre, desde el principio, confiando en que el aliado pague su comisión.
+    **Escogió la (a), el 16 dic.**
 40. **¿Y si un aliado vende por fuera un motor que ya estaba separado?** (a) Al
     cliente se le devuelve todo y se le ofrece otro; el aliado paga la comisión
     igual y, a la segunda vez, pierde el sello. (b) Al cliente se le devuelve
