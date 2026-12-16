@@ -1095,3 +1095,11 @@ preguntas. Lo que escogió, con las palabras de la opción:
     cuenta para él, el cliente paga el precio general y al mecánico o al
     taller le queda la diferencia con su precio, sin poner la plata él. Se
     le preguntó cómo la recibe (10b).
+
+    **10b. Cómo recibe su ganancia:** «En plata, a su cuenta», la
+    recomendada: cuando el cliente ya pagó todo y recibió el motor, se le
+    consigna la diferencia a una cuenta o un Nequi a su nombre. Para cobrar
+    da su cédula, solo esa vez; la factura y la retención las define el
+    contador. Si el cliente se arrepiente dentro del retracto (art. 47), no
+    hay venta ni ganancia: cuándo se le paga exactamente lo ajusta el
+    abogado.

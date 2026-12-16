@@ -466,6 +466,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     diferencia entre el precio general y el suyo. (b) No: siempre por medio
     de un taller. (c) Sí, sin talleres de por medio.
     **Escogió el 16 dic, sin taller aliado: el mecánico gana la diferencia.**
+    **10b: en plata, a su cuenta o su Nequi, con su cédula al cobrar.**
 
 ### Separar y pagar.
 
