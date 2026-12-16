@@ -1368,3 +1368,5 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
 
 - **Desde cuándo traen motores:** «Más de 10 años». En la página puede
   salir como «Más de 10 años trayendo motores».
+- **De dónde salen en EE. UU.:** de los cuatro lados: subastas, flotas que
+  renuevan sus camiones, desarmaderos y proveedores de usados.

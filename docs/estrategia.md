@@ -612,6 +612,7 @@ desde el 16 dic, para seleccionar donde se pueda.
 - Desde qué año traen motores. **Más de 10 años (16 dic).**
 - De dónde salen en EE. UU.: subastas, flotas que cambian sus camiones,
   desarmaderos o proveedores de usados (sin nombres).
+  **De los cuatro, 16 dic.**
 - Si tienen bodega o gente en EE. UU., y en qué estado.
 - Qué traen de Europa y de China: motores o solo partes, y de qué marcas.
 - En qué ciudad está la bodega de Colombia, y si se puede visitar.
