@@ -1444,3 +1444,14 @@ Las 29 dudas:
   igual», la recomendada. Al cliente se le devuelve todo y se le ofrece
   otro; el aliado paga la comisión igual y, a la segunda vez, pierde el
   sello.
+- **41. Quién paga la devolución de lo de un aliado:** quedó sin contestar:
+  antes de escoger, escribió dos mensajes.
+- **Lo nuestro primero, siempre:** «igual si nosotros tenemos ese motor no
+  oferecemos aliados ni encargos ofrecemos es transporte primero vendemos lo
+  de nosotros, aunque no este alla.» Si lo tenemos, aunque esté en otra
+  ciudad, se ofrece el nuestro con su transporte; los aliados y el encargo
+  salen solo cuando no lo tenemos, como dijo en la pregunta 11. Si el
+  nuestro viene en camino, se le pregunta (pregunta 66).
+- **También motores de generador:** «tambien vendemos motores generadores,
+  como kta 38 y otros». Entran con los de camión; lo que falta saber, en las
+  preguntas 67 a 69 de §12.

@@ -20,7 +20,8 @@ aparte de Lanzapps y de Migrando, que se construye desde cero (4 dic 2026:
 «no tiene nada todo lo vamos a empezar a construir»).
 
 Trae motores diésel importados de Estados Unidos, Europa y China —sobre todo
-Cummins de camión, también otras referencias como los de los NKR y NPR—, y
+Cummins de camión, también otras referencias como los de los NKR y NPR, y
+de generador, como el KTA38 (16 dic)—, y
 vende también partes de motor, cajas y diferenciales cuando los hay, en
 Colombia, en Latinoamérica (Panamá, Costa Rica, Nicaragua, Venezuela…) y
 también en EE. UU. Es usado y, desde el 16 dic, también remanufacturado (el

@@ -734,6 +734,7 @@ que no sea así se cambia.
     le devuelvan todo, envío incluido, ¿quién lo paga?** (a) El aliado:
     Motorigen le devuelve al cliente de una vez y se lo cobra al aliado. (b)
     Motorigen, como costo de la confianza.
+    **Quedó sin contestar el 16 dic: la cerraron dos mensajes suyos.**
 42. **Un motor de un aliado va a otra ciudad: ¿quién lo despacha y cobra el
     envío?** (a) La transportadora de Motorigen, con la misma tabla, el mismo
     seguro y el viaje a la vista; vale el 20 % de mecánicos y talleres. (b) El
@@ -826,6 +827,36 @@ que no sea así se cambia.
 65. **¿El CRM hace las facturas de la importadora?** (a) No: la importadora
     sigue con su programa de facturación, y el CRM guarda la factura de cada
     venta. (b) Sí, conectado a su programa.
+
+### Lo que trajeron dos mensajes suyos, el 16 dic.
+
+Mientras se le hacía la pregunta 41, escribió:
+
+> «igual si nosotros tenemos ese motor no oferecemos aliados ni encargos
+> ofrecemos es transporte primero vendemos lo de nosotros, aunque no este alla.»
+
+> «tambien vendemos motores generadores, como kta 38 y otros»
+
+**Lo nuestro primero, siempre.** Si Motorigen tiene el motor, aunque esté en
+otra ciudad, se ofrece el nuestro con su transporte; los aliados y el encargo
+salen solo cuando no lo tenemos, como dijo en la pregunta 11. Cambia la
+respuesta de §2: las tres partes no salen juntas.
+
+**También motores de generador**, como el KTA38. Quien les hace mantenimiento a
+las plantas se inscribe como mecánico o taller, con el mismo precio. Con esto,
+las dudas son 33:
+
+66. **Si el nuestro viene en camino y un aliado tiene uno disponible ya, ¿qué se
+    ofrece?** (a) Solo el nuestro, con su fecha: primero lo nuestro, como dijo.
+    (b) El nuestro primero, y el del aliado para quien no puede esperar.
+67. **¿Venden el motor de generador solo, o la planta completa?** Es un dato: no
+    lleva recomendada. (a) Solo el motor. (b) La planta completa. (c) Los dos.
+68. **Además de camión y generador, ¿para qué más venden motores?** Es un dato,
+    y puede ser más de uno: solo esos dos, maquinaria pesada, barcos, bombas o
+    compresores, u otro.
+69. **¿Cómo se busca en el radar un motor de generador?** (a) Por marca y
+    modelo, y también por potencia, en kVA o kW, que es como lo pide quien tiene
+    una planta. (b) Solo por marca y modelo.
 
 ---
 
