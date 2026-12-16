@@ -431,6 +431,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    (a) Un solo programa, «Aliado certificado», con lo que hace cada uno
    —vende, instala o las dos— y un solo sello. (b) Dos programas, con dos
    sellos.
+   **Contestó con sus palabras el 16 dic: los aliados son bodegas.**
 
 ### El registro y los precios.
 

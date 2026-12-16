@@ -1015,3 +1015,15 @@ preguntas. Lo que escogió, con las palabras de la opción:
    panel de Motorigen, se le pasa al aliado y se sigue hasta que lo
    resuelva, con nuestras reglas de garantía; si no cumple, pierde el sello
    y sale de la página.
+5. **¿El aliado que vende y el taller aliado que instala son lo mismo?** No
+   escogió ninguna de las opciones; escribió:
+
+   > «no, los aliados que venden son unos y normlamente no son talleres son
+   > bodegas que importan tambien, el tema de talleres, mecanicos y dueños
+   > de motores, son clientes, talleres que nos compran para sus clientes.»
+
+   Se entendió: los aliados que venden son bodegas que también importan,
+   casi nunca talleres, y el programa de aliados es para ellas. Los
+   talleres, los mecánicos y los dueños de motores son clientes; los
+   talleres compran para sus clientes. Se le preguntó qué pasa con el
+   «taller aliado» del plan (5b).
