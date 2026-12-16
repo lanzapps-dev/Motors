@@ -637,6 +637,7 @@ desde el 16 dic, para seleccionar donde se pueda.
 - La lista de marcas y modelos que manejan, para el radar.
   **Cummins, Isuzu, Caterpillar y Detroit Diesel (16 dic); Europa y China, no.**
 - A qué países envían hoy.
+  **Solo Colombia (16 dic).**
 - Si ya hay negocios que serían los primeros aliados: cuántos y en qué
   ciudades.
   **Ya hay en Cúcuta, Cali y Bogotá (16 dic); falta cuántos.**

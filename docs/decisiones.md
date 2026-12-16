@@ -1421,3 +1421,5 @@ Los tres datos que faltaban de §11:
   salen del inventario. De las de Europa y China escribió: «estas no las
   publiquemos, quizas volvo pero no es mucho». El radar arranca con las
   cuatro; Volvo puede entrar después, si él lo dice.
+- **A qué países envían hoy (dato 11):** «Solo Colombia». Los demás llegan
+  después, cada uno con su mercado (pregunta 33).
