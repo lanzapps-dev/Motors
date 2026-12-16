@@ -1506,3 +1506,5 @@ Las 29 dudas:
 - **56. Cuánto tiene un aliado para confirmar una separación:** «24 horas»
   (la recomendada eran 2 horas hábiles). Si no confirma en ese tiempo, al
   cliente se le devuelve todo y se le ofrece otro.
+- **57. Quiénes usan el CRM:** los cuatro que se le ofrecieron: él, los
+  vendedores, la bodega y las pruebas, y la gente de Florida.

@@ -816,6 +816,7 @@ que no sea así se cambia.
 57. **¿Quiénes van a usar el CRM?** Es un dato, y puede ser más de uno: el
     dueño, los vendedores, la bodega y las pruebas, la gente de Florida, la
     contabilidad u otros.
+    **Contestó el 16 dic: él, vendedores, bodega y pruebas, y Florida.**
 58. **¿Cómo se reparten las consultas que llegan?** (a) Por turno, una a cada
     vendedor, y el dueño lo ve todo. (b) Las ve todo el equipo, y la toma el
     primero. (c) Por ciudad o por zona.
