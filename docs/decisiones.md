@@ -1375,3 +1375,6 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   prueban allá antes de embarcarlos.
   La bodega está en Florida.
 - **Qué traen de Europa y de China:** motores de los dos; partes, no.
+- **La bodega de Colombia:** escribió «Principal en medellin pero ya
+  tenemos aliados en cucuta, cali y bogota». La principal, en Medellín; y
+  ya hay aliados en Cúcuta, Cali y Bogotá (toca también el último dato).

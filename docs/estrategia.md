@@ -618,6 +618,7 @@ desde el 16 dic, para seleccionar donde se pueda.
 - Qué traen de Europa y de China: motores o solo partes, y de qué marcas.
   **Motores de los dos; partes, no (16 dic).**
 - En qué ciudad está la bodega de Colombia, y si se puede visitar.
+  **La principal, en Medellín; aliados en Cúcuta, Cali y Bogotá (16 dic).**
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
 - Con qué transportadora envían a otras ciudades, y cuánto tarda.
 - ~~Cuánto piden hoy para separar un motor.~~ Ya no hace falta: el 16 dic
@@ -633,6 +634,7 @@ desde el 16 dic, para seleccionar donde se pueda.
 - A qué países envían hoy.
 - Si ya hay negocios que serían los primeros aliados: cuántos y en qué
   ciudades.
+  **Ya hay en Cúcuta, Cali y Bogotá (16 dic); falta cuántos.**
 
 ---
 
