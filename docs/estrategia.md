@@ -420,6 +420,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    recibe su dinero cuando el cliente recibe el motor, menos una comisión
    que pone el dueño. (b) El cliente le paga directo al aliado, y Motorigen
    le cobra una cuota al mes. (c) Gratis al principio, para armar la red.
+   **Contestó con sus palabras el 16 dic: la comisión es el adelanto.**
 4. **¿Quién responde la garantía de lo que vende un aliado?**
    (a) Él, con las mismas reglas; Motorigen tiene el pago hasta la entrega y
    le quita el sello si no cumple. (b) Motorigen, siempre, y después le

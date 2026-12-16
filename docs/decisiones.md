@@ -991,3 +991,17 @@ preguntas. Lo que escogió, con las palabras de la opción:
 2. **¿Quién prueba el motor de un aliado?** «El aliado, y revisamos», la
    recomendada: desde su panel graba un solo video del motor encendido, con
    el serial a la vista, y Motorigen lo revisa antes de publicarlo.
+3. **¿Cómo recibe su dinero el aliado, y qué gana Motorigen?** No escogió
+   ninguna de las opciones; escribió:
+
+   > «nosotros solo cobramos una comision, y es el adelanto que hace el
+   > cliente antes de enviarle el motor, aunque no siempre se envia, muchas
+   > veces el radar busca algo cerca del cliente para que valla a la bodega
+   > y lo revise alla, el aliado paga la comision»
+
+   Se entendió: de lo que vende un aliado, Motorigen solo cobra una
+   comisión, y esa comisión es el adelanto que el cliente paga al separar;
+   la asume el aliado, y el resto se lo paga el cliente a él. Y muchas veces
+   el motor no se envía: el radar busca uno cerca del cliente para que vaya
+   a la bodega y lo revise allá. Se le preguntó cómo se cobra la comisión
+   en ese caso (3b).
