@@ -5,7 +5,8 @@
 como en las subastas de carros de EE. UU. La propuesta nueva está en
 `docs/estado.md`, con sus pantallas desde el 15 dic (§5). Lo de aquí queda
 como la primera versión; lo que se quede de ella —el grafito, el aluminio y el
-azul petróleo de los botones— se confirma con él.
+azul petróleo de los botones— se confirma con él. El 16 dic aprobó la luz de
+cada motor, que se dibujó con ellos: se quedan.
 
 La pidió al aprobar el logo: «como se vería la parte de venderles, y también la
 parte donde va cada motor y dice si está prendido o si no se ha probado si tiene

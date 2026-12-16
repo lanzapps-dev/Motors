@@ -8,8 +8,9 @@ antes de aprobarla: «Déjame ver cómo se ve tu idea en el uso práctico».
 el 15 dic dijo «por ahora no esta confirmado ni el logo», y el 16 pidió otras
 dos opciones igual de pensadas (abajo, «Los tres conceptos»). **Ese mismo día
 la eligió entre las tres**: «si creo que la A es la mejor». Los archivos
-están en `marca/propuesta/`; los finales se hacen cuando se defina el color
-(`docs/estado.md` y `docs/linea.md`) y el abogado confirme el nombre.
+están en `marca/propuesta/`; el color quedó el mismo 16 dic, con la luz de
+cada motor (`docs/estado.md`), y los finales se hacen cuando el abogado
+confirme el nombre.
 
 El nombre es **Motorigen** (`docs/nombre.md`, «El elegido»), y el dueño vio en
 él tres lecturas: motor y origen; motor y original, también en inglés
@@ -99,7 +100,8 @@ y el ícono de la app, en azul petróleo; lejos del rojo de Cummins y de Isuzu,
 del amarillo de Caterpillar y de los colores de Migrando y de Lanzapps. El
 mismo día dijo «No» a esa línea como se enseñó, y la propuesta nueva para el
 estado de los motores, como en las subastas de EE. UU., está en
-`docs/estado.md`.
+`docs/estado.md`, y el 16 dic el dueño la aprobó con los colores con que se
+dibujó: los de arriba se quedan.
 
 ---
 
@@ -302,8 +304,9 @@ de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
 2. El 12 dic le gustó al dueño, con su descriptor («Me gusta»); el 15 dic
    dijo que todavía no está confirmado, y el 16 pidió otras dos opciones y,
    entre los tres conceptos, eligió la A, la placa de origen (arriba).
-3. El dueño define el estado de los motores y el color (`docs/estado.md`):
-   a la primera línea (`docs/linea.md`) le dijo «No» el 12 dic.
+3. Hecho el 16 dic: el dueño aprobó la luz de cada motor y, con ella, el
+   color (`docs/estado.md`); a la primera línea (`docs/linea.md`) le había
+   dicho «No» el 12 dic.
 4. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el
    ícono de la app y el de la página, en un color y en color, en SVG, PNG y
    PDF, en `marca/logo/`.

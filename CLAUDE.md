@@ -68,11 +68,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    origen** («si creo que la A es la mejor»), con
    «MOTORES DIÉSEL IMPORTADOS» siempre al lado del nombre (11 dic: «que es de
    motores y no de motos»), en siete usos (`docs/logo.md`,
-   `marca/propuesta/`). Falta el color: a la primera línea (`docs/linea.md`)
-   le dijo «No» el 12 dic, y la propuesta nueva para el estado de los
-   motores, como en las subastas de EE. UU. (`docs/estado.md`), dibujada el
-   15 dic a su pedido en seis pantallas (§5), espera al dueño; con ella, los
-   archivos finales. Y una idea suya del mismo día, por
+   `marca/propuesta/`). El color quedó el 16 dic, con la luz de cada motor
+   como en las subastas de EE. UU. (`docs/estado.md`), dibujada el 15 dic a
+   su pedido en seis pantallas (§5) y aprobada el 16 («siii me gusta»); a la
+   primera línea (`docs/linea.md`) le había dicho «No» el 12 dic. Faltan el
+   abogado de marcas y los archivos finales. Y una idea suya del 12 dic, por
    decidir: los repuestos por motor y quién los tiene cerca
    (`docs/repuestos.md`). Y el 15 dic, solo en imagen, cómo se vería el
    inicio de la página y del app con el radar de motores y la consulta por
@@ -83,7 +83,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    C, la marca de embarque—, del 19 al 24 en `marca/propuesta/usos/`
    (`docs/logo.md`, «Los tres conceptos»).
 4. El manual de marca.
-5. La página web.
+5. La página web — **su estrategia, en propuesta desde el 16 dic**
+   (`docs/estrategia.md`): lo que dice del origen, los motores propios y los
+   aliados certificados; el registro, separar, el seguimiento y el encargo;
+   y 36 preguntas que esperan al dueño. Con sus respuestas, se construye una
+   vez.
 6. El CRM.
 7. La app.
 8. Publicar todo.
@@ -126,7 +130,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   diseño y cada boton o color genere confianza, los textos super concretos,
   sinceros y generando confianza tambien»).
 - **El precio, solo para los talleres registrados** (4 dic). Los demás ven el
-  motor, sus marquitas y su hoja de vida.
+  motor, sus marquitas y su hoja de vida. El 16 dic habló de descuentos para
+  talleres y mecánicos: se le pregunta (`docs/estrategia.md`, pregunta 8), y
+  la regla sigue hasta que conteste.
 - **Las marcas ajenas solo describen.** No son distribuidores autorizados de
   ninguna marca (4 dic: «No»): Cummins, Isuzu y las demás se nombran para
   decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el
@@ -152,20 +158,25 @@ etapa de la página web.
 - `docs/nombre.md` — la etapa 2: el nombre elegido, Motorigen, lo que dice y
   su frase, lo que sigue con él, la plataforma de marca, las seis vueltas y
   cómo se revisaron los dominios, para repetirlo.
-- `docs/logo.md` — la etapa 3: el logo, que le gustó el 12 dic y sigue sin
-  confirmar (15 dic), sus versiones y sus usos, cómo está hecho, lo que se
-  descartó y por qué, y lo que sigue.
+- `docs/logo.md` — la etapa 3: el logo, elegido el 16 dic entre tres
+  conceptos —la placa de origen—, sus versiones y sus usos, cómo está hecho,
+  lo que se descartó y por qué, y lo que sigue.
 - `docs/linea.md` — la línea de color, primera versión (12 dic), a la que el
   dueño dijo «No»: los colores con su contraste, las cuatro marcas de las
   marquitas, «Por probar» y las pantallas —la vitrina, la hoja de vida y el
   celular—, con cómo están hechas.
 - `docs/estado.md` — el estado de cada motor, como en las subastas de EE. UU.
-  (propuesta del 12 dic, en texto): lo que hacen las subastas, con sus
+  (aprobado el 16 dic): lo que hacen las subastas, con sus
   fuentes, y la luz de cada motor con sus cuatro testigos; y, del 15 dic,
   cómo se ve, en seis pantallas (§5).
 - `docs/repuestos.md` — los repuestos por motor y quién los tiene cerca (idea
   del dueño, 12 dic): la propuesta, los vendedores certificados, lo que pide
   la ley y la pregunta de quién vende en la página.
+- `docs/estrategia.md` — la estrategia de la página (16 dic, en propuesta):
+  una búsqueda con tres respuestas, lo que dice del origen, los propios y
+  los aliados, el registro y los precios, separar y pagar al recibir, el
+  viaje de lo que viene, el encargo, lo que dice la ley del consumidor, lo
+  que le pide al CRM y las 36 preguntas al dueño.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).

@@ -1,12 +1,13 @@
 # El estado de cada motor, como en las subastas.
 
-**Propuesta del 12 dic 2026, en texto, que espera el sí del dueño**
-(`docs/decisiones.md`). Nace de su «No» a la primera línea de color
+**Propuesta del 12 dic 2026, aprobada por el dueño el 16 dic** («siii me
+gusta», `docs/decisiones.md`). Nace de su «No» a la primera línea de color
 (`docs/linea.md`): «debes simplificar más unos detalles muy creativos que se a
 fácil de identificar el estado del motor como hacen en las subastas de carros
 en EEUU», y de su «Sii pero en el estado de los motores más». No se dibuja
 nada hasta definirla con él; después se dibuja una vez. El 15 dic pidió verla
-antes de decidir, y se dibujó en seis pantallas (§5).
+antes de decidir, y se dibujó en seis pantallas (§5). El 16 dic la aprobó,
+como se dibujó.
 
 ---
 
@@ -83,7 +84,7 @@ Cada motor lleva **una luz**, grande, sobre su foto, con su palabra:
 - **Lo mismo para los repuestos** (`docs/repuestos.md`): verde, probado y con
   garantía; amarilla, con un aviso; roja, así como está.
 
-## 4 · Lo que cambia, si lo aprueba.
+## 4 · Lo que cambia con su sí.
 
 - Las marquitas (`docs/plan.md` §1) se dicen con la luz y sus cuatro testigos.
 - «Por probar» entra como la luz apagada.
@@ -124,7 +125,7 @@ Lo que se resolvió al dibujarla, que el texto de §3 no decía:
 - **Los colores de la luz**: verde `#3CCB7F`, amarillo `#F5B82E`, rojo
   `#EF4B3F` y apagada `#6B737B`, siempre encendidos sobre el grafito del
   tablero. Los textos van en grafito o en blanco, nunca de colores, y la marca
-  no lleva rojo. Son una propuesta: se fijan en el manual, con su sí.
+  no lleva rojo. Los aprobó el 16 dic: se fijan en el manual.
 
 Se dibuja con `marca/herramientas/pantallas_luz.py`, que no toca a
 `pantallas.py` (la primera línea se queda como estaba), y se fotografía con

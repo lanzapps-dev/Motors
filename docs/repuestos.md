@@ -13,6 +13,12 @@ taller que «buscan para pedir sus repuestos». No se dibuja nada hasta definirl
 con él. El 15 dic pidió ver cómo se vería, y se dibujó con la opción A de §3:
 la imagen 15 de `marca/propuesta/usos/` (`docs/estado.md` §5).
 
+**16 dic: los aliados distribuidores.** El dueño dijo que hay «motores
+propios pero tambien aliados distribuidores certificados por motorigen»
+(`docs/decisiones.md`). La pregunta de §3 se rehízo con eso en la
+estrategia de la página (`docs/estrategia.md` §8 y pregunta 1), con la
+recomendada nueva: los aliados venden también motores, con nuestras reglas.
+
 ---
 
 ## 1 · La propuesta (en texto).
@@ -59,6 +65,9 @@ aprueba la idea, entra en `docs/plan.md` §11.
   pero la hoja de vida dejaría de ser nuestra prueba.
 - **C.** Solo nosotros: los vendedores certificados venden lo nuestro en su
   ciudad. Más control, pero no dice quién tiene el repuesto cerca.
+
+**Desde el 16 dic, esta pregunta va en `docs/estrategia.md` (pregunta 1)**,
+con lo que dijo el dueño de los aliados.
 
 **Lo que se decide en la etapa de la página** (`docs/plan.md` §6): cómo se
 paga un repuesto de un vendedor certificado —lo más seguro es pagar por la

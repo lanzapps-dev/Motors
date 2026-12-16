@@ -2,8 +2,9 @@
 
 **El logo es la placa de origen**: el dueño la eligió el 16 dic 2026 entre
 tres conceptos («si creo que la A es la mejor»; `docs/logo.md`). Lo que hay
-aquí es la propuesta: los archivos finales van a `marca/logo/` cuando se
-defina el color (`docs/estado.md`) y el abogado confirme el nombre.
+aquí es la propuesta: el color quedó el mismo día, con la luz de cada motor
+(`docs/estado.md`), y los archivos finales van a `marca/logo/` cuando el
+abogado confirme el nombre.
 
 - `propuesta/` — el logo en SVG, un formato de dibujo que se ve nítido en
   cualquier tamaño: `motorigen-horizontal.svg`, `motorigen-vertical.svg`,
@@ -14,8 +15,9 @@ defina el color (`docs/estado.md`) y el abogado confirme el nombre.
   vitrina, la hoja de vida de un motor y el celular (`docs/linea.md`), a la
   que el dueño dijo «No» el 12 dic (`docs/estado.md`). Y del 11 al 16, la
   segunda versión, con la luz de cada motor y sus cuatro testigos, que pidió
-  ver el 15 dic: la luz, la vitrina, la hoja de vida, el buscador de seriales,
-  los repuestos cerca y el celular (`docs/estado.md` §5). Y el 17 y el 18,
+  ver el 15 dic y aprobó el 16: la luz, la vitrina, la hoja de vida, el
+  buscador de seriales, los repuestos cerca y el celular (`docs/estado.md`
+  §5). Y el 17 y el 18,
   solo en imagen, el inicio de la página y del app con el radar de motores
   y la consulta por serial (`docs/decisiones.md`, 15 dic). Y del 19 al 24,
   los tres conceptos de logo que se le dieron a elegir —la placa de origen,

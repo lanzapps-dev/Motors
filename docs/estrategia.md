@@ -1,0 +1,587 @@
+# La estrategia de la página: buscar, separar, encargar y seguir.
+
+**Pedido del dueño del 16 dic 2026, en propuesta** (`docs/decisiones.md`).
+Al aprobar la luz de cada motor (`docs/estado.md`), dijo:
+
+> «siii me gusta solo mejora la comunicacion en la pagina para que se ahbale
+> sobre de que lo llevamos del origen tambien que tenemos motores propios
+> pero tambien aliados distribuidores certificados por motorigen, ademas un
+> panel donde se registran los de los talleres o mecanicos que tienen
+> descuentos, un lugar donde se pueden registrar seleccionan que tipos de
+> usuarios son, tambien donde pueden pedir motores por encargo desde eeuu, y
+> donde van a poder ver el seguimiento de los motores que vienen, deben
+> separarlos, asi que debemos poner un panel de pago para separacion,
+> ademas como haremos para los que quieren un motor pero no esta en su
+> ciudad, ejemplo deben de separarlo para enviarlo y al llegar deben
+> completar el pago, pri mero definamos toda la estrategia para que cuando,
+> ya crees la pagina este todo, debe ser muy simple la seleccion y escoger
+> los motores disponibles o encargar lo que necesitan y tenemos un tiempo
+> para confirmarle si se lo podemos conseguir, hazme todas las preguntas
+> necesarias para poder hacerlo de una sola vez»
+
+Es texto, como él pidió: primero la estrategia. No se dibuja ni se construye
+nada hasta que conteste las preguntas de §11; con sus respuestas se corrige
+aquí, se apunta en `docs/decisiones.md` y la página se hace una vez
+(`docs/plan.md` §6). Lo que se lee abajo es lo que sale de contestar todas
+las preguntas con la recomendada, y cada punto lleva el número de su
+pregunta. Lo que ya estaba decidido y esto toca no cambia solo: se pregunta.
+
+---
+
+## 1 · Lo que pidió, y dónde está.
+
+| Lo que pidió | Dónde |
+|---|---|
+| Que la página diga que traemos cada motor desde su origen | §3 |
+| Que tenemos motores propios y también aliados distribuidores certificados | §3 y §8 |
+| Un lugar para registrarse, donde cada quien elige qué tipo de usuario es | §4 |
+| Un panel para los talleres y los mecánicos, con sus descuentos | §4 |
+| Que escoger lo disponible o encargar lo que se necesita sea muy simple | §2 |
+| Separar los motores, con un panel para pagar la separación | §5 |
+| El que no está en su ciudad: separarlo, enviarlo y pagar el resto al llegar | §5 |
+| Ver el seguimiento de los motores que vienen | §6 |
+| Pedir motores por encargo desde EE. UU., con un tiempo para confirmarle | §7 |
+| Todas las preguntas, para hacerlo de una sola vez | §11 |
+
+---
+
+## 2 · La idea: una búsqueda, tres respuestas.
+
+Para que escoger sea muy simple, todo empieza en el radar del inicio, el que
+se dibujó el 15 dic (la imagen 17 de `marca/propuesta/usos/`): el motor se
+busca por su referencia —marca, modelo, año y versión—, por su serial o
+cerca de una ciudad. La respuesta trae siempre las mismas tres partes, en
+este orden:
+
+1. **Lo tenemos.** Los motores disponibles, en una bodega, con su luz y sus
+   cuatro testigos (`docs/estado.md`): los de Motorigen y los de los aliados
+   certificados, del más cerca al más lejos.
+2. **Viene en camino.** Los que ya se compraron en su origen y vienen para
+   acá, con la fecha en que llegan y la luz apagada, «Por probar», hasta que
+   se prueban. Se pueden separar antes de que lleguen.
+3. **Se lo conseguimos.** Si no está: «Encárguelo». Dice lo que necesita, y
+   le confirmamos en un tiempo fijo si se lo conseguimos, con su precio y
+   cuándo llega.
+
+Las tres tienen, además, su entrada debajo del radar, para quien solo quiere
+mirar: **Disponibles · En camino · Encargar**.
+
+**Un solo botón: «Separar».** Cada motor es único —no hay carrito ni
+cantidades—, así que cada uno tiene un botón, siempre el mismo. Separar es
+pagar una parte para que quede a su nombre y nadie más se lo lleve; el resto
+se paga al recibirlo (§5).
+
+**Cuatro pasos, y nada más:**
+
+1. Busque su motor.
+2. Escoja uno de los que hay o de los que vienen, o encárguelo.
+3. Sepárelo: queda a su nombre.
+4. Sígalo hasta su taller y pague el resto al recibirlo.
+
+Se dice **«separar»**, la palabra del dueño y la que se usa en Colombia: en
+la página reemplaza a «apartar», la del plan (`docs/plan.md` §1).
+
+---
+
+## 3 · Lo que dice la página.
+
+Lo que el dueño pidió que se diga, y cómo lo prueba la página, porque en
+Motorigen nada se dice sin enseñarlo:
+
+| Lo que se dice | Cómo lo prueba la página |
+|---|---|
+| **Lo traemos desde su origen.** Los Cummins, desde EE. UU., como dijo el dueño. | Cada motor dice su origen —el país y el estado— y, en su hoja de vida, el camión de donde salió, cuando se sabe. «El viaje» de la hoja de vida empieza allá, el día en que se compró, no el día en que se vende. Y los que vienen en camino enseñan ese viaje mientras pasa (§6). |
+| **Motores propios.** Comprados, traídos y probados por nosotros. | «De Motorigen» en cada uno, con la bodega donde está y el video de su prueba, con el serial en el cuadro. |
+| **Aliados certificados por Motorigen.** Negocios verificados que venden con nuestras mismas reglas. | «Aliado certificado» en cada motor suyo, con su negocio, su ciudad y su sello, que lleva a su página (§8). Solo donde los hay; donde no: «Todavía no hay un aliado en su zona». |
+| **Si no lo tenemos, se lo conseguimos.** | El encargo, con el tiempo para confirmarle escrito y cumplido (§7). |
+| **Sepárelo y pague el resto al recibirlo.** | La pantalla de la separación, con todo dicho antes de pagar (§5). |
+| **Para talleres y mecánicos, su precio.** | El registro y su panel (§4). |
+
+**Los titulares, propuestos**, cortos, con punto final y sin nada que la
+página no pueda enseñar:
+
+- El inicio: la frase, «Original desde su origen.» (pregunta 36), y debajo:
+  «Motores diésel usados, traídos desde su origen. Cada uno dice cómo está,
+  lo bueno y lo malo.»
+- Las tres respuestas: «Lo tenemos.» · «Viene en camino.» · «Se lo
+  conseguimos.»
+- El origen: «Lo traemos desde su origen.»
+- Propios y aliados: «Motores propios, probados en nuestra bodega.» y
+  «Aliados certificados por Motorigen, con nuestras mismas reglas.»
+- La compra: «Sepárelo y pague el resto al recibirlo.»
+- Los talleres: «Para talleres y mecánicos, su precio.»
+
+**El orden del inicio**, sin quitar nada de lo que se dibujó el 15 dic:
+
+1. **El radar**, como en la imagen 17 —la referencia con los modelos
+   dibujados, la ciudad y la consulta por serial—, con las tres entradas
+   debajo.
+2. **Desde su origen**: el viaje de un motor de verdad, de su origen a un
+   camión, como decía el plan (`docs/plan.md` §6), y los que vienen en
+   camino ahora.
+3. **Propios y aliados**: nuestra bodega, con su ciudad y sus fotos, y los
+   aliados certificados en el mapa, con «Hágase aliado».
+4. **Cómo se compra**: los cuatro pasos de §2, y lo que pasa si algo falla,
+   en pocas palabras.
+5. **Para talleres y mecánicos**: su precio, «Avísame cuando llegue» y su
+   enlace para sus clientes, con «Regístrese».
+6. **La empresa**: su razón social, su NIT, su registro en la Cámara de
+   Comercio (el RUES), la bodega que se puede visitar y «Pagos solo a
+   cuentas a nombre de la empresa» (`docs/cliente.md` §5).
+
+**Cada motor, en la vitrina**, dice en este orden: la foto con su luz, sus
+cuatro testigos, la marca y el modelo, su origen, dónde está o cuándo llega,
+de quién es («De Motorigen» o el aliado) y, a quien se registró, su precio.
+Y un botón: «Separar».
+
+---
+
+## 4 · El registro, los precios y el panel de cada quien.
+
+**El registro, por WhatsApp**, como decía el plan (`docs/plan.md` §2): el
+número, un código que llega por WhatsApp y una pregunta, «¿Usted…?», con
+cuatro respuestas (pregunta 6):
+
+| Elige | Qué se le pide | Qué recibe |
+|---|---|---|
+| **Tengo un taller** | Su nombre, su ciudad, su RUT o su registro en la Cámara de Comercio y una foto del taller (pregunta 7). | Cuando se verifica: su precio de taller, «Avísame cuando llegue», su enlace para sus clientes y la opción de ser aliado. |
+| **Soy mecánico** | Su nombre, su ciudad y su RUT; si no tiene, su cédula, una foto trabajando y una videollamada corta (pregunta 7). | Lo mismo que el taller. |
+| **Tengo camiones** | Su nombre, su ciudad y cuántos camiones tiene. | El precio general, separar y encargar, y sus motores en su panel. |
+| **Vendo motores o repuestos** | Su negocio, su NIT y su ciudad. | El camino para certificarse como aliado (§8). |
+
+**El precio** (pregunta 8). Sin registrarse se ve todo el motor —su luz, sus
+testigos, su hoja de vida y su origen—, sin el precio. Registrado, se ve el
+precio general; el taller y el mecánico verificados ven, además, el suyo,
+con su descuento y cuánto se ahorran. Cambia lo decidido el 4 dic («los
+precios solo los ven los talleres registrados»), porque un descuento es
+sobre un precio que ven los demás: por eso no se cambia solo, se pregunta.
+
+**El descuento** (pregunta 9): cada motor tiene dos precios, el general y el
+de taller, que pone el equipo al darlo de alta. Cada motor es único, y así
+cada uno lleva el que le corresponde.
+
+**El taller no pierde a su cliente** (pregunta 10). El camionero puede
+comprar directo, y la página le ofrece un taller aliado de su ciudad para
+instalarlo. Si llegó por el enlace de un taller, la venta es de ese taller:
+el cliente paga el precio general y el taller gana la diferencia con el
+suyo, sin manejar plata.
+
+**El panel de cada quien**, «Mi cuenta»:
+
+- **Mis motores**: los que separó y los que encargó, cada uno con su viaje
+  (§6), lo pagado y lo que falta.
+- **Mi precio**, del taller y del mecánico: su descuento, «Avísame cuando
+  llegue» y su enlace, con lo que ha ganado con él.
+- **Mis garantías**: las de sus motores instalados, con su fecha, y el
+  reclamo.
+- **Mi negocio**, del aliado: su inventario, sus ventas, lo que recibió y lo
+  que recibe al entregar, y su sello (§8).
+
+---
+
+## 5 · Separar y pagar, también desde otra ciudad.
+
+**La pantalla de la separación.** Al tocar «Separar», antes de pagar, una
+sola pantalla dice todo, como lo pide la ley (§9):
+
+- El motor: su foto, su luz, su serial y de quién es.
+- El precio, en pesos, con los impuestos y fijo desde ese momento
+  (pregunta 15).
+- El envío a su ciudad, aparte, con su valor y asegurado (pregunta 18), y a
+  dónde llega (pregunta 19).
+- **La separación**: lo que paga hoy (pregunta 11).
+- **El resto**: lo que paga al recibirlo (pregunta 12).
+- **La fecha**: hasta cuándo llega, a más tardar.
+- Qué pasa si se arrepiente, si no llega a tiempo o si llega distinto de lo
+  dicho, en tres líneas (preguntas 13 y 22).
+- Cómo pagar: PSE, tarjeta, Nequi o Bre-B en Colombia, y en dólares afuera,
+  **siempre a una cuenta a nombre de la empresa** (preguntas 16 y 17).
+
+**Separado a su nombre.** Al pagar, la hoja de vida dice «Separado», y le
+llega por WhatsApp la foto de su motor con una etiqueta con su nombre y su
+ciudad, como decía el plan (`docs/plan.md` §1), con lo pagado, lo que falta
+y la fecha. Es también el aviso de recibo que la ley pide a más tardar al
+día siguiente (§9).
+
+**El resto, al recibirlo** (pregunta 12). Es la idea del dueño para quien
+compra en otra ciudad, y sirve para todos: responde al miedo más grande del
+comprador, la estafa que pide un anticipo tras otro (`docs/cliente.md` §2).
+
+1. **Lo separa.** La separación cubre, por lo menos, el envío de ida y
+   vuelta.
+2. **Lo ve encender**, por videollamada, antes de que salga de la bodega, si
+   es de los que prenden, como decía el plan.
+3. **Sale para su ciudad**, asegurado y con su viaje a la vista (§6).
+4. **Al llegar**, antes de bajarlo del camión, compara el serial con la
+   placa y con su hoja de vida.
+5. **Paga el resto** desde el celular, a la cuenta de la empresa; con el
+   pago confirmado, se baja.
+6. **Si no paga**, el motor vuelve a la bodega, y de la separación se
+   descuenta el envío de ida y vuelta, que se le dijo antes de pagar
+   (pregunta 13).
+
+En su misma ciudad es igual: paga el resto cuando lo recoge o cuando se lo
+llevan.
+
+**Cuánto se queda separado** (pregunta 14). Un motor disponible se queda a
+su nombre un tiempo fijo, para verlo encender y despacharlo; si el cliente
+deja pasar ese tiempo, se libera y vuelve a la vitrina.
+
+---
+
+## 6 · Lo que viene en camino, y su seguimiento.
+
+**Lo que viene se ve** (pregunta 20), como lo disponible: con su luz
+apagada, su origen y la fecha en que llega, y se puede separar antes de que
+llegue. Es la mejor manera de contar que lo traemos desde su origen: se ve
+viniendo.
+
+**El viaje, en cinco estaciones** (pregunta 23), cada una con su fecha y con
+una foto cuando la hay:
+
+1. **Comprado**, en su origen: el país y el estado.
+2. **Embarcado**, en el puerto de salida.
+3. **En aduana**, en el puerto de llegada.
+4. **En bodega**: aquí se prueba y se prende su luz.
+5. **Entregado**, en su taller.
+
+Si va a otra ciudad, entre la cuarta y la quinta: «En camino a su ciudad».
+El viaje lo ve cualquiera en la hoja de vida, sin datos de nadie; quien lo
+separó lo sigue, además, en «Mis motores», y le llega un WhatsApp en cada
+estación.
+
+**La luz de lo que viene.** Apagada, «Por probar», hasta que se prueba,
+porque la luz sale de la prueba (`docs/estado.md`). Si en EE. UU. se prueba
+con las mismas reglas —un video con el serial en el cuadro—, la luz se
+puede prender desde allá y confirmarse al llegar (pregunta 21).
+
+**Si llega distinto de lo que se sabía** cuando se separó (pregunta 22), el
+cliente decide: se lo lleva con su luz nueva y su precio nuevo, o se le
+devuelve todo lo que pagó.
+
+**La fecha.** Lo que viene dice «Llega hacia el …»; al separarlo, «a más
+tardar el …», con margen, porque la ley dice que si se pasa de la fecha que
+se le dijo, el cliente puede cancelar y recibir todo lo que pagó, sin
+descuentos (§9).
+
+---
+
+## 7 · El encargo.
+
+**Cuando no está, se encarga**, con lo mismo con que se busca —la
+referencia, el serial de su motor o su camión (marca, modelo y año)— y tres
+preguntas: para qué lo quiere (instalar o repuestos), cómo lo necesita (que
+prenda, completo…) y para cuándo. Pedirlo no cuesta nada (pregunta 25).
+
+**Le confirmamos en un tiempo fijo** (pregunta 24), dicho y cumplido, por
+WhatsApp y en su panel:
+
+- **Sí se lo conseguimos**: los motores que se encontraron, cada uno con lo
+  que se sabe —fotos, el video si el vendedor lo tiene, de qué camión sale—,
+  su precio puesto en su ciudad y cuándo llega. Él escoge (pregunta 26).
+- **No lo conseguimos por ahora**, con «¿Le avisamos si aparece?».
+
+**Si acepta uno**, paga su separación (pregunta 11), se compra a su nombre y
+desde ahí es un motor que viene en camino, con su viaje desde la primera
+estación (§6).
+
+**Qué se encarga** (pregunta 27): motores desde EE. UU., como dijo el dueño;
+lo demás, después.
+
+---
+
+## 8 · Los aliados certificados.
+
+**Qué es.** Un negocio que Motorigen verificó y que trabaja con sus reglas.
+Un solo programa, «Aliado certificado», con lo que hace cada uno (pregunta
+5): **vende** motores o repuestos, **instala** y atiende la garantía en su
+ciudad —el taller aliado del plan (`docs/plan.md` §1)—, o las dos cosas.
+
+**Cómo se certifica**, como se propuso para los repuestos
+(`docs/repuestos.md` §1): su NIT, su registro en la Cámara de Comercio (el
+RUES), una visita a su local y su compromiso con las reglas. Recibe un sello
+para su puerta, con un QR que abre su página dentro de la de Motorigen, para
+que nadie se haga pasar por él. Solo opinan quienes le compraron, y pierde
+el sello si rompe las reglas.
+
+**Las reglas del que vende** (preguntas 1 a 4):
+
+- Lo suyo entra como lo nuestro: con su luz, sus cuatro testigos y su hoja
+  de vida, y dice de quién es.
+- La prueba se graba desde su panel, en un solo video con el serial en el
+  cuadro, y Motorigen la revisa antes de publicarla.
+- El cliente paga por la página, a una cuenta de Motorigen, y el aliado
+  recibe su dinero cuando el cliente recibe el motor, menos la comisión.
+- La garantía la responde él, con las mismas reglas; Motorigen tiene el pago
+  hasta la entrega y le quita el sello si no cumple.
+
+**Nada inventado.** «Aliados certificados» se dice solo donde los hay: la
+página arranca con los motores propios, y cada aliado entra el día en que se
+certifica.
+
+---
+
+## 9 · Lo que ya dice la ley, y lo que va al abogado y al contador.
+
+Leído el 16 dic 2026 en la Ley 1480 de 2011, el Estatuto del Consumidor, con
+los cambios de la Ley 2439 de 2024, en la página de la Secretaría del Senado
+(comprobado). Para lo que se vende por internet:
+
+- **Quién vende, a la vista**: la razón social, el NIT, la dirección de
+  notificaciones, el teléfono y el correo (art. 50, lit. a), y un enlace a la
+  Superintendencia de Industria y Comercio, la autoridad del consumidor
+  (art. 50, parágrafo).
+- **De cada producto, lo que es**, y entre eso su origen, el tiempo que vale
+  la oferta y si está disponible (art. 50, lit. b). En Motorigen, el origen
+  es el centro.
+- **El precio, en pesos y con todos los impuestos**, y lo que se cobra
+  aparte, como el transporte, dicho con su motivo y su valor; el cliente solo
+  está obligado a pagar el precio anunciado (art. 26).
+- **Antes de pagar, un resumen**: el producto, su precio, el envío y el
+  total, que el cliente puede corregir o cancelar; y, **a más tardar al día
+  siguiente, el aviso de recibo**, con la fecha de entrega, el precio exacto,
+  el envío y cómo se pagó (art. 50, lit. c y d).
+- **La fecha de entrega** es la que el cliente aceptó antes de pagar; si no
+  se dijo ninguna, treinta días. Si se pasa, o el producto no está, el
+  cliente puede cancelar y recibir todo lo que pagó, sin descuentos, en
+  quince días (art. 50, lit. h). Por eso lo que viene en camino y lo
+  encargado dicen su fecha con margen.
+- **Las quejas**, por un canal de la misma página, con su número de
+  radicado, su fecha y su hora, y su seguimiento (art. 50, lit. g).
+- **El retracto**: en las ventas a distancia, el consumidor puede devolver
+  el producto en los cinco días hábiles siguientes a la entrega; el
+  transporte de la devolución lo paga él, y el dinero vuelve en quince días
+  (art. 47).
+- **La reversión del pago**: quien pagó con tarjeta o por PSE puede pedirla
+  si hubo fraude, si no recibió el producto o si no es el que pidió o es
+  defectuoso (art. 51).
+- **Quién es consumidor**: quien compra como destinatario final, y una
+  empresa solo cuando la compra no está ligada a su actividad (art. 5, num.
+  3). Un taller que compra para instalar en el camión de un cliente puede no
+  serlo; con el camionero, que trabaja con su camión, tampoco es seguro.
+- **El portal de contacto**: la plataforma donde otros venden (art. 5, num.
+  18, y art. 53; `docs/repuestos.md` §2), que es lo que serían los aliados.
+
+**Al abogado:** la separación y su devolución, para quien es consumidor y
+para quien no; el resto pagado al recibir; el precio fijo de lo que viene y
+de lo encargado; el encargo, que es comprar a nombre de un cliente; y vender
+lo de los aliados. **Al contador:** qué empresa vende y factura en cada país,
+y recibir el dinero de lo que vende un aliado para entregárselo. Entran en
+`docs/plan.md` §11.
+
+---
+
+## 10 · Lo que esto le pide al CRM y a la app.
+
+Para que la página tenga todo el día en que se haga, el CRM
+(`docs/plan.md` §7) necesita, además de lo que ya tenía:
+
+- **Cada motor con dos precios**, el general y el de taller, y su estado:
+  disponible, en camino, separado, vendido o instalado.
+- **Los encargos, con su reloj**: el tiempo que queda para contestar cada
+  uno, que se ve en rojo cuando se acaba, y lo que se le ofreció.
+- **El viaje de cada motor**, estación por estación, con su fecha y su foto.
+- **Las separaciones**: el precio fijo, lo pagado, lo que falta, la fecha
+  prometida y cuándo se libera.
+- **La verificación** de los talleres y los mecánicos, que les abre su
+  precio, y los enlaces de los talleres, con lo que gana cada uno.
+- **Los aliados**: su certificación, su inventario, sus pruebas por revisar
+  y lo que se les debe.
+- **Las quejas**, con su número de radicado.
+
+Y la app (`docs/plan.md` §8), en el modo bodega: marcar cada estación del
+viaje con su foto y grabar la prueba, también la del aliado.
+
+---
+
+## 11 · Las preguntas.
+
+Para hacer la página de una sola vez. **La (a) es siempre la recomendada**:
+basta con «todas la (a), menos…» y las que cambian.
+
+### Los aliados.
+
+1. **¿Qué venden los aliados en la página?**
+   (a) Lo suyo —motores y repuestos— con nuestras reglas: la misma luz, la
+   prueba con el serial en el cuadro y su hoja de vida, y cada motor dice de
+   quién es. (b) Solo repuestos; los motores, solo nosotros (lo recomendado
+   el 12 dic, `docs/repuestos.md` §3). (c) Lo nuestro, en su ciudad, como
+   punto de entrega. La (a) y la (c) se pueden juntar.
+2. **¿Quién prueba los motores de un aliado?**
+   (a) El aliado, desde su panel: un solo video con el serial en el cuadro,
+   que Motorigen revisa antes de publicarlo. (b) Un técnico de Motorigen va
+   y lo prueba. (c) El aliado sube su video, sin revisión.
+3. **¿Cómo se le paga al aliado, y qué gana Motorigen?**
+   (a) El cliente paga por la página, a una cuenta de Motorigen; el aliado
+   recibe su dinero cuando el cliente recibe el motor, menos una comisión
+   que pone el dueño. (b) El cliente le paga directo al aliado, y Motorigen
+   le cobra una cuota al mes. (c) Gratis al principio, para armar la red.
+4. **¿Quién responde la garantía de lo que vende un aliado?**
+   (a) Él, con las mismas reglas; Motorigen tiene el pago hasta la entrega y
+   le quita el sello si no cumple. (b) Motorigen, siempre, y después le
+   cobra al aliado.
+5. **¿El aliado que vende y el taller aliado que instala son lo mismo?**
+   (a) Un solo programa, «Aliado certificado», con lo que hace cada uno
+   —vende, instala o las dos— y un solo sello. (b) Dos programas, con dos
+   sellos.
+
+### El registro y los precios.
+
+6. **¿Qué se elige al registrarse?**
+   (a) Cuatro: Tengo un taller · Soy mecánico · Tengo camiones · Vendo
+   motores o repuestos. (b) Cinco: lo mismo, con las empresas de flota
+   aparte. (c) Otros.
+7. **¿Cómo se verifica a un taller y a un mecánico para darles su precio?**
+   (a) El taller, con su RUT o su registro en la Cámara de Comercio y una
+   foto del taller; el mecánico sin RUT, con su cédula, una foto trabajando
+   y una videollamada corta. (b) Solo con RUT: quien no lo tiene entra como
+   «Tengo camiones». (c) Con la recomendación de un taller ya verificado.
+8. **¿Quién ve el precio?** El 4 dic: solo los talleres registrados. El 16
+   habló de descuentos, y un descuento es sobre un precio que ven los demás.
+   (a) Todo el que se registra ve el precio general; el taller y el mecánico
+   verificados ven además el suyo, con su descuento; sin registrarse, el
+   motor sin precio. (b) Como el 4 dic: solo talleres y mecánicos
+   verificados; los demás lo piden por WhatsApp. (c) Todos, sin registrarse.
+9. **¿Cómo es el descuento?**
+   (a) Cada motor con dos precios, el general y el de taller, que pone el
+   equipo al darlo de alta. (b) El mismo porcentaje en todos. (c) Por
+   niveles: más descuento a quien más compra.
+10. **¿El camionero puede comprar directo?**
+    (a) Sí, y la página le ofrece un taller aliado para instalarlo; si llegó
+    por el enlace de un taller, la venta es de ese taller, que gana la
+    diferencia entre el precio general y el suyo. (b) No: siempre por medio
+    de un taller. (c) Sí, sin talleres de por medio.
+
+### Separar y pagar.
+
+11. **¿Cuánto se paga para separar?**
+    (a) Un porcentaje para lo disponible y lo que viene, y uno más alto para
+    un encargo, porque ahí se compra para él; nunca menos que el envío de
+    ida y vuelta. Los dos números los pone el dueño. (b) Un solo porcentaje
+    para todo. (c) Un monto fijo por motor, que pone el equipo.
+12. **¿Cuándo se paga el resto?**
+    (a) Al recibirlo, como dijo el dueño: lo ve encender por videollamada
+    antes de que salga; al llegar, compara el serial y paga el resto desde
+    el celular, antes de bajarlo. (b) Antes de despacharlo, después de verlo
+    encender, como decía el plan: sale pagado. (c) Que el cliente escoja.
+13. **¿Y si no paga el resto, o se arrepiente sin que hayamos fallado?**
+    (a) El motor vuelve, y se le devuelve la separación menos el envío de
+    ida y vuelta, que se le dijo antes de pagar; lo ajusta el abogado. (b)
+    Pierde la separación. (c) Se le devuelve todo.
+14. **¿Cuánto se queda separado un motor disponible?**
+    (a) Una semana, para verlo encender y despacharlo. (b) Dos semanas. (c)
+    Lo que diga el equipo en cada caso.
+15. **¿El precio queda fijo el día en que se separa?** Importa en lo que
+    viene en camino y en lo encargado, que se compra en dólares.
+    (a) Sí, en pesos: la ley dice que se paga el precio anunciado, y el
+    riesgo del dólar va dentro del precio. (b) Se fija al llegar, con el
+    dólar de ese día, si el abogado lo permite.
+16. **¿Cómo se paga?**
+    (a) Por una pasarela de pagos (el servicio que cobra en línea) con PSE,
+    tarjeta, Nequi y Bre-B, y también por transferencia; siempre a cuentas a
+    nombre de la empresa. (b) Solo por transferencia, con el comprobante
+    subido en la página. (c) Solo por la pasarela.
+17. **¿Qué empresa vende y factura en cada país?**
+    (a) La de Colombia, en Colombia y en pesos; la de EE. UU., en EE. UU. y
+    afuera, en dólares; lo confirma el contador. (b) Todo por la de EE. UU.
+    (c) Otra forma.
+
+### El envío a otra ciudad.
+
+18. **¿Cómo se sabe cuánto cuesta el envío?**
+    (a) Una tabla por ciudad, con el seguro por el valor del motor incluido,
+    que se ve antes de separar. (b) Se cotiza en cada caso, por WhatsApp.
+    (c) Incluido en el precio, a algunas ciudades.
+19. **¿A dónde llega?**
+    (a) A donde diga el cliente, normalmente su taller; si no tiene, al
+    taller aliado más cercano. (b) A la oficina de la transportadora en su
+    ciudad. (c) Solo a un taller aliado.
+
+### Lo que viene en camino.
+
+20. **¿Quién ve los motores que vienen?**
+    (a) Todos, como lo disponible: con su luz apagada, su origen y la fecha
+    en que llegan; el registrado ve su precio y lo separa. (b) Solo los
+    registrados. (c) Nadie: se ven cuando llegan.
+21. **¿Se prueban en EE. UU. antes de embarcarlos?**
+    (a) Sí, con nuestras reglas, si allá hay quién lo haga: la luz se prende
+    allá y se confirma al llegar. (b) No: se prueban al llegar, y mientras
+    vienen la luz está apagada. (c) A veces: la luz se prende solo aquí, y
+    lo de allá se dice como un dato.
+22. **¿Y si llega peor de lo que se sabía cuando se separó o se encargó?**
+    (a) El cliente decide: se lo lleva con su luz nueva y su precio nuevo, o
+    se le devuelve todo. (b) Se le devuelve todo, sin escoger.
+23. **¿Qué pasos del viaje se cuentan?**
+    (a) Cinco, cada uno con su fecha y una foto cuando la hay: Comprado ·
+    Embarcado · En aduana · En bodega · Entregado. (b) Solo «En camino» y la
+    fecha en que llega. (c) Más detalle: la naviera y el contenedor.
+
+### El encargo.
+
+24. **¿En cuánto tiempo se le confirma si se le consigue?**
+    (a) 48 horas hábiles. (b) 24. (c) 72. La que se pueda cumplir siempre.
+25. **¿Encargar cuesta algo?**
+    (a) Nada hasta que se le confirma: la separación se paga solo si acepta
+    el motor que se le consiguió. (b) Un valor por buscar, que se descuenta
+    del precio.
+26. **¿Quién escoge el motor?**
+    (a) El cliente, entre los que se consiguieron, con lo que se sabe de
+    cada uno y su precio puesto en su ciudad. (b) Motorigen, el mejor dentro
+    de lo que pidió.
+27. **¿Qué se puede encargar?**
+    (a) Motores desde EE. UU., como dijo el dueño; lo demás, después. (b)
+    Motores y lo demás desde el principio. (c) También desde Europa y China.
+
+### Lo que estaba pendiente y toca la página.
+
+28. **¿Solo diésel?** (a) Sí, como hoy. (b) También gasolina.
+29. **¿Se pide el VIN del camión de donde sale cada motor?** (a) Sí, cuando
+    se sabe: va en su hoja de vida. (b) No.
+30. **¿Cómo se consulta un serial?** (a) Una sola casilla: el serial, el VIN
+    o la foto de la placa, y la página reconoce la marca. (b) Primero la
+    marca. (c) Solo el serial.
+31. **¿Siguen los remanufacturados?** (a) No: todos son usados, como dijo
+    el 11 dic. (b) Sí, también.
+32. **¿Se recibe el motor viejo como parte de pago?** (a) No en la página;
+    si lo hacen, con el asesor. (b) Sí: se ofrece al separar y el equipo
+    dice cuánto vale.
+33. **¿Con qué países arranca la página?** (a) Colombia, con el pago y el
+    envío en la página; en los demás se ven los motores y se separa con un
+    asesor por WhatsApp, en dólares. (b) Colombia y EE. UU. (c) Todos los
+    de la lista.
+34. **¿En qué idioma?** (a) Español; el inglés cuando lleguen clientes de
+    EE. UU. que no lo hablen. (b) Español e inglés desde el principio.
+35. **¿Las cajas, los diferenciales y las partes van por el mismo camino?**
+    (a) Sí: la misma luz, separar y encargar. (b) Primero los motores; lo
+    demás, después.
+36. **¿«Original desde su origen.» se queda como la frase de la marca?**
+    (a) Sí. (b) Otra.
+
+### Lo que solo sabe el dueño.
+
+Sin opciones, con lo que sea verdad hoy: nada de esto se inventa.
+
+- Desde qué año traen motores.
+- De dónde salen en EE. UU.: subastas, flotas que cambian sus camiones,
+  desarmaderos o proveedores de usados (sin nombres).
+- Si tienen bodega o gente en EE. UU., y en qué estado.
+- Qué traen de Europa y de China: motores o solo partes, y de qué marcas.
+- En qué ciudad está la bodega de Colombia, y si se puede visitar.
+- Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
+- Con qué transportadora envían a otras ciudades, y cuánto tarda.
+- Cuánto piden hoy para separar un motor.
+- Si ya tienen pasarela de pagos y cuentas a nombre de la empresa (solo sí
+  o no: los números de las cuentas no van aquí).
+- La lista de marcas y modelos que manejan, para el radar.
+- A qué países envían hoy.
+- Si ya hay negocios que serían los primeros aliados: cuántos y en qué
+  ciudades.
+
+---
+
+## Fuentes.
+
+- [Ley 1480 de 2011, el Estatuto del Consumidor](http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html),
+  arts. 5 y 26, y [su segunda parte](http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011_pr001.html),
+  arts. 47, 50, 51 y 53, con los cambios de la Ley 2439 de 2024, en la
+  Secretaría del Senado (comprobado el 16 dic 2026).

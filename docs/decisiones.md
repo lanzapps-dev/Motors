@@ -16,6 +16,16 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
+- **La estrategia de la página, con todas las preguntas** (16 dic, abajo).
+  Pidió definirla entera antes de construir —lo que dice la página del
+  origen, los motores propios y los aliados certificados, el registro con su
+  tipo de usuario, los descuentos de los talleres, separar y pagar al
+  recibir, el seguimiento de lo que viene y el encargo— y que se le hagan
+  todas las preguntas de una vez. La propuesta y sus 36 preguntas, con los
+  datos que solo él tiene, están en `docs/estrategia.md` (§11), y recogen
+  también las de abajo que tocan la página: la lista de marcas, la consulta,
+  solo diésel, el VIN, los remanufacturados, la frase y lo que falta del
+  negocio. Con sus respuestas, la página se construye una vez.
 - **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
   Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
   todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
@@ -26,8 +36,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   pida.
 - **El logo: elegido el 16 dic, la A, la placa de origen** («si creo que la
   A es la mejor», abajo), entre los tres conceptos de las imágenes 19 a 24
-  de `marca/propuesta/usos/` (`docs/logo.md`). Lo que queda: el color, que
-  espera su sí a la luz de cada motor (abajo), y los archivos finales en
+  de `marca/propuesta/usos/` (`docs/logo.md`). El color quedó el mismo día,
+  con la luz de cada motor (abajo). Lo que queda: los archivos finales en
   `marca/logo/`, después del abogado de marcas (`docs/logo.md`, «Lo que
   sigue»).
 - **Solo diésel, o también gasolina** (15 dic, abajo). Preguntó si con el
@@ -38,18 +48,20 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   (`docs/buscador-de-seriales.md` §7). Se le pregunta si seguimos solo con
   diésel, la recomendada, o si se abre también la gasolina; y si se pide el
   VIN del vehículo de donde sale cada motor, para su hoja de vida.
-- **El estado de cada motor, como en las subastas de EE. UU.** El 12 dic dijo
-  «No» a la primera línea de color como se enseñó (`docs/linea.md`) y pidió
-  que el estado del motor se identifique fácil, como en las subastas (abajo).
-  La propuesta nueva, en texto (`docs/estado.md`): una luz por motor —verde,
-  amarilla, roja, o apagada mientras se prueba— con cuatro testigos debajo,
-  como los del tablero del camión. El 15 dic pidió verla y se dibujó en seis
-  pantallas, del 11 al 16 en `marca/propuesta/usos/` (`docs/estado.md` §5).
-  Espera su sí; con él siguen el manual y los archivos finales del logo.
+- **El estado de cada motor: aprobado el 16 dic** («siii me gusta», abajo).
+  El 12 dic dijo «No» a la primera línea de color como se enseñó
+  (`docs/linea.md`) y pidió que el estado del motor se identifique fácil,
+  como en las subastas de EE. UU. (abajo). Lo aprobado (`docs/estado.md`):
+  una luz por motor —verde, amarilla, roja, o apagada mientras se prueba—
+  con cuatro testigos debajo, como los del tablero del camión, y los colores
+  con que se dibujó, del 11 al 16 en `marca/propuesta/usos/` (§5). Lo que
+  queda: fijarlo en el manual de marca, la etapa que sigue.
 - **Los repuestos por motor y quién los tiene cerca**, idea suya del 12 dic
   (abajo): buscar la pieza según el motor y ver quién la tiene disponible en
-  su zona, con vendedores certificados. La propuesta y la pregunta de quién
-  vende en la página: `docs/repuestos.md`.
+  su zona, con vendedores certificados. La propuesta: `docs/repuestos.md`.
+  El 16 dic dijo que hay motores propios «pero tambien aliados distribuidores
+  certificados por motorigen», y la pregunta de quién vende pasó a
+  `docs/estrategia.md` (pregunta 1).
 - **La frase de la marca, «Original desde su origen.»** (`docs/nombre.md`,
   «El elegido»). La toca también lo de los remanufacturados (abajo).
 - **El nombre: elegido el 11 dic, Motorigen** (abajo), después de seis
@@ -868,3 +880,75 @@ se quedan en las imágenes 20 a 24 como lo que se pensó.
 
 Afecta a: `docs/logo.md`, `docs/plan.md` §10, `docs/buscador-de-seriales.md`,
 `marca/LEEME.md`, `CLAUDE.md` y `README.md`.
+
+---
+
+## 16 dic 2026 · La luz, aprobada, y la estrategia de la página
+
+**Lo que dijo**, cuando se le preguntó por la luz de cada motor y su color
+(del 11 al 16 en `marca/propuesta/usos/`), que esperaban su sí:
+
+> «siii me gusta solo mejora la comunicacion en la pagina para que se ahbale
+> sobre de que lo llevamos del origen tambien que tenemos motores propios
+> pero tambien aliados distribuidores certificados por motorigen, ademas un
+> panel donde se registran los de los talleres o mecanicos que tienen
+> descuentos, un lugar donde se pueden registrar seleccionan que tipos de
+> usuarios son, tambien donde pueden pedir motores por encargo desde eeuu, y
+> donde van a poder ver el seguimiento de los motores que vienen, deben
+> separarlos, asi que debemos poner un panel de pago para separacion,
+> ademas como haremos para los que quieren un motor pero no esta en su
+> ciudad, ejemplo deben de separarlo para enviarlo y al llegar deben
+> completar el pago, pri mero definamos toda la estrategia para que cuando,
+> ya crees la pagina este todo, debe ser muy simple la seleccion y escoger
+> los motores disponibles o encargar lo que necesitan y tenemos un tiempo
+> para confirmarle si se lo podemos conseguir, hazme todas las preguntas
+> necesarias para poder hacerlo de una sola vez»
+
+**Lo que decidió:** **la luz de cada motor, aprobada** («siii me gusta»): la
+luz —verde, amarilla, roja, o apagada mientras se prueba— con sus cuatro
+testigos, como se dibujó (`docs/estado.md` §5), y con ella el color: el
+verde, el amarillo y el rojo, solo en la luz; la marca, en grafito, aluminio
+y azul petróleo. Se fija en el manual de marca, la etapa que sigue, y al
+logo ya solo le faltan el abogado de marcas y sus archivos finales.
+
+**Lo que se entendió de lo demás:**
+
+- Que la página cuente tres cosas: que cada motor lo traemos desde su
+  origen, que tenemos motores propios y que también hay aliados
+  distribuidores certificados por Motorigen.
+- Lo que tiene que poder hacerse en ella: registrarse eligiendo qué tipo de
+  usuario se es; un panel para los talleres y los mecánicos, con sus
+  descuentos; separar los motores, con su pantalla de pago; ver el
+  seguimiento de los que vienen; encargar desde EE. UU., con un tiempo para
+  confirmar si se consigue; y, para quien está en otra ciudad, separarlo,
+  enviarlo y pagar el resto al llegar.
+- Que escoger lo disponible o encargar lo que se necesita sea muy simple.
+- Que se defina toda la estrategia antes de construir, y que se le hagan
+  todas las preguntas de una vez.
+- Tres cosas tocan lo que ya estaba, y por eso se le preguntan en vez de
+  cambiarlas solas: los aliados con motores cambian la pregunta de quién
+  vende de `docs/repuestos.md` §3 (pregunta 1); los descuentos piden un
+  precio que vean los demás, y el 4 dic decidió que los precios solo los ven
+  los talleres registrados (pregunta 8); y pagar el resto al llegar cambia
+  el saldo «después de verlo probado» del plan (pregunta 12).
+
+**Lo que se hizo:** `docs/estrategia.md`, en texto y sin dibujar nada: una
+búsqueda con tres respuestas —lo tenemos, viene en camino y se lo
+conseguimos— y un solo botón, «Separar»; lo que dice la página y cómo lo
+prueba, con los titulares propuestos; el registro, los precios y el panel
+de cada quien; separar y pagar el resto al recibirlo, también desde otra
+ciudad; el viaje en cinco estaciones; el encargo; los aliados certificados;
+lo que ya dice la ley del consumidor, leído ese día en la página de la
+Secretaría del Senado; y lo que le pide al CRM y a la app.
+
+**Lo que se le pregunta:** las 36 preguntas de `docs/estrategia.md` §11, con
+la recomendada primero (basta «todas la (a), menos…»), y doce datos que solo
+él tiene: desde cuándo traen motores, de dónde salen, la bodega de EE. UU. y
+la de Colombia, el puerto y lo que tarda el viaje, la transportadora, cuánto
+piden hoy para separar, la pasarela de pagos, las marcas y los modelos, los
+países y los primeros aliados. Recogen también las que esperaban arriba y
+tocan la página. Con sus respuestas, la página se construye una vez.
+
+Afecta a: `docs/estrategia.md` (nuevo), `docs/estado.md`, `docs/plan.md`
+(§1, §2, §6, §7, §10, §11 y §12), `docs/repuestos.md`, `docs/logo.md`,
+`docs/linea.md`, `marca/LEEME.md`, `CLAUDE.md` y `README.md`.
