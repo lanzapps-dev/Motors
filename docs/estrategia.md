@@ -623,6 +623,7 @@ desde el 16 dic, para seleccionar donde se pueda.
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
   **Por Buenaventura; tarda de 2 a 6 semanas (16 dic).**
 - Con qué transportadora envían a otras ciudades, y cuánto tarda.
+  **Ya tienen; de 1 a 3 días (16 dic).**
 - ~~Cuánto piden hoy para separar un motor.~~ Ya no hace falta: el 16 dic
   decidió el 15 %, y el 30 % en un encargo (pregunta 11).
 - El porcentaje de descuento de mecánicos y talleres: el 5 %, en todos los

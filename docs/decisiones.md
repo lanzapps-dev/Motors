@@ -1384,3 +1384,5 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   Tarda entre 2 y 6 semanas desde que se compra hasta la bodega de
   Medellín (6b: «entre 2 a 6 semanas, depende del despacho y la
   nacionalizacion»).
+- **Envío a otras ciudades:** ya tienen transportadora, y tarda de 1 a 3
+  días a la mayoría de ciudades.
