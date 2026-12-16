@@ -84,7 +84,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    pensadas y eligió entre las tres —A, la placa de origen; B, el bloque;
    C, la marca de embarque—, del 19 al 24 en `marca/propuesta/usos/`
    (`docs/logo.md`, «Los tres conceptos»).
-4. El manual de marca.
+4. El manual de marca — **en propuesta desde el 16 dic** (`docs/manual.md`): en
+   dos partes, la marca y el día a día —las fotos y el video de cada motor, la
+   voz y las plantillas de WhatsApp y Marketplace—. Se hace con su sí, una vez.
 5. La página web — **su estrategia, decidida el 16 dic** (`docs/estrategia.md`):
    lo nuestro primero y, si no lo tenemos, los aliados certificados y el
    encargo; hasta tres precios por motor; separar, pagar el resto al recibirlo y
@@ -194,6 +196,8 @@ etapa de la página web.
   pagar al recibir; el viaje de lo que viene; lo que dice la ley del consumidor;
   lo que le pide al CRM; y las preguntas y las dudas al dueño (§11 y §12),
   contestadas menos la 41.
+- `docs/manual.md` — la etapa 4: la propuesta del manual de marca (16 dic), en
+  dos partes —la marca y el día a día—, y lo que se le pregunta.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).

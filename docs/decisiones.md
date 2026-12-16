@@ -16,6 +16,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
+- **El manual de marca, en propuesta** (16 dic): `docs/manual.md`, en dos partes
+  —la marca y el día a día— y de usted. Espera su sí; se le pregunta en el chat.
 - **La estrategia de la página: decidida el 16 dic** (abajo), menos la
   pregunta 41, y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
   pidió definirla entera antes de construir —lo que dice la página del
