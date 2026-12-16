@@ -1544,4 +1544,7 @@ recomendada, y el manual de marca. Se le recomendó la estrategia primero —el
 manual dibuja lo que ella define: los tres precios, los grupos de los aliados,
 «Pago por revisar», el recibo— y se escribió el mismo día: §2 a §10 de
 `docs/estrategia.md`, con el plan, `CLAUDE.md`, el README y los demás documentos
-al día. Después, el manual de marca.
+al día. Después, el manual de marca. Se le envió la estrategia en un archivo y
+se le preguntó cómo seguir: escogió «El manual de marca» (la recomendada), y no
+«Antes leo la estrategia». Como es trabajo creativo, primero se le propone en
+texto lo que llevará y, cuando lo apruebe, se hace una vez.
