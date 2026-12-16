@@ -1170,3 +1170,15 @@ preguntas. Lo que escogió, con las palabras de la opción:
     impuesto de renta. Se le explicó que esa comisión, como servicio, lleva IVA
     aparte de la renta, aunque la pague el importador, y se le volvió a
     preguntar si va encima o adentro.
+
+    Volvió a preguntar: «no pero el aliado paga el 19% de la venta total del
+    motor y aparte me paga a mi la comision por el servicio que le presto, yo
+    por que tengo que pagar iva?». Se le explicó con un motor de 100 antes de
+    IVA: el aliado le cobra 19 de IVA al cliente; Motorigen le cobra 15 de
+    comisión y 2,85 de IVA; el aliado le entrega a la DIAN 16,15, porque
+    descuenta el IVA de la comisión (art. 485 del Estatuto Tributario), y
+    Motorigen, los 2,85. La DIAN recibe 19, como sin comisión: cobrado encima,
+    no le cuesta a Motorigen, y el aliado que importa siempre puede descontarlo,
+    porque quien importa no puede ser «no responsable» de IVA (art. 437,
+    parágrafo 3). Se le preguntó otra vez, con la opción de que primero lo
+    confirme su contador.
