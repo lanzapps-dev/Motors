@@ -846,6 +846,7 @@ que no sea así se cambia.
     dueño: los vendedores venden al precio de la página. (b) El dueño, y los
     vendedores pueden bajar hasta un tope que él fija. (c) El dueño y un
     encargado.
+    **Escogió la (b), el 16 dic.**
 65. **¿El CRM hace las facturas de la importadora?** (a) No: la importadora
     sigue con su programa de facturación, y el CRM guarda la factura de cada
     venta. (b) Sí, conectado a su programa.

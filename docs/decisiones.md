@@ -1524,3 +1524,6 @@ Las 29 dudas:
 - **63. Quien separa por transferencia:** «Al subir el comprobante», la
   recomendada: el motor queda «Pago por revisar» y el equipo lo confirma en
   horas hábiles; si el pago no llega, se libera.
+- **64. Quién pone y quién baja los precios de lo nuestro:** «Tú, y los
+  vendedores con tope» (la recomendada era solo él): él pone los precios, y
+  los vendedores pueden bajar hasta un tope que él fija en el CRM.
