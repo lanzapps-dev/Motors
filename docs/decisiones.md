@@ -1273,3 +1273,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     compara el serial y paga el resto antes de bajarlo. La tabla dice el
     precio a cada ciudad. Sin taller aliado: los talleres no se recomiendan
     (pregunta 5).
+20. **¿Quién ve los motores que vienen?** «Todos, como lo disponible», la
+    recomendada: con su luz apagada («Por probar»), su origen, la fecha en
+    que llega y su precio; se separan con el 15 %, y se pueden vender antes
+    de que lleguen.

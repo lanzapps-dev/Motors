@@ -532,6 +532,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) Todos, como lo disponible: con su luz apagada, su origen y la fecha
     en que llegan; el registrado ve su precio y lo separa. (b) Solo los
     registrados. (c) Nadie: se ven cuando llegan.
+    **Escogió la (a) el 16 dic, con el precio a la vista de todos (pregunta 8).**
 21. **¿Se prueban en EE. UU. antes de embarcarlos?**
     (a) Sí, con nuestras reglas, si allá hay quién lo haga: la luz se prende
     allá y se confirma al llegar. (b) No: se prueban al llegar, y mientras
