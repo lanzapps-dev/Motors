@@ -759,6 +759,7 @@ que no sea así se cambia.
     valora con fotos antes; lo recoge el camión que lleva el nuevo, y su valor,
     menos ese viaje, se descuenta del resto. (b) El cliente lo lleva a la
     bodega, y ahí se valora.
+    **Escogió la (a), el 16 dic.**
 47. **¿Cómo les llegan hoy los clientes?** Es un dato, y puede ser más de uno:
     el voz a voz del gremio, WhatsApp, Facebook y Marketplace, Instagram o
     TikTok, Google u otro.

@@ -1474,3 +1474,6 @@ Las 29 dudas:
 - **45. Si se arrepiente de un encargo ya comprado:** «Lo pierde, avisado
   antes», la recomendada: el 30 % cubre la compra y el viaje; se le dice
   antes de pagar, y lo revisa el abogado.
+- **46. El motor viejo como parte de pago:** «Lo recoge el camión», la
+  recomendada: el vendedor lo valora con fotos antes, lo recoge el camión que
+  lleva el nuevo, y su valor, menos ese viaje, se descuenta del resto.
