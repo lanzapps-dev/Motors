@@ -1305,3 +1305,9 @@ preguntas. Lo que escogió, con las palabras de la opción:
     encargado, con lo que tarda. Precisa lo que se entendió en la 11 («al
     precio corriente»). Se separa con el 30 % (11d). Se le preguntó si el
     5 % de mecánicos y talleres se suma (25b).
+
+    **25b. Si lo encarga un mecánico o un taller:** «No: el 20 % es para
+    todos» (la recomendada era sumarle su 5 %): el encargo ya es más
+    barato, y no se suma nada; tampoco hay 5 % de comisión por un encargo.
+    Precisa lo de la 9 y la 11: el 5 % vale en todos los motores, menos en
+    los encargos.

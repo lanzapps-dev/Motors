@@ -559,6 +559,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     el motor que se le consiguió. (b) Un valor por buscar, que se descuenta
     del precio.
     **Contestó con sus palabras el 16 dic: el encargo cuesta un 20 % menos.**
+    **25b: en un encargo no se suma el 5 %: el 20 % es para todos.**
 26. **¿Quién escoge el motor?**
     (a) El cliente, entre los que se consiguieron, con lo que se sabe de
     cada uno y su precio puesto en su ciudad. (b) Motorigen, el mejor dentro
@@ -607,8 +608,8 @@ Sin opciones, con lo que sea verdad hoy: nada de esto se inventa.
 - ~~Cuánto piden hoy para separar un motor.~~ Ya no hace falta: el 16 dic
   decidió el 15 %, y el 30 % en un encargo (pregunta 11).
 - El porcentaje de descuento de mecánicos y talleres: el 5 %, en todos los
-  motores (contestado el 16 dic, preguntas 9 y 11). Falta el del envío
-  (pregunta 8).
+  motores menos en los encargos (contestado el 16 dic, preguntas 9, 11 y
+  25). Falta el del envío (pregunta 8).
 - La comisión de los aliados: el 15 % del precio que pone el aliado, y es
   lo que paga el cliente al separar (contestado el 16 dic, pregunta 11).
 - Si ya tienen pasarela de pagos y cuentas a nombre de la empresa (solo sí

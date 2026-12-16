@@ -136,10 +136,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 - **El precio, a la vista de todos, y debajo el de mecánicos y talleres**
   (16 dic: «el precio lo ven todos, pero tambien abajo sale el precio con
   descuento para los mecanicos, como hacen los almacenes»). Lo paga quien se
-  inscribió como mecánico o taller: el 5 % menos, en todos los motores. En
-  los de un aliado, el precio lo pone él y Motorigen cobra el 15 %, que el
-  cliente paga al separar (`docs/estrategia.md`, preguntas 9 y 11). ~~Solo
-  para los talleres registrados (4 dic).~~
+  inscribió como mecánico o taller: el 5 % menos, en todos los motores
+  menos en los encargos, que ya cuestan un 20 % menos para todos. En los de
+  un aliado, el precio lo pone él y Motorigen cobra el 15 %, que el cliente
+  paga al separar (`docs/estrategia.md`, preguntas 9, 11 y 25). ~~Solo para
+  los talleres registrados (4 dic).~~
 - **Las marcas ajenas solo describen.** No son distribuidores autorizados de
   ninguna marca (4 dic: «No»): Cummins, Isuzu y las demás se nombran para
   decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el
