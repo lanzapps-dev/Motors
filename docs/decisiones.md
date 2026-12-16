@@ -1208,3 +1208,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
     encargo», la recomendada: lo disponible y lo que viene en camino se
     separa con el 15 %, como en los aliados, y un encargo con el 30 %,
     porque ahí se compra el motor para él.
+12. **¿Cuándo se paga el resto?** «Al recibirlo», la recomendada, como
+    había dicho: antes de que salga, el cliente lo ve por videollamada
+    (encendido, si prende); al llegar, compara el serial y paga el resto
+    antes de bajarlo, a quien lo vende. Si va a la bodega del aliado, paga
+    allá al verlo.

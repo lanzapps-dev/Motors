@@ -485,6 +485,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     antes de que salga; al llegar, compara el serial y paga el resto desde
     el celular, antes de bajarlo. (b) Antes de despacharlo, después de verlo
     encender, como decía el plan: sale pagado. (c) Que el cliente escoja.
+    **Escogió la (a) el 16 dic; en la bodega del aliado, paga allá al verlo.**
 13. **¿Y si no paga el resto, o se arrepiente sin que hayamos fallado?**
     (a) El motor vuelve, y se le devuelve la separación menos el envío de
     ida y vuelta, que se le dijo antes de pagar; lo ajusta el abogado. (b)
