@@ -558,6 +558,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) Nada hasta que se le confirma: la separación se paga solo si acepta
     el motor que se le consiguió. (b) Un valor por buscar, que se descuenta
     del precio.
+    **Contestó con sus palabras el 16 dic: el encargo cuesta un 20 % menos.**
 26. **¿Quién escoge el motor?**
     (a) El cliente, entre los que se consiguieron, con lo que se sabe de
     cada uno y su precio puesto en su ciudad. (b) Motorigen, el mejor dentro

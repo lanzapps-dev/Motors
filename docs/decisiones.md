@@ -1292,3 +1292,16 @@ preguntas. Lo que escogió, con las palabras de la opción:
 24. **¿En cuánto tiempo se le confirma si se le consigue?** «48 horas
     hábiles», la recomendada: un plazo que se puede cumplir siempre; y
     mientras tanto, la página le muestra lo que tienen los aliados.
+25. **¿Encargar cuesta algo?** No escogió; escribió:
+
+    > «al contrario el encargo le toca esperarlo pero cuesta un 20% menos
+    > del valor que se consigue normalmente pues en eeuu nos cuesta menos y
+    > ya viene vendido»
+
+    Se entendió: pedirlo no cuesta nada, y al contrario: quien encarga
+    espera, pero paga un 20 % menos de lo que cuesta ese motor
+    normalmente, porque en EE. UU. nos cuesta menos y llega ya vendido. En
+    la página, cada motor puede decir su precio disponible y su precio
+    encargado, con lo que tarda. Precisa lo que se entendió en la 11 («al
+    precio corriente»). Se separa con el 30 % (11d). Se le preguntó si el
+    5 % de mecánicos y talleres se suma (25b).
