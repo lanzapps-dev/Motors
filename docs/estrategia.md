@@ -524,6 +524,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) A donde diga el cliente, normalmente su taller; si no tiene, al
     taller aliado más cercano. (b) A la oficina de la transportadora en su
     ciudad. (c) Solo a un taller aliado.
+    **Escogió la (a) el 16 dic, sin taller aliado: a donde diga el cliente.**
 
 ### Lo que viene en camino.
 

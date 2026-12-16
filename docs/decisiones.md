@@ -1268,3 +1268,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
     motor incluido, y mecánicos y talleres ven el suyo, con su descuento.
     Lo que ve es lo que paga. El envío se cobra aparte de la separación
     (pregunta 13).
+19. **¿A dónde llega?** «A donde diga el cliente», la recomendada:
+    normalmente su taller o el del mecánico que lo va a instalar; ahí
+    compara el serial y paga el resto antes de bajarlo. La tabla dice el
+    precio a cada ciudad. Sin taller aliado: los talleres no se recomiendan
+    (pregunta 5).
