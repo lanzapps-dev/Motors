@@ -836,6 +836,7 @@ que no sea así se cambia.
 62. **A quien preguntó y no separó, ¿se le escribe después?** (a) Sí: un mensaje
     al día siguiente y otro a la semana, con lo que preguntó y lo que hay; si
     dice que no, nunca más. (b) Solo el vendedor, a mano, si quiere. (c) No.
+    **Escogió la (a), el 16 dic.**
 63. **Quien separa por transferencia, ¿cuándo queda separado?** (a) Al subir el
     comprobante: el motor queda «Pago por revisar» y el equipo lo confirma en
     horas hábiles; si el pago no llega, se libera. (b) Solo cuando el equipo ve

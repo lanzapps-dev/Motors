@@ -1518,3 +1518,6 @@ Las 29 dudas:
 - **61. El horario de atención:** escribió «de lunes a sabado pero el sabado
   hasta las 2». De lunes a viernes, de 8 a 6, como la opción que corrigió, y
   el sábado, de 8 a 2.
+- **62. A quien preguntó y no separó:** «Sí, dos veces», la recomendada: un
+  mensaje al día siguiente y otro a la semana, con lo que preguntó y lo que
+  hay; si dice que no, nunca más.
