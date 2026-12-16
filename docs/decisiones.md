@@ -1497,3 +1497,6 @@ Las 29 dudas:
   desde que el cliente lo abre, y se renueva si lo vuelve a abrir.
 - **53. Cada cuánto se les paga lo de su enlace:** «Cada viernes», la
   recomendada: lo de los motores ya entregados y pagados en la semana.
+- **54. Varias personas en la cuenta de un taller:** «Sí, las invita el
+  dueño», la recomendada: el dueño del taller invita a sus mecánicos con su
+  número, y ve todo lo del taller.

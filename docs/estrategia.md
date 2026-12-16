@@ -800,6 +800,7 @@ que no sea así se cambia.
 54. **¿Un taller puede tener a varias personas en su cuenta?** (a) Sí: el dueño
     del taller invita a sus mecánicos con su número, y ve todo lo del taller.
     (b) No: una cuenta, un número.
+    **Escogió la (a), el 16 dic.**
 55. **¿Cómo se mantiene al día lo que publica un aliado?** Si vende por fuera y
     no lo quita, alguien separa un motor que ya no está. (a) Cada semana
     confirma con un toque lo que sigue; lo que no confirma se oculta hasta que
