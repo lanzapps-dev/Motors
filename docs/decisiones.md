@@ -1263,3 +1263,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
     lista; Motorigen, el negocio de la página, solo cobra su comisión. Cada
     uno factura lo suyo; lo confirma el contador. En otros países, los
     precios se ponen según su mercado (pregunta 15).
+18. **¿Cómo se sabe cuánto cuesta el envío?** «Tabla por ciudad», la
+    recomendada: se ve antes de separar, con el seguro por el valor del
+    motor incluido, y mecánicos y talleres ven el suyo, con su descuento.
+    Lo que ve es lo que paga. El envío se cobra aparte de la separación
+    (pregunta 13).

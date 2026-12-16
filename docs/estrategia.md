@@ -519,6 +519,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) Una tabla por ciudad, con el seguro por el valor del motor incluido,
     que se ve antes de separar. (b) Se cotiza en cada caso, por WhatsApp.
     (c) Incluido en el precio, a algunas ciudades.
+    **Escogió la (a), el 16 dic.**
 19. **¿A dónde llega?**
     (a) A donde diga el cliente, normalmente su taller; si no tiene, al
     taller aliado más cercano. (b) A la oficina de la transportadora en su
