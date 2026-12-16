@@ -1317,3 +1317,6 @@ preguntas. Lo que escogió, con las palabras de la opción:
 27. **¿Qué se puede encargar?** «Motores y lo demás» (la recomendada era
     solo motores al principio): desde el principio se pueden encargar
     motores, cajas, diferenciales y partes, de EE. UU.
+28. **¿Solo diésel?** «Sí, solo diésel», la recomendada: al lanzarla, la
+    página es de motores diésel, los de camiones que ya trabajan; la
+    consulta por serial está pensada para las marcas diésel.
