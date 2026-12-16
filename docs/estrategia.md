@@ -506,6 +506,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     tarjeta, Nequi y Bre-B, y también por transferencia; siempre a cuentas a
     nombre de la empresa. (b) Solo por transferencia, con el comprobante
     subido en la página. (c) Solo por la pasarela.
+    **Escogió la (a), el 16 dic.**
 17. **¿Qué empresa vende y factura en cada país?**
     (a) La de Colombia, en Colombia y en pesos; la de EE. UU., en EE. UU. y
     afuera, en dólares; lo confirma el contador. (b) Todo por la de EE. UU.

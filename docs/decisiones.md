@@ -1252,3 +1252,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
     riesgo del dólar va dentro del precio. Cuando la página llegue a otros
     países, los precios se ponen según el mercado de cada país, no según el
     dólar. Toca también la pregunta 33.
+16. **¿Cómo se paga?** «Pasarela y transferencia», la recomendada: la
+    separación se paga en la página, por una pasarela de pagos (PSE,
+    tarjeta, Nequi y Bre-B) o por transferencia con el comprobante subido
+    en la página, siempre a nombre de Motorigen, nunca a una cuenta suelta.
+    El resto se le paga a quien vende el motor, al recibirlo.
