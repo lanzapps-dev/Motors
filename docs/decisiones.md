@@ -1495,3 +1495,5 @@ Las 29 dudas:
   hoja de vida siempre, por su QR: se ve que se vende, sin inventar nada.
 - **52. Cuánto dura el enlace de un mecánico:** «30 días», la recomendada:
   desde que el cliente lo abre, y se renueva si lo vuelve a abrir.
+- **53. Cada cuánto se les paga lo de su enlace:** «Cada viernes», la
+  recomendada: lo de los motores ya entregados y pagados en la semana.

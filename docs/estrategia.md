@@ -796,6 +796,7 @@ que no sea así se cambia.
 53. **¿Cada cuánto se les paga a mecánicos y talleres lo de su enlace?** (a)
     Cada semana, los viernes, lo de los motores ya entregados y pagados. (b) Al
     día siguiente de cada entrega. (c) Cada mes.
+    **Escogió la (a), el 16 dic.**
 54. **¿Un taller puede tener a varias personas en su cuenta?** (a) Sí: el dueño
     del taller invita a sus mecánicos con su número, y ve todo lo del taller.
     (b) No: una cuenta, un número.
