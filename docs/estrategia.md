@@ -711,6 +711,7 @@ que no sea así se cambia.
     cómo está hoy. (b) Hasta tres solo en los de los aliados; los nuestros
     llevan uno. (c) Uno solo, el de cómo está hoy: si después se prueba o se le
     da garantía, el precio cambia.
+    **Escogió la (a), el 16 dic.**
 38. **¿Cómo se paga el resto?** (a) Al vendedor, como él lo reciba —una
     transferencia a la cuenta que verificó en Motorigen o efectivo en su
     bodega—, y los dos confirman en la página que se pagó: así arranca la

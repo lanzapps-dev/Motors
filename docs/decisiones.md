@@ -1427,3 +1427,9 @@ Los tres datos que faltaban de §11:
   Cali y Bogotá. «Aliados certificados» se dice solo donde los hay (§8).
 - **Lo que sale de lo ya decidido** (las 14 de §12): «Sí, todo así», la
   recomendada.
+
+Las 29 dudas:
+
+- **37. Los precios de un motor:** «Hasta tres, en todos», la recomendada:
+  sin probar, prendido y con garantía, en los de los aliados y en los
+  nuestros. El cliente escoge, y la luz dice cómo está hoy.
