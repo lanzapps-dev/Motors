@@ -1380,3 +1380,4 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   ya hay aliados en Cúcuta, Cali y Bogotá (toca también el último dato).
   Se puede visitar con cita (5b, la recomendada), pedida en la página o por
   WhatsApp.
+- **Por qué puerto llegan:** Buenaventura, en el Pacífico.
