@@ -1381,3 +1381,6 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   Se puede visitar con cita (5b, la recomendada), pedida en la página o por
   WhatsApp.
 - **Por qué puerto llegan:** Buenaventura, en el Pacífico.
+  Tarda entre 2 y 6 semanas desde que se compra hasta la bodega de
+  Medellín (6b: «entre 2 a 6 semanas, depende del despacho y la
+  nacionalizacion»).
