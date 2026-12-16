@@ -1203,3 +1203,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
     ingresos y consignaciones del año por debajo de 3.500 UVT y no ser usuario
     aduanero (importar a su nombre). Con la 9, el 5 % de mecánicos y talleres
     vale en todos los motores.
+
+    **11d. Los motores de Motorigen y los encargos:** «15 %, y 30 % en un
+    encargo», la recomendada: lo disponible y lo que viene en camino se
+    separa con el 15 %, como en los aliados, y un encargo con el 30 %,
+    porque ahí se compra el motor para él.

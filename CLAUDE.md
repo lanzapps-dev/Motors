@@ -138,8 +138,8 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   descuento para los mecanicos, como hacen los almacenes»). Lo paga quien se
   inscribió como mecánico o taller: el 5 % menos, en todos los motores. En
   los de un aliado, el precio lo pone él y Motorigen cobra el 15 %, que el
-  cliente paga al separar (`docs/estrategia.md`, preguntas 9 y 11). ~~Solo para los talleres registrados (4
-  dic).~~
+  cliente paga al separar (`docs/estrategia.md`, preguntas 9 y 11). ~~Solo
+  para los talleres registrados (4 dic).~~
 - **Las marcas ajenas solo describen.** No son distribuidores autorizados de
   ninguna marca (4 dic: «No»): Cummins, Isuzu y las demás se nombran para
   decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el

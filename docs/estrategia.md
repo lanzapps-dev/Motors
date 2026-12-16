@@ -479,6 +479,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     **11b: el 15 % sale del precio del aliado, y compiten entre ellos.**
     **11c: el motor lo factura el aliado; Motorigen solo cobra su comisión.**
     **11c, al final: se separa con el 15 %, y los impuestos los cuadra él.**
+    **11d: lo nuestro, con el 15 %; un encargo, con el 30 %.**
 12. **¿Cuándo se paga el resto?**
     (a) Al recibirlo, como dijo el dueño: lo ve encender por videollamada
     antes de que salga; al llegar, compara el serial y paga el resto desde
@@ -589,7 +590,8 @@ Sin opciones, con lo que sea verdad hoy: nada de esto se inventa.
 - En qué ciudad está la bodega de Colombia, y si se puede visitar.
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
 - Con qué transportadora envían a otras ciudades, y cuánto tarda.
-- Cuánto piden hoy para separar un motor.
+- ~~Cuánto piden hoy para separar un motor.~~ Ya no hace falta: el 16 dic
+  decidió el 15 %, y el 30 % en un encargo (pregunta 11).
 - El porcentaje de descuento de mecánicos y talleres: el 5 %, en todos los
   motores (contestado el 16 dic, preguntas 9 y 11). Falta el del envío
   (pregunta 8).
