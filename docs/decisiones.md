@@ -1044,3 +1044,24 @@ preguntas. Lo que escogió, con las palabras de la opción:
    formulario, reciben descuentos y beneficios; los dueños se registran
    normal, sin beneficios. Con esto queda contestada también la 6, qué se
    elige al registrarse.
+7. **¿Qué pide el formulario de talleres y mecánicos?** No escogió ninguna
+   de las opciones; escribió:
+
+   > «se le pregunta primero si es mecanico, se hacen unas preguntas, tu
+   > mira cuales y si es taller otras preguntas, como ubicación y todo eso,
+   > pero no documentos, solo nombre de la empresa cantidad de empleados,
+   > tu mira pero no los compliquemos para que hagan sus pedidos»
+
+   Se entendió: sin documentos, y pocas preguntas para que pidan rápido;
+   primero si es mecánico o taller, y las demás según eso. Las escoge la
+   sesión, como él pidió, todas para escoger con un toque menos el nombre y
+   la dirección:
+
+   - **Mecánico**: su nombre; su ciudad y su zona; si trabaja por su
+     cuenta o en un taller; los motores que más trabaja; y cuántos motores
+     instala al mes, más o menos.
+   - **Taller**: el nombre del taller; su ciudad y su dirección; cuántos
+     empleados tiene; los motores que más trabaja; y cuántos motores
+     instala al mes, más o menos.
+
+   Se le preguntó cuándo se le abren sus descuentos (7b).
