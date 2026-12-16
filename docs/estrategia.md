@@ -459,6 +459,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    (a) Cada motor con dos precios, el general y el de taller, que pone el
    equipo al darlo de alta. (b) El mismo porcentaje en todos. (c) Por
    niveles: más descuento a quien más compra.
+   **Escogió la (b), el 16 dic.**
 10. **¿El camionero puede comprar directo?**
     (a) Sí, y la página le ofrece un taller aliado para instalarlo; si llegó
     por el enlace de un taller, la venta es de ese taller, que gana la
@@ -583,6 +584,10 @@ Sin opciones, con lo que sea verdad hoy: nada de esto se inventa.
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.
 - Con qué transportadora envían a otras ciudades, y cuánto tarda.
 - Cuánto piden hoy para separar un motor.
+- El porcentaje de descuento de mecánicos y talleres (pregunta 9), y el
+  del envío (pregunta 8).
+- La comisión de los aliados, que es el adelanto que paga el cliente al
+  separar uno de sus motores (pregunta 3).
 - Si ya tienen pasarela de pagos y cuentas a nombre de la empresa (solo sí
   o no: los números de las cuentas no van aquí).
 - La lista de marcas y modelos que manejan, para el radar.

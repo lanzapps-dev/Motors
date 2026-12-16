@@ -1081,3 +1081,10 @@ preguntas. Lo que escogió, con las palabras de la opción:
    almacenes; ese lo paga quien se inscribió. Y tienen otros beneficios,
    como un descuento en el envío. Cambia lo decidido el 4 dic, que queda
    tachado (arriba), y la regla de `CLAUDE.md` §4.
+9. **¿Cómo es el descuento?** «El mismo porcentaje en todos» (la
+   recomendada era un segundo precio en cada motor): el precio de
+   mecánicos y talleres sale solo, con ese porcentaje sobre el precio
+   general, y el equipo pone un solo precio al dar de alta cada motor. El
+   porcentaje lo dice el dueño: se sumó a lo que solo él sabe
+   (`docs/estrategia.md` §11), con el del envío y la comisión de los
+   aliados.
