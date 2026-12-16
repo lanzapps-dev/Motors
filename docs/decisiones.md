@@ -1493,3 +1493,5 @@ Las 29 dudas:
   «Avísame cuando llegue».
 - **51. Los vendidos:** «Una semana, con «Vendido»», la recomendada, y su
   hoja de vida siempre, por su QR: se ve que se vende, sin inventar nada.
+- **52. Cuánto dura el enlace de un mecánico:** «30 días», la recomendada:
+  desde que el cliente lo abre, y se renueva si lo vuelve a abrir.

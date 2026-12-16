@@ -792,6 +792,7 @@ que no sea así se cambia.
     llegó por él le deja su 5 % (pregunta 10). (a) 30 días desde que el cliente
     lo abre, y se renueva si lo vuelve a abrir. (b) Para siempre: ese cliente
     queda suyo. (c) Solo esa visita.
+    **Escogió la (a), el 16 dic.**
 53. **¿Cada cuánto se les paga a mecánicos y talleres lo de su enlace?** (a)
     Cada semana, los viernes, lo de los motores ya entregados y pagados. (b) Al
     día siguiente de cada entrega. (c) Cada mes.
