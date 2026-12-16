@@ -1386,3 +1386,5 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   nacionalizacion»).
 - **Envío a otras ciudades:** ya tienen transportadora, y tarda de 1 a 3
   días a la mayoría de ciudades.
+- **El descuento del envío para mecánicos y talleres:** escribió «20%»: el
+  20 % menos en el envío (la recomendada era el mismo 5 %).

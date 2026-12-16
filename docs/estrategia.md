@@ -628,7 +628,7 @@ desde el 16 dic, para seleccionar donde se pueda.
   decidió el 15 %, y el 30 % en un encargo (pregunta 11).
 - El porcentaje de descuento de mecánicos y talleres: el 5 %, en todos los
   motores menos en los encargos (contestado el 16 dic, preguntas 9, 11 y
-  25). Falta el del envío (pregunta 8).
+  25). El del envío: el 20 % (16 dic).
 - La comisión de los aliados: el 15 % del precio que pone el aliado, y es
   lo que paga el cliente al separar (contestado el 16 dic, pregunta 11).
 - Si ya tienen pasarela de pagos y cuentas a nombre de la empresa (solo sí
