@@ -856,6 +856,7 @@ las dudas son 33:
 68. **Además de camión y generador, ¿para qué más venden motores?** Es un dato,
     y puede ser más de uno: solo esos dos, maquinaria pesada, barcos, bombas o
     compresores, u otro.
+    **Contestó el 16 dic: solo camión y generador.**
 69. **¿Cómo se busca en el radar un motor de generador?** (a) Por marca y
     modelo, y también por potencia, en kVA o kW, que es como lo pide quien tiene
     una planta. (b) Solo por marca y modelo.

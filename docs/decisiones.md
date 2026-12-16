@@ -1458,3 +1458,4 @@ Las 29 dudas:
 - **66. Si el nuestro viene en camino y un aliado tiene uno ya:** «Solo el
   nuestro, con su fecha», la recomendada: primero lo nuestro.
 - **67. Los motores de generador:** «Solo el motor», sin el generador.
+- **68. Para qué más venden motores:** «Solo esos dos»: camión y generador.
