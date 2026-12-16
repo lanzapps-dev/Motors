@@ -1515,3 +1515,6 @@ Las 29 dudas:
 - **60. El asistente de WhatsApp:** «Sí, y pasa a una persona», la
   recomendada: contesta al momento lo que dice la página —qué hay, el
   precio, cómo separar— y pasa a una persona en lo demás.
+- **61. El horario de atención:** escribió «de lunes a sabado pero el sabado
+  hasta las 2». De lunes a viernes, de 8 a 6, como la opción que corrigió, y
+  el sábado, de 8 a 2.

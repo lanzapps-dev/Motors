@@ -832,6 +832,7 @@ que no sea así se cambia.
 61. **¿Cuál es el horario de atención?** Es un dato: de él salen las horas
     hábiles de los encargos y de los aliados. (a) Lunes a viernes, de 8 a 6. (b)
     Lunes a sábado, de 8 a 6. (c) Otro.
+    **Contestó el 16 dic: lunes a sábado; el sábado, hasta las 2.**
 62. **A quien preguntó y no separó, ¿se le escribe después?** (a) Sí: un mensaje
     al día siguiente y otro a la semana, con lo que preguntó y lo que hay; si
     dice que no, nunca más. (b) Solo el vendedor, a mano, si quiere. (c) No.
