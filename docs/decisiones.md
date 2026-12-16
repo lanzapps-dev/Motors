@@ -1500,3 +1500,6 @@ Las 29 dudas:
 - **54. Varias personas en la cuenta de un taller:** «Sí, las invita el
   dueño», la recomendada: el dueño del taller invita a sus mecánicos con su
   número, y ve todo lo del taller.
+- **55. Lo que publica un aliado, al día:** «Confirma cada semana», la
+  recomendada: con un toque, lo que sigue disponible; lo que no confirma se
+  oculta hasta que lo haga.

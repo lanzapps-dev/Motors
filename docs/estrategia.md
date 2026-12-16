@@ -805,6 +805,7 @@ que no sea así se cambia.
     no lo quita, alguien separa un motor que ya no está. (a) Cada semana
     confirma con un toque lo que sigue; lo que no confirma se oculta hasta que
     lo haga. (b) Se confía en que lo quite al venderlo.
+    **Escogió la (a), el 16 dic.**
 56. **Cuando separan un motor de un aliado, ¿cuánto tiene él para confirmar que
     lo tiene?** (a) 2 horas hábiles; si no confirma, al cliente se le devuelve
     todo y se le ofrece otro. (b) 24 horas. (c) Sin tiempo fijo.
