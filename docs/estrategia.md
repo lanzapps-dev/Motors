@@ -809,6 +809,7 @@ que no sea así se cambia.
 56. **Cuando separan un motor de un aliado, ¿cuánto tiene él para confirmar que
     lo tiene?** (a) 2 horas hábiles; si no confirma, al cliente se le devuelve
     todo y se le ofrece otro. (b) 24 horas. (c) Sin tiempo fijo.
+    **Escogió la (b), el 16 dic: 24 horas.**
 
 ### El CRM: las consultas, las separaciones y la venta.
 

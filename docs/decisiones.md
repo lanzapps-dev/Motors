@@ -1503,3 +1503,6 @@ Las 29 dudas:
 - **55. Lo que publica un aliado, al día:** «Confirma cada semana», la
   recomendada: con un toque, lo que sigue disponible; lo que no confirma se
   oculta hasta que lo haga.
+- **56. Cuánto tiene un aliado para confirmar una separación:** «24 horas»
+  (la recomendada eran 2 horas hábiles). Si no confirma en ese tiempo, al
+  cliente se le devuelve todo y se le ofrece otro.
