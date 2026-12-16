@@ -1370,3 +1370,6 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   salir como «Más de 10 años trayendo motores».
 - **De dónde salen en EE. UU.:** de los cuatro lados: subastas, flotas que
   renuevan sus camiones, desarmaderos y proveedores de usados.
+- **Bodega o gente en EE. UU.:** «Bodega y gente»: una bodega y quien
+  compra y prueba allá. Así se cumple la pregunta 21: los motores se
+  prueban allá antes de embarcarlos.
