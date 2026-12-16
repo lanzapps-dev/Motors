@@ -94,7 +94,10 @@ Nicaragua y Venezuela lo confirma alguien de allá (§9).
 - **«Original» se prueba motor por motor**, con su serial, la foto de su placa
   y su hoja de vida. Y depende de una pregunta abierta: si siguen los
   remanufacturados (`docs/plan.md` §12). Un motor reconstruido con piezas que
-  no son de fábrica no se puede llamar original.
+  no son de fábrica no se puede llamar original. El 16 dic entraron los
+  remanufacturados y la frase se quedó: casi todos se reconstruyen con
+  piezas originales de otros motores (`docs/estrategia.md`, pregunta 36), y
+  la hoja de vida de cada uno dice qué piezas se cambiaron.
 - **En Colombia, una frase así se registra como «lema comercial»**, siempre
   unida a una marca (Decisión 486, arts. 175 y 176). Lo confirma el abogado
   (§9).

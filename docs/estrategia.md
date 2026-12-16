@@ -602,6 +602,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     **Escogió la (a), el 16 dic.**
 36. **¿«Original desde su origen.» se queda como la frase de la marca?**
     (a) Sí. (b) Otra.
+    **Contestó con sus palabras el 16 dic: se queda; son originales, no copias.**
 
 ### Lo que solo sabe el dueño.
 

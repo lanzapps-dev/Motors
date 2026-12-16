@@ -63,8 +63,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   El 16 dic dijo que hay motores propios «pero tambien aliados distribuidores
   certificados por motorigen», y la pregunta de quién vende pasó a
   `docs/estrategia.md` (pregunta 1).
-- **La frase de la marca, «Original desde su origen.»** (`docs/nombre.md`,
-  «El elegido»). La toca también lo de los remanufacturados (abajo).
+- ~~**La frase de la marca, «Original desde su origen.»**~~ Se queda, también
+  con los remanufacturados: lo decidió el 16 dic (`docs/estrategia.md`,
+  pregunta 36).
 - **El nombre: elegido el 11 dic, Motorigen** (abajo), después de seis
   vueltas, desde Probo el 4 dic (`docs/nombre.md`). Lo que queda: que un
   abogado de marcas confirme que se puede registrar, en Colombia y en EE. UU.,
@@ -82,7 +83,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   remanufacturados: el 4 dic marcó «Remanufacturado» como un estado de los
   motores, y el 11 dic dijo «son usados todos» (`docs/plan.md` §12). La
   respuesta toca también la frase de la marca, «Original desde su origen.»
-  (`docs/nombre.md`).
+  (`docs/nombre.md`). El 16 dic contestó tres: siguen los remanufacturados,
+  el motor viejo se recibe como parte de pago y la frase se queda
+  (`docs/estrategia.md`, preguntas 31, 32 y 36).
 - **El repositorio, privado.** Eligió hacerlo privado y después dijo que lo
   cambia él (abajo, 4 dic). Se hace en GitHub: Settings → General → Change
   repository visibility. La sesión no puede. Desde el 11 dic importa más: el
@@ -1346,3 +1349,15 @@ preguntas. Lo que escogió, con las palabras de la opción:
     camino?** «Sí, el mismo camino», la recomendada: la misma luz con su
     prueba, la misma separación (15 %; 30 % en un encargo) y el mismo
     encargo.
+36. **¿«Original desde su origen.» se queda como la frase de la marca?** Se le
+    preguntó con el choque con los remanufacturados. Escribió:
+
+    > «Se queda, son motores originales no chinos, y la mayoria se
+    > remanofacturan con repuestos originales tambien de otros que tienen otros
+    > daños. da igual pero se queda»
+
+    Se entendió: la frase se queda. «Original» quiere decir de su marca, no una
+    copia; y casi todos los remanufacturados se reconstruyen con piezas
+    originales sacadas de otros motores que tienen otros daños. Como ya decía el
+    plan, la hoja de vida de cada remanufacturado dice las piezas nuevas y el
+    trabajo hecho (`docs/plan.md`, «La prueba»).
