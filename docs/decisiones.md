@@ -976,3 +976,15 @@ se corrige la estrategia. Queda así en `CLAUDE.md` §3 para todas las
 preguntas que vengan.
 
 Afecta a: `CLAUDE.md` §3, `docs/plan.md` §12 y `docs/estrategia.md` §11.
+
+---
+
+## 16 dic 2026 · Las respuestas de la estrategia de la página
+
+Las preguntas de `docs/estrategia.md` §11, una por una, en la ventana de
+preguntas. Lo que escogió, con las palabras de la opción:
+
+1. **¿Qué venden los aliados en la página?** «Lo suyo, con nuestras reglas»,
+   la recomendada: sus motores y sus repuestos, con la misma luz, la prueba
+   grabada con el serial a la vista y su hoja de vida, y cada motor dice de
+   quién es. Contesta la pregunta de `docs/repuestos.md` §3: la B.

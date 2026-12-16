@@ -409,6 +409,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    quién es. (b) Solo repuestos; los motores, solo nosotros (lo recomendado
    el 12 dic, `docs/repuestos.md` §3). (c) Lo nuestro, en su ciudad, como
    punto de entrega. La (a) y la (c) se pueden juntar.
+   **Escogió la (a), el 16 dic.**
 2. **¿Quién prueba los motores de un aliado?**
    (a) El aliado, desde su panel: un solo video con el serial en el cuadro,
    que Motorigen revisa antes de publicarlo. (b) Un técnico de Motorigen va
