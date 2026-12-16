@@ -426,6 +426,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    (a) Él, con las mismas reglas; Motorigen tiene el pago hasta la entrega y
    le quita el sello si no cumple. (b) Motorigen, siempre, y después le
    cobra al aliado.
+   **Escogió el 16 dic: el aliado responde y Motorigen media.**
 5. **¿El aliado que vende y el taller aliado que instala son lo mismo?**
    (a) Un solo programa, «Aliado certificado», con lo que hace cada uno
    —vende, instala o las dos— y un solo sello. (b) Dos programas, con dos

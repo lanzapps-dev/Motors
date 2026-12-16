@@ -1010,3 +1010,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
    «Separa en la página igual», la recomendada: paga el adelanto en la
    página para que se lo guarden mientras va a verlo; ese adelanto es la
    comisión de Motorigen, y el resto se lo paga al aliado allá.
+4. **Un motor de un aliado falla dentro de su garantía: ¿quién responde?**
+   «El aliado, y Motorigen media», la recomendada: el cliente reclama en su
+   panel de Motorigen, se le pasa al aliado y se sigue hasta que lo
+   resuelva, con nuestras reglas de garantía; si no cumple, pierde el sello
+   y sale de la página.
