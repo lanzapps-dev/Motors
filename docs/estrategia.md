@@ -476,6 +476,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     ida y vuelta. Los dos números los pone el dueño. (b) Un solo porcentaje
     para todo. (c) Un monto fijo por motor, que pone el equipo.
     **Contestó con sus palabras el 16 dic: lo nuestro primero, y el 15 %.**
+    **11b: el 15 % sale del precio del aliado, y compiten entre ellos.**
 12. **¿Cuándo se paga el resto?**
     (a) Al recibirlo, como dijo el dueño: lo ve encender por videollamada
     antes de que salga; al llegar, compara el serial y paga el resto desde

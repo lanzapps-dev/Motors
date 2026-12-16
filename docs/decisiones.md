@@ -1130,3 +1130,22 @@ preguntas. Lo que escogió, con las palabras de la opción:
     porcentaje de la pregunta 9. Se le preguntó si el 15 % se suma al precio del
     aliado o sale de él (11b). Falta con cuánto se separa un motor nuestro y uno
     encargado: se le pregunta después.
+
+    **11b. Si el 15 % se suma al precio del aliado o sale de él:** escribió, con
+    la segunda opción («Sale del precio del aliado»; la recomendada era
+    sumarlo):
+
+    > «sale del precio del aliado, con eso hacemos una competencia entre ellos,
+    > si lo ponen muy costoso pues se vende primero el de los demas aliados y
+    > asi los otros bajan el precio y de paso ofrecemos buenos precios a
+    > nuestros clientes, te parece bien el 15% pues nosotros debemos pagar la
+    > publicidad, la responsabilidad el uso de la plataforma, la seguridad de
+    > los pagos la comision del pago, no se si sea suficiente»
+
+    Se entendió: el cliente ve el precio que pone el aliado y separa con el 15
+    %, que es la comisión de Motorigen; el aliado recibe el 85 %. Así compiten
+    entre ellos: el que lo pone caro vende después que los demás, los precios
+    bajan y el cliente gana. Preguntó si el 15 % alcanza para la publicidad, la
+    responsabilidad, la plataforma, la seguridad de los pagos y la comisión de
+    la pasarela: se le contestó en el chat con la cuenta de cada 100 pesos, y se
+    le preguntó por el IVA (11c).
