@@ -184,7 +184,7 @@ no lo corrigió.
 | ¿Son distribuidores autorizados de alguna marca? | «No» |
 | Cuando un taller les trae un cliente, ¿qué gana él? | «Un precio especial» |
 | ¿Qué le preocupa a un mecánico cuando le recomienda un motor a su cliente? | Las cuatro: «Quedar mal con su cliente», «Que no respondan la garantía», «Que no sea el de la foto» y «Que no llegue a tiempo» |
-| ¿Quién ve los precios en la plataforma? | «Solo talleres registrados» (la recomendada) |
+| ¿Quién ve los precios en la plataforma? | ~~«Solo talleres registrados» (la recomendada)~~ El 16 dic cambió: el precio lo ven todos, y debajo sale el de mecánicos y talleres (abajo). |
 | ¿Qué los hace distintos de los demás? | Las cuatro: «El precio», «Tenemos el motor», «Lo probamos» y «La atención» |
 | ¿«Motors» es el nombre del negocio? | «No lo primero es encontrar un nombre, le puse así para el repo» |
 | ¿Cómo debe sonar el nombre? | «Igual en español e inglés» (la recomendada) |
@@ -1070,3 +1070,14 @@ preguntas. Lo que escogió, con las palabras de la opción:
    después», la recomendada: llena el formulario y ya ve su precio; el
    equipo lo confirma en su primer pedido, y si algo no cuadra, se le
    quitan los beneficios.
+8. **¿Quién ve el precio?** No escogió ninguna de las opciones; escribió:
+
+   > «el precio lo ven todos, pero tambien abajo sale el precio con
+   > descuento para los mecanicos, como hacen los almacenes, tienen ejemplo
+   > tambien descuento en transporte para que les enviemos los motores»
+
+   Se entendió: el precio lo ve todo el mundo, sin registrarse, y debajo
+   sale el precio con descuento para mecánicos y talleres, como en los
+   almacenes; ese lo paga quien se inscribió. Y tienen otros beneficios,
+   como un descuento en el envío. Cambia lo decidido el 4 dic, que queda
+   tachado (arriba), y la regla de `CLAUDE.md` §4.

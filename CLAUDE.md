@@ -133,10 +133,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 - **Los textos, súper concretos y sinceros** (el dueño, 4 dic: «que desde el
   diseño y cada boton o color genere confianza, los textos super concretos,
   sinceros y generando confianza tambien»).
-- **El precio, solo para los talleres registrados** (4 dic). Los demás ven el
-  motor, sus marquitas y su hoja de vida. El 16 dic habló de descuentos para
-  talleres y mecánicos: se le pregunta (`docs/estrategia.md`, pregunta 8), y
-  la regla sigue hasta que conteste.
+- **El precio, a la vista de todos, y debajo el de mecánicos y talleres**
+  (16 dic: «el precio lo ven todos, pero tambien abajo sale el precio con
+  descuento para los mecanicos, como hacen los almacenes»). Lo paga quien se
+  inscribió como mecánico o taller. ~~Solo para los talleres registrados (4
+  dic).~~
 - **Las marcas ajenas solo describen.** No son distribuidores autorizados de
   ninguna marca (4 dic: «No»): Cummins, Isuzu y las demás se nombran para
   decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el

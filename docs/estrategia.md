@@ -454,6 +454,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    verificados ven además el suyo, con su descuento; sin registrarse, el
    motor sin precio. (b) Como el 4 dic: solo talleres y mecánicos
    verificados; los demás lo piden por WhatsApp. (c) Todos, sin registrarse.
+   **Contestó con sus palabras el 16 dic: el precio lo ven todos.**
 9. **¿Cómo es el descuento?**
    (a) Cada motor con dos precios, el general y el de taller, que pone el
    equipo al darlo de alta. (b) El mismo porcentaje en todos. (c) Por
