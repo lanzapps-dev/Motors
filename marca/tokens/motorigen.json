@@ -1,0 +1,168 @@
+{
+  "_que_es": "La fuente de la marca de Motorigen: los colores, la luz de cada motor, las letras, la escala, la esquina cortada y el logo. La leen el manual (marca/herramientas/manual.py) y la leerán la página, el CRM y la app: lo que cambie aquí cambia en todos. Aprobada con el manual el 16 dic 2026 (docs/manual.md).",
+  "nombre": "Motorigen",
+  "frase": "Original desde su origen.",
+  "descriptor": "MOTORES DIÉSEL IMPORTADOS",
+  "color": {
+    "grafito": {
+      "hex": "#15181C",
+      "nombre": "Grafito",
+      "uso": "El logo, los títulos y el texto; el tablero de la luz."
+    },
+    "aluminio": {
+      "hex": "#EEF1F3",
+      "nombre": "Aluminio",
+      "uso": "Los fondos, como la placa."
+    },
+    "blanco": {
+      "hex": "#FFFFFF",
+      "nombre": "Blanco",
+      "uso": "La ficha de cada motor y las cajas de datos."
+    },
+    "petroleo": {
+      "hex": "#0B5C6B",
+      "nombre": "Azul petróleo",
+      "uso": "Lo que se hace: los botones, los enlaces y el paso en que va."
+    },
+    "petroleo-claro": {
+      "hex": "#DCEBEE",
+      "nombre": "Petróleo claro",
+      "uso": "Lo elegido y los avisos de la marca."
+    },
+    "petroleo-noche": {
+      "hex": "#7CC4D0",
+      "nombre": "Petróleo de noche",
+      "uso": "Lo elegido y los enlaces, sobre grafito."
+    },
+    "texto2": {
+      "hex": "#5A6169",
+      "nombre": "Texto segundo",
+      "uso": "Lo que acompaña: las etiquetas de los datos y las notas."
+    },
+    "linea": {
+      "hex": "#D5DADF",
+      "nombre": "Línea",
+      "uso": "Los bordes y las rayas que separan."
+    }
+  },
+  "luz": {
+    "verde": {
+      "hex": "#3CCB7F",
+      "dice": "Prende, con garantía",
+      "cuando": "Se vio encender en el video, está completo, tiene garantía —de 1 a 3 meses— y sus papeles alcanzan para registrarlo."
+    },
+    "amarilla": {
+      "hex": "#F5B82E",
+      "dice": "Prende, con aviso",
+      "cuando": "Prende y tiene garantía, pero hay algo que leer: le falta una pieza o un papel. El aviso va al lado de la luz."
+    },
+    "roja": {
+      "hex": "#EF4B3F",
+      "dice": "Así como está",
+      "cuando": "No tiene garantía: gira y no encendió, no gira o se vende para repuestos. Lo dice debajo."
+    },
+    "apagada": {
+      "hex": "#6B737B",
+      "dice": "Por probar",
+      "cuando": "Acaba de llegar. La luz se prende con la prueba."
+    }
+  },
+  "testigos": {
+    "arranque": {
+      "nombre": "Arranque",
+      "dice": [
+        "Prende",
+        "Gira",
+        "No gira",
+        "Por probar"
+      ]
+    },
+    "garantia": {
+      "nombre": "Garantía",
+      "dice": [
+        "3 meses",
+        "Sin garantía",
+        "Al probarlo"
+      ]
+    },
+    "completo": {
+      "nombre": "Completo",
+      "dice": [
+        "Completo",
+        "Sin turbo"
+      ]
+    },
+    "papeles": {
+      "nombre": "Papeles",
+      "dice": [
+        "Al día",
+        "Falta la declaración"
+      ]
+    }
+  },
+  "precios": [
+    "Sin probar",
+    "Prendido",
+    "Con garantía"
+  ],
+  "estados_de_la_venta": [
+    "Disponible",
+    "En camino",
+    "Pago por revisar",
+    "Separado",
+    "Vendido"
+  ],
+  "letra": {
+    "texto": {
+      "familia": "Barlow",
+      "pesos": {
+        "400": "Barlow-Regular.ttf",
+        "500": "Barlow-Medium.ttf",
+        "600": "Barlow-SemiBold.ttf",
+        "700": "Barlow-Bold.ttf"
+      }
+    },
+    "titulos_y_datos": {
+      "familia": "Barlow Semi Condensed",
+      "pesos": {
+        "500": "BarlowSemiCondensed-Medium.ttf",
+        "600": "BarlowSemiCondensed-SemiBold.ttf",
+        "700": "BarlowSemiCondensed-Bold.ttf"
+      },
+      "numeros": "tabular-nums"
+    }
+  },
+  "escala": {
+    "pantalla_px": {
+      "titulo": 40,
+      "subtitulo": 28,
+      "seccion": 20,
+      "texto": 16,
+      "nota": 14,
+      "minimo": 12
+    },
+    "papel_pt": {
+      "titulo": 28,
+      "subtitulo": 18,
+      "seccion": 13,
+      "texto": 10,
+      "nota": 8,
+      "minimo": 7
+    }
+  },
+  "esquina": {
+    "etiqueta_px": 8,
+    "boton_px": 10,
+    "tarjeta_px": 16,
+    "foto_grande_px": 24,
+    "placa_mm": 8
+  },
+  "logo": {
+    "descriptor_minimo_px": 6,
+    "descriptor_minimo_mm": 1.5,
+    "nombre_minimo_px": 9,
+    "nombre_minimo_mm": 2.2,
+    "simbolo_minimo_px": 16,
+    "simbolo_minimo_mm": 5
+  }
+}

@@ -1,0 +1,15 @@
+/* Los colores de Motorigen, sacados de motorigen.json por manual.py: no se edita a mano. */
+:root{
+  --grafito:#15181C;
+  --aluminio:#EEF1F3;
+  --blanco:#FFFFFF;
+  --petroleo:#0B5C6B;
+  --petroleo-claro:#DCEBEE;
+  --petroleo-noche:#7CC4D0;
+  --texto2:#5A6169;
+  --linea:#D5DADF;
+  --luz-verde:#3CCB7F;
+  --luz-amarilla:#F5B82E;
+  --luz-roja:#EF4B3F;
+  --luz-apagada:#6B737B;
+}
