@@ -641,6 +641,7 @@ desde el 16 dic, para seleccionar donde se pueda.
 - Si ya hay negocios que serían los primeros aliados: cuántos y en qué
   ciudades.
   **Ya hay en Cúcuta, Cali y Bogotá (16 dic); falta cuántos.**
+  **Uno por ciudad: tres (16 dic).**
 
 ---
 
