@@ -1,9 +1,10 @@
 # La marca: los archivos del logo.
 
 **El logo, la placa de origen, está sin confirmar**: le gustó el 12 dic 2026
-y el 15 dijo «por ahora no esta confirmado ni el logo» (`docs/logo.md`). Lo
-que hay aquí es la propuesta: los archivos finales van a `marca/logo/`
-cuando se confirme y se defina el color (`docs/estado.md`).
+y el 15 dijo «por ahora no esta confirmado ni el logo» (`docs/logo.md`). El
+16 pidió otras dos opciones, y hay tres conceptos para elegir. Lo que hay
+aquí es la propuesta: los archivos finales van a `marca/logo/` cuando se
+elija y se defina el color (`docs/estado.md`).
 
 - `propuesta/` — el logo en SVG, un formato de dibujo que se ve nítido en
   cualquier tamaño: `motorigen-horizontal.svg`, `motorigen-vertical.svg`,
@@ -17,7 +18,10 @@ cuando se confirme y se defina el color (`docs/estado.md`).
   ver el 15 dic: la luz, la vitrina, la hoja de vida, el buscador de seriales,
   los repuestos cerca y el celular (`docs/estado.md` §5). Y el 17 y el 18,
   solo en imagen, el inicio de la página y del app con el radar de motores
-  y la consulta por serial (`docs/decisiones.md`, 15 dic).
+  y la consulta por serial (`docs/decisiones.md`, 15 dic). Y del 19 al 24,
+  los tres conceptos de logo para elegir: la placa de origen, el bloque y la
+  marca de embarque, cada uno en su hoja, y los tres en la caja, en el motor
+  y en la pantalla (`docs/logo.md`, «Los tres conceptos»).
 - `herramientas/` — los programas que dibujan todo eso:
   - `logo_svg.py` dibuja el logo con las letras de `letras/` convertidas en
     trazos y lo guarda en `propuesta/`.
@@ -28,6 +32,9 @@ cuando se confirme y se defina el color (`docs/estado.md`).
     tocar la primera.
   - `pantallas_radar.py` arma el inicio de la página y del app, con el radar
     y la consulta, con las piezas y la hoja de `pantallas_luz.py`.
+  - `conceptos.py` arma los tres conceptos de logo con las piezas de
+    `logo_svg.py` y de `usos.py`, y corta la letra de plantilla con
+    skia-pathops.
   - `foto_usos.cjs` fotografía cada página, una imagen por sección.
 - `letras/` — la letra Barlow (Barlow Semi Condensed y Barlow) con su
   licencia, la SIL Open Font License 1.1 (`OFL.txt`): se puede usar, modificar
@@ -35,8 +42,9 @@ cuando se confirme y se defina el color (`docs/estado.md`).
 
 ## Cómo volver a sacarlos.
 
-Hace falta Python 3 con fontTools (`pip install fonttools`) y, para las
-imágenes, Node con Playwright (en las sesiones en la nube de Claude Code,
+Hace falta Python 3 con fontTools (`pip install fonttools`) —y, para los
+conceptos, skia-pathops (`pip install skia-pathops`)— y, para las imágenes,
+Node con Playwright (en las sesiones en la nube de Claude Code,
 Playwright ya viene instalado). Desde la carpeta `marca/herramientas/`, el
 logo:
 
@@ -94,4 +102,16 @@ Y sus imágenes, desde el 17:
 
 ```bash
 node foto_usos.cjs /tmp/motorigen-pantallas-radar.html ../propuesta/usos 1 17
+```
+
+Los tres conceptos de logo:
+
+```bash
+python3 conceptos.py /tmp/motorigen-conceptos.html
+```
+
+Y sus imágenes, desde el 19:
+
+```bash
+node foto_usos.cjs /tmp/motorigen-conceptos.html ../propuesta/usos 1 19
 ```

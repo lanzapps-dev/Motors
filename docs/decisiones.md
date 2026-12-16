@@ -24,8 +24,12 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   recomendada; primero la marca, o solo el serial. Revisar las bases de
   cada marca, gratis o pagando la cuenta, queda en pausa hasta que él lo
   pida.
-- **El logo, sin confirmar** (15 dic: «por ahora no esta confirmado ni el
-  logo»). Le gustó el 12 dic («Me gusta»); se confirma cuando él lo diga.
+- **El logo, entre tres conceptos** (16 dic, abajo). El 15 dic dijo «por
+  ahora no esta confirmado ni el logo», y el 16 pidió la explicación del
+  logo como la daría su diseñador y otras dos opciones igual de pensadas:
+  A, la placa de origen (la de antes, la recomendada); B, el bloque, y C, la
+  marca de embarque, en las imágenes 19 a 24 de `marca/propuesta/usos/`
+  (`docs/logo.md`, «Los tres conceptos»). Se le pregunta cuál sigue.
 - **Solo diésel, o también gasolina** (15 dic, abajo). Preguntó si con el
   serial se ve el historial o la referencia de los motores de los vehículos
   y, si no, «mejor solo diésel». La respuesta: ninguna base pública guarda
@@ -785,3 +789,57 @@ Afecta a: `marca/herramientas/pantallas_radar.py` (nuevo) y
 17 y 18 de `marca/propuesta/usos/`, `marca/LEEME.md`, `docs/logo.md`,
 `docs/plan.md` (§4, §6, §8 y §10), `docs/buscador-de-seriales.md`,
 `CLAUDE.md` y `README.md`.
+
+---
+
+## 16 dic 2026 · Tres conceptos de logo, para elegir
+
+**Lo que pidió:**
+
+> «ok, dame una explicacion del logo como si fueras el diseñador que me la
+> quiere vender y dame otras 2 opciones pero no menos pensada, 3 conceptos y
+> como se verian, como un profesional.»
+
+Y, mientras se dibujaba:
+
+> «ten en cuenta que una de las cosas de valor que tenemos es que tremos los
+> motores desde su lorigen ejemplo los cummins desde eeuu entonces el logo
+> puede dar mucho»
+
+**Lo que se entendió:**
+
+- Tres conceptos completos, para comparar: el de antes, la placa de origen,
+  explicado como lo vendería su diseñador, y dos más, pensados con el mismo
+  cuidado y dibujados como se verían.
+- El hilo de los tres es lo que él dijo que vale: **traen cada motor desde su
+  origen**, los Cummins desde EE. UU. Cada concepto toma una de las tres
+  maneras en que un motor lleva su origen encima: lo que lleva remachado (la
+  placa), lo que lleva grabado (el número del bloque) y lo que su caja lleva
+  pintado al salir de su país (la marca de embarque).
+- Los tres con la misma letra y los mismos colores, para que se compare la
+  idea y no el color, que sigue por decidir (`docs/estado.md`).
+
+**Lo que se hizo:** seis imágenes, del 19 al 24 en `marca/propuesta/usos/`,
+que dibuja `marca/herramientas/conceptos.py`:
+
+- **19, A · La placa de origen**, la de antes: el logo, de dónde sale, por qué
+  tiene esa forma (la O de Origen, la placa, la esquina en todo) y cómo se ve
+  en oscuro, grabado en metal y en chico.
+- **20, B · El bloque**: MOT / ORI / GEN en nueve celdas iguales, como el
+  número que la fábrica le graba al bloque. Con lo mismo que la 19.
+- **21, C · La marca de embarque**: el nombre en letra de plantilla, con
+  puentes solo donde la plantilla los necesita. Con lo mismo que la 19.
+- **22, 23 y 24, los tres en lo mismo**: en la caja que sale de EE. UU., en el
+  motor, y en el celular y la página.
+
+Todo con datos de muestra: un ISX15, el serial 00000000 y el origen EE. UU.,
+como el ejemplo que él dio.
+
+**Lo que se le pregunta:** cuál de los tres sigue —A, la recomendada; B o C—,
+o qué toma de cada uno. Con su elección, el logo se confirma y siguen el
+color y el manual.
+
+Afecta a: `marca/herramientas/conceptos.py` (nuevo) y `usos.py` (se deja
+usar sin cambiar lo que dibuja), las imágenes 19 a 24 de
+`marca/propuesta/usos/`, `marca/LEEME.md`, `docs/logo.md`, `CLAUDE.md` y
+`README.md`.

@@ -77,7 +77,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    (`docs/repuestos.md`). Y el 15 dic, solo en imagen, cómo se vería el
    inicio de la página y del app con el radar de motores y la consulta por
    serial (`marca/propuesta/usos/`, 17 y 18; `docs/decisiones.md`): no se
-   construye todavía.
+   construye todavía. Y el 16 dic pidió otras dos opciones igual de
+   pensadas: tres conceptos para elegir —A, la placa de origen; B, el
+   bloque; C, la marca de embarque—, del 19 al 24 en `marca/propuesta/usos/`
+   (`docs/logo.md`, «Los tres conceptos»).
 4. El manual de marca.
 5. La página web.
 6. El CRM.
@@ -168,7 +171,8 @@ etapa de la página web.
 - `marca/` — los archivos del logo: `propuesta/` (los SVG, los siete usos,
   del 7 al 10 las pantallas de la primera línea, del 11 al 16 las de la luz
   y, el 17 y el 18, el inicio de la página y del app con el radar y la
-  consulta, hasta que estén los finales),
+  consulta; y del 19 al 24, los tres conceptos de logo, hasta que estén los
+  finales),
   `herramientas/` (los programas que los dibujan), `letras/` (Barlow, con su
   licencia) y `LEEME.md` (cómo volver a sacarlos).
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el

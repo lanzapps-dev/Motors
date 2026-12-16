@@ -8,7 +8,8 @@ repositorio conserva su nombre de trabajo, Motors. Se construye desde cero.
 - **El plan**: [`docs/plan.md`](docs/plan.md)
 - **Lo decidido**: [`docs/decisiones.md`](docs/decisiones.md)
 - **El nombre, elegido**: [`docs/nombre.md`](docs/nombre.md)
-- **El logo, sin confirmar**: [`docs/logo.md`](docs/logo.md), con sus usos en
+- **El logo, entre tres conceptos**: [`docs/logo.md`](docs/logo.md), con sus
+  usos y, del 19 al 24, los tres conceptos en
   [`marca/propuesta/usos/`](marca/propuesta/usos/)
 - **El estado de cada motor, como en las subastas, en propuesta**: [`docs/estado.md`](docs/estado.md),
   con sus pantallas, del 11 al 16 en [`marca/propuesta/usos/`](marca/propuesta/usos/)

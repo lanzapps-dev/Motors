@@ -339,7 +339,10 @@ header h2{{font:700 30px 'Barlow Semi Condensed';margin:0;letter-spacing:.2px}}
 header p{{margin:0 0 0 auto;font:500 14px 'Barlow';color:#55585c;max-width:520px;text-align:right}}
 svg{{display:block}}
 </style>{''.join(secciones)}</html>'''
-destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), 'motorigen-usos.html')
-open(destino, 'w', encoding='utf-8').write(html)
-print(destino)
-print('ok', len(secciones))
+# Solo escribe la página cuando se corre directo: conceptos.py la importa para
+# usar sus piezas (los filtros, los remaches, el texto) sin repetirlas.
+if __name__ == '__main__':
+    destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), 'motorigen-usos.html')
+    open(destino, 'w', encoding='utf-8').write(html)
+    print(destino)
+    print('ok', len(secciones))

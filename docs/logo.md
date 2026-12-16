@@ -6,9 +6,10 @@ se enseñó en siete usos** (abajo, «Los usos»), porque el dueño pidió verla
 antes de aprobarla: «Déjame ver cómo se ve tu idea en el uso práctico».
 **Le gustó el 12 dic** («Me gusta»), en un solo color y con su descriptor,
 y **sigue sin confirmar**: el 15 dic dijo «por ahora no esta confirmado ni
-el logo». Los archivos están en `marca/propuesta/`; los finales se hacen
-cuando se confirme y se defina el color (`docs/estado.md` y
-`docs/linea.md`).
+el logo». El 16 dic pidió otras dos opciones igual de pensadas, para elegir
+entre tres conceptos (abajo, «Los tres conceptos»). Los archivos están en
+`marca/propuesta/`; los finales se hacen cuando se elija y se defina el
+color (`docs/estado.md` y `docs/linea.md`).
 
 El nombre es **Motorigen** (`docs/nombre.md`, «El elegido»), y el dueño vio en
 él tres lecturas: motor y origen; motor y original, también en inglés
@@ -154,6 +155,72 @@ garantía —de 1 a 3 meses, solo en los que se vieron encender— salen de
 
 ---
 
+## Los tres conceptos (16 dic 2026).
+
+El dueño pidió la explicación del logo como la daría el diseñador que se lo
+quiere vender, y otras dos opciones igual de pensadas (`docs/decisiones.md`,
+16 dic). Y dio el hilo: lo que vale es que **traen cada motor desde su
+origen**, los Cummins desde EE. UU. Un motor lleva su origen encima de tres
+maneras, y cada concepto toma una:
+
+| | Concepto | Lo que el motor lleva | Imagen |
+|---|---|---|---|
+| A | La placa de origen | Remachado: la placa con su serial y su origen | 19 |
+| B | El bloque | Grabado: el número que la fábrica le marca al bloque | 20 |
+| C | La marca de embarque | Pintado: la marca de su caja al salir de su país | 21 |
+
+Los tres van con la misma letra, Barlow, y los mismos colores, para que se
+compare la idea y no el color. Las imágenes 22, 23 y 24 los ponen en lo
+mismo: la caja que sale de EE. UU., el motor, y el celular con la página.
+
+**A · La placa de origen** (la de arriba, la recomendada). El gremio dibuja
+el objeto o la velocidad; nadie dibuja la procedencia, que es lo que pide la
+ley (`docs/cliente.md` §3). El símbolo es la placa misma, y su esquina
+cortada pasa a todo: la O de Origen, los botones, las fotos. Es la más
+completa: se lee a 16 píxeles, va grabada, bordada o pintada, y trae su
+sistema. Su riesgo: la esquina hay que cuidarla en todo, y la placa tiene que
+existir de verdad en cada motor para que el logo diga la verdad.
+
+**B · El bloque.** MOT / ORI / GEN en nueve celdas iguales, como el número que
+la fábrica le graba al bloque y que se calca para la impronta. Las tres filas
+son las tres lecturas que el dueño vio en el nombre —motor; origen y
+original; generación—; las dos de abajo dicen ORIGEN, y MOTOR y ORIGEN se
+cruzan en el centro: comparten la O y la R. La I lleva remates, como en las
+letras de punzón, para llenar su celda. El bloque es logo, símbolo e ícono a
+la vez, y tiene versión en una línea para los espacios angostos. Su riesgo: a
+16 píxeles queda la forma y no las letras, y dice menos de motores que la A:
+necesita el descriptor al lado.
+
+**C · La marca de embarque.** El nombre en la letra de plantilla con que se
+marca la carga, con puentes solo donde la plantilla los necesita —el centro
+de la O y el de la R—, ninguno de adorno; el descriptor y los rótulos de la
+caja, con la misma regla. Es la más fuerte en la caja, en la estiba y en la
+pared del taller. Su riesgo: no tiene símbolo chico; el ícono lleva el nombre
+entero, y a 16 píxeles no se lee. Si se elige, falta diseñarle uno.
+
+**Cómo están hechos.** Los dibuja `marca/herramientas/conceptos.py`, con las
+mismas letras convertidas en trazos que la A:
+
+- **El bloque**, con Barlow Bold, la de ancho normal. Cada letra va centrada
+  por su tinta en una celda de 700 (la altura de la mayúscula), con 100 entre
+  filas: 2100 por 2300. Se probó cuadrado, con celdas de 767, y las filas se
+  separaban. La I de remates tiene el tallo de la I de Barlow (141) y el
+  grosor de la barra de la T (122). El descriptor va al lado, en tres
+  renglones y sin raya en medio: con ella se leía como una tabla.
+- **La plantilla**, cortada con skia-pathops, una librería que resta formas
+  (`pip install skia-pathops`): a cada letra se le quitan sus puentes y queda
+  un trazo limpio, no una máscara. Los huecos de cada letra se encuentran
+  solos (un contorno dentro de otro). El puente va al centro, salvo en la B,
+  la D, la P y la R, donde va pegado al tallo, como en las plantillas de
+  siempre; la O, el cero y la D llevan dos, arriba y abajo. En el nombre mide
+  54 (un poco más de un tercio del tallo, 141); en el descriptor, 62, para
+  que se vea en chico.
+
+Los datos de las imágenes son de muestra, como en los usos: un ISX15, el
+serial 00000000 y el origen EE. UU., el ejemplo del dueño.
+
+---
+
 ## Los logos del gremio (11 dic 2026).
 
 Diez vendedores de motores y repuestos diésel de Colombia, Chile, Honduras y
@@ -206,6 +273,22 @@ de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
   kilómetros» es nuevo: lo contrario de lo que vendemos.
 - **La placa cuadrada con una ventana.** En el boceto parecía una tarjeta SIM
   o un documento.
+- **Para el tercer concepto, un símbolo abstracto**: una marca alineada,
+  marcas de tiempo, un corte rayado, un empalme, una muesca o barras de
+  generaciones. En el boceto parecían ladrillos, un reloj de arena, cinta de
+  peligro, un laberinto o una gráfica: nada que diga origen (16 dic).
+- **La plantilla clásica, cortando cada letra en sus uniones.** La M parecía
+  una flecha y el nombre se ensuciaba: los puentes van solo donde la
+  plantilla los necesita (16 dic).
+- **«N.º» como símbolo.** Se lee «No», lleva un punto —la línea de Migrando—
+  y un signo que es de todos no se registra solo (16 dic).
+- **La luz del tablero como símbolo.** Es un círculo, y dice el estado del
+  motor, no su origen (16 dic).
+- **Un rombo con letras**, la marca de embarque de antes. En carros, el rombo
+  es Renault (16 dic).
+- **Para el ícono de C: el nombre claro en una caja oscura, «MOTOR / IGEN» o
+  el bloque en plantilla.** El primero recuerda la placa de Cummins, el
+  segundo parte mal el nombre y el tercero ya es la B (16 dic).
 
 ---
 
@@ -214,7 +297,8 @@ de la empresa (`docs/cliente.md` §7). Eso va en la página web y en el manual.
 1. Hecho el 11 dic: se dibujó una vez, en SVG, y se enseñó en siete usos
    (arriba).
 2. El 12 dic le gustó al dueño, con su descriptor («Me gusta»); el 15 dic
-   dijo que todavía no está confirmado.
+   dijo que todavía no está confirmado, y el 16 pidió otras dos opciones:
+   elige entre los tres conceptos (arriba).
 3. El dueño define el estado de los motores y el color (`docs/estado.md`):
    a la primera línea (`docs/linea.md`) le dijo «No» el 12 dic.
 4. Con su sí: el logo horizontal, vertical y compacto, el símbolo solo, el
