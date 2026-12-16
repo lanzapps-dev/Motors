@@ -763,6 +763,7 @@ que no sea así se cambia.
 47. **¿Cómo les llegan hoy los clientes?** Es un dato, y puede ser más de uno:
     el voz a voz del gremio, WhatsApp, Facebook y Marketplace, Instagram o
     TikTok, Google u otro.
+    **Contestó el 16 dic: voz a voz del gremio, y Facebook y Marketplace.**
 
 ### La página.
 

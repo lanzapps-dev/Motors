@@ -1477,3 +1477,5 @@ Las 29 dudas:
 - **46. El motor viejo como parte de pago:** «Lo recoge el camión», la
   recomendada: el vendedor lo valora con fotos antes, lo recoge el camión que
   lleva el nuevo, y su valor, menos ese viaje, se descuenta del resto.
+- **47. Cómo les llegan hoy los clientes:** por el voz a voz del gremio y
+  por Facebook y Marketplace.
