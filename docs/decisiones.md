@@ -1433,3 +1433,7 @@ Las 29 dudas:
 - **37. Los precios de un motor:** «Hasta tres, en todos», la recomendada:
   sin probar, prendido y con garantía, en los de los aliados y en los
   nuestros. El cliente escoge, y la luz dice cómo está hoy.
+- **38. Cómo se paga el resto:** «Al vendedor, los dos confirman», la
+  recomendada: una transferencia a la cuenta que el vendedor verificó en
+  Motorigen o efectivo en su bodega, y los dos confirman en la página que se
+  pagó; así arranca la garantía y se le paga al mecánico.

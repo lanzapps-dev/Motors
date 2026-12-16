@@ -718,6 +718,7 @@ que no sea así se cambia.
     garantía y se le paga al mecánico. (b) Siempre por la página, y la pasarela
     se lo pasa al vendedor, cobrando su comisión sobre todo el valor. (c) Solo
     por transferencia a la cuenta verificada, con el comprobante en la página.
+    **Escogió la (a), el 16 dic.**
 39. **¿Cuándo ve el cliente el teléfono y la dirección de un aliado?** (a) Al
     separar. Antes ve su ciudad, su sello y su luz, y pregunta por el WhatsApp
     de Motorigen: así no le compran por fuera, y la comisión no se pierde. (b)
