@@ -23,8 +23,9 @@ Trae motores diésel importados de Estados Unidos, Europa y China —sobre todo
 Cummins de camión, también otras referencias como los de los NKR y NPR—, y
 vende también partes de motor, cajas y diferenciales cuando los hay, en
 Colombia, en Latinoamérica (Panamá, Costa Rica, Nicaragua, Venezuela…) y
-también en EE. UU. Todo es usado; por ahora, diésel, y más adelante pueden
-entrar repuestos de gasolina (11 dic). **El foco son los
+también en EE. UU. Es usado y, desde el 16 dic, también remanufacturado (el
+11 dic: «todo es usado»); por ahora, diésel, y más adelante pueden entrar
+repuestos de gasolina (11 dic). **El foco son los
 talleres y los mecánicos**, que ya tienen el contacto con el cliente y su
 confianza y compran con precio especial; el camionero también puede usar la
 plataforma, pero no es el foco. No son distribuidores autorizados de ninguna

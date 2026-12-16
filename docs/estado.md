@@ -71,8 +71,9 @@ Cada motor lleva **una luz**, grande, sobre su foto, con su palabra:
   - **Papeles**: Al día · Falta la declaración (lo que falte).
 
   Reemplazan las seis líneas de las marquitas (`docs/plan.md` §1): «Usado»
-  sale de la ficha, porque todos lo son, y «Para repuestos» lo dice la luz
-  roja.
+  sale de la ficha, porque todos lo eran, y «Para repuestos» lo dice la luz
+  roja. Desde el 16 dic entran también los remanufacturados: la ficha dice
+  cuál es (`docs/estrategia.md`, pregunta 31).
 - **En la hoja de vida**, la luz arriba, los testigos debajo y después **el
   informe del motor**, como el de la subasta: el video, las lecturas, la placa
   de fábrica y los papeles.

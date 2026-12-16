@@ -15,8 +15,8 @@ etapa 2 (el dueño: «lo primero es encontrar un nombre»).
   NPR. Venden también partes de motor, cajas y diferenciales, y después otras
   cosas. Los repuestos se venden si el cliente los necesita y los hay; por
   ahora todo es diésel, y más adelante pueden entrar repuestos de vehículos
-  de gasolina. Todo es usado (11 dic: «son usados todos»; si siguen los
-  remanufacturados, §12).
+  de gasolina. Todo es usado (11 dic: «son usados todos»); el 16 dic entraron
+  también los remanufacturados (`docs/estrategia.md`, pregunta 31).
 - Cada motor llega distinto —encendido, sin encender o que no gira; completo
   o incompleto; usado o remanufacturado— y no todos tienen garantía: cada uno
   debe decir en qué estado está.

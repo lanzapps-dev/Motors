@@ -587,6 +587,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 32. **¿Se recibe el motor viejo como parte de pago?** (a) No en la página;
     si lo hacen, con el asesor. (b) Sí: se ofrece al separar y el equipo
     dice cuánto vale.
+    **Escogió la (b), el 16 dic.**
 33. **¿Con qué países arranca la página?** (a) Colombia, con el pago y el
     envío en la página; en los demás se ven los motores y se separa con un
     asesor por WhatsApp, en dólares. (b) Colombia y EE. UU. (c) Todos los

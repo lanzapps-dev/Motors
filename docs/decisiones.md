@@ -1332,3 +1332,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     reconstruyó. Cambia lo dicho el 11 dic («todo es usado»): el motor dice
     si es usado o remanufacturado, y ya no basta con que «Usado» salga de
     la ficha (`docs/estado.md` §3).
+32. **¿Se recibe el motor viejo como parte de pago?** «Sí, se ofrece al
+    separar» (la recomendada era no hacerlo en la página): el cliente dice
+    qué motor tiene, y el vendedor —la importadora o el aliado— dice
+    cuánto le da por él.
