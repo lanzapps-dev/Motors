@@ -1413,3 +1413,11 @@ una por una, como siempre, y cada respuesta se apunta aquí.
 Afecta a: `docs/estrategia.md` §12 y, con lo que conteste, la página, las
 cuentas, el CRM y la app.
 
+
+Los tres datos que faltaban de §11:
+
+- **Las marcas, para el radar (dato 10):** las cuatro que se le ofrecieron:
+  Cummins, Isuzu, Caterpillar y Detroit Diesel; los modelos de cada una
+  salen del inventario. De las de Europa y China escribió: «estas no las
+  publiquemos, quizas volvo pero no es mucho». El radar arranca con las
+  cuatro; Volvo puede entrar después, si él lo dice.

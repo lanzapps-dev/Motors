@@ -635,6 +635,7 @@ desde el 16 dic, para seleccionar donde se pueda.
   o no: los números de las cuentas no van aquí).
   **Las dos, ya están (16 dic).**
 - La lista de marcas y modelos que manejan, para el radar.
+  **Cummins, Isuzu, Caterpillar y Detroit Diesel (16 dic); Europa y China, no.**
 - A qué países envían hoy.
 - Si ya hay negocios que serían los primeros aliados: cuántos y en qué
   ciudades.
