@@ -754,6 +754,7 @@ que no sea así se cambia.
     pasa con su 30 %?** (a) Lo pierde, porque cubre la compra y el viaje: se le
     dice antes de pagar, y lo revisa el abogado. (b) Se le devuelve cuando el
     motor se venda a otro, menos el viaje. (c) Se le devuelve todo.
+    **Escogió la (a), el 16 dic.**
 46. **¿Cómo se recibe el motor viejo como parte de pago?** (a) El vendedor lo
     valora con fotos antes; lo recoge el camión que lleva el nuevo, y su valor,
     menos ese viaje, se descuenta del resto. (b) El cliente lo lleva a la

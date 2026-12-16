@@ -1471,3 +1471,6 @@ Las 29 dudas:
 - **44. La fecha que se promete:** «La de cada motor, +2 semanas», la
   recomendada: el equipo calcula la llegada y la página suma dos semanas de
   margen.
+- **45. Si se arrepiente de un encargo ya comprado:** «Lo pierde, avisado
+  antes», la recomendada: el 30 % cubre la compra y el viaje; se le dice
+  antes de pagar, y lo revisa el abogado.
