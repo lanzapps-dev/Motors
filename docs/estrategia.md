@@ -841,6 +841,7 @@ que no sea así se cambia.
     comprobante: el motor queda «Pago por revisar» y el equipo lo confirma en
     horas hábiles; si el pago no llega, se libera. (b) Solo cuando el equipo ve
     el dinero en la cuenta.
+    **Escogió la (a), el 16 dic.**
 64. **¿Quién pone y quién puede bajar los precios de lo nuestro?** (a) Solo el
     dueño: los vendedores venden al precio de la página. (b) El dueño, y los
     vendedores pueden bajar hasta un tope que él fija. (c) El dueño y un

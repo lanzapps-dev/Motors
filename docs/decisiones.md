@@ -1521,3 +1521,6 @@ Las 29 dudas:
 - **62. A quien preguntó y no separó:** «Sí, dos veces», la recomendada: un
   mensaje al día siguiente y otro a la semana, con lo que preguntó y lo que
   hay; si dice que no, nunca más.
+- **63. Quien separa por transferencia:** «Al subir el comprobante», la
+  recomendada: el motor queda «Pago por revisar» y el equipo lo confirma en
+  horas hábiles; si el pago no llega, se libera.
