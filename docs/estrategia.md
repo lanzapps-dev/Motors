@@ -547,6 +547,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) Cinco, cada uno con su fecha y una foto cuando la hay: Comprado ·
     Embarcado · En aduana · En bodega · Entregado. (b) Solo «En camino» y la
     fecha en que llega. (c) Más detalle: la naviera y el contenedor.
+    **Escogió la (a), el 16 dic.**
 
 ### El encargo.
 

@@ -1285,3 +1285,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     recomendada: se lo lleva con su luz nueva y su precio nuevo, se le
     busca otro, o se le devuelve todo, también el envío, porque es por
     causa del motor.
+23. **¿Qué pasos del viaje se cuentan?** «Cinco pasos», la recomendada:
+    Comprado · Embarcado · En aduana · En bodega · Entregado, cada uno con
+    su fecha y una foto cuando la hay, en el panel de quien lo separó o lo
+    encargó.
