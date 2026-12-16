@@ -432,6 +432,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    —vende, instala o las dos— y un solo sello. (b) Dos programas, con dos
    sellos.
    **Contestó con sus palabras el 16 dic: los aliados son bodegas.**
+   **5b: los talleres no se recomiendan; talleres y mecánicos, con beneficios.**
 
 ### El registro y los precios.
 
@@ -439,6 +440,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    (a) Cuatro: Tengo un taller · Soy mecánico · Tengo camiones · Vendo
    motores o repuestos. (b) Cinco: lo mismo, con las empresas de flota
    aparte. (c) Otros.
+   **Contestada con la 5b el 16 dic.**
 7. **¿Cómo se verifica a un taller y a un mecánico para darles su precio?**
    (a) El taller, con su RUT o su registro en la Cámara de Comercio y una
    foto del taller; el mecánico sin RUT, con su cédula, una foto trabajando

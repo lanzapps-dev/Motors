@@ -1027,3 +1027,20 @@ preguntas. Lo que escogió, con las palabras de la opción:
    talleres, los mecánicos y los dueños de motores son clientes; los
    talleres compran para sus clientes. Se le preguntó qué pasa con el
    «taller aliado» del plan (5b).
+
+   **5b. Y el «taller aliado» del plan:** no escogió ninguna de las
+   opciones; escribió:
+
+   > «no los talleres no son recomendados, pues no sabemos de la man o de
+   > obra de nadie ni podemos dar garantia de eso, es soloq ue si se
+   > inscriben van a obtener algunos descuentos y beneficios igual que
+   > mecanicos, saca a los dueños, por que se inscriben normalmente, solo
+   > los mecanicos y talleres van a tener beneficios, se les hace un
+   > formulario para que se inscriban»
+
+   Se entendió: los talleres no se recomiendan —ni en un mapa, ni con un
+   sello—, porque no sabemos de la mano de obra de nadie ni podemos
+   garantizarla. Los talleres y los mecánicos que se inscriben, con un
+   formulario, reciben descuentos y beneficios; los dueños se registran
+   normal, sin beneficios. Con esto queda contestada también la 6, qué se
+   elige al registrarse.
