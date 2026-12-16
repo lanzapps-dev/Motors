@@ -568,6 +568,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 27. **¿Qué se puede encargar?**
     (a) Motores desde EE. UU., como dijo el dueño; lo demás, después. (b)
     Motores y lo demás desde el principio. (c) También desde Europa y China.
+    **Escogió la (b), el 16 dic.**
 
 ### Lo que estaba pendiente y toca la página.
 

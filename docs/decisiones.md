@@ -1314,3 +1314,6 @@ preguntas. Lo que escogió, con las palabras de la opción:
 26. **¿Quién escoge el motor?** «El cliente», la recomendada: entre los
     que se consiguieron, con lo que se sabe de cada uno (su prueba, sus
     papeles) y su precio puesto en su ciudad.
+27. **¿Qué se puede encargar?** «Motores y lo demás» (la recomendada era
+    solo motores al principio): desde el principio se pueden encargar
+    motores, cajas, diferenciales y partes, de EE. UU.
