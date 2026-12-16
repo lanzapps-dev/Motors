@@ -519,10 +519,12 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
 
 ## 12 · Preguntas.
 
-Se hacen una por una en el chat, con opciones (el dueño, 4 dic: «las
-preguntas me las puedes ir lanzando aca como hacemos siempre»; 16 dic: «hazme
-una por una con las opciones recomendadas como siempre»). Lo contestado queda
-en `docs/decisiones.md` y en este plan.
+Se hacen una por una en el chat, con opciones para seleccionar y la
+recomendada primero (el dueño, 4 dic: «las preguntas me las puedes ir
+lanzando aca como hacemos siempre»; 16 dic: «hazme una por una con las
+opciones recomendadas como siempre» y «no me pongas a escribir a menos que la
+respuesta sea otra»). Lo contestado queda en `docs/decisiones.md` y en este
+plan.
 
 **Contestadas el 4 dic** (16): los estados de un motor, quién graba el video,
 qué motores llevan garantía y cuánto dura, qué más venden, dónde está

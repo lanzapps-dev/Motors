@@ -956,16 +956,23 @@ Afecta a: `docs/estrategia.md` (nuevo), `docs/estado.md`, `docs/plan.md`
 
 ---
 
-## 16 dic 2026 · Las preguntas, una por una
+## 16 dic 2026 · Las preguntas, una por una y para seleccionar
 
 **Lo que dijo**, al recibir juntas las 36 preguntas de la estrategia de la
 página y sus doce datos:
 
 > «hazme una por una con las opciones recomendadas como siempre»
 
+Y, al ver la primera escrita en el chat:
+
+> «pero con opciones que solo sea seleccionar no me pongas a escribir a menos
+> que la respuesta sea otra»
+
 **Lo que se hizo:** se le hacen una por una, en el orden de
-`docs/estrategia.md` §11, cada una con sus opciones y la recomendada
-primero; cada respuesta se apunta aquí el mismo día, y con ella se corrige la
-estrategia. Queda así en `CLAUDE.md` §3 para todas las preguntas que vengan.
+`docs/estrategia.md` §11, en la ventana de preguntas: cada una con sus
+opciones para seleccionar, la recomendada primero, y «Otra» solo para cuando
+su respuesta no esté. Cada respuesta se apunta aquí el mismo día, y con ella
+se corrige la estrategia. Queda así en `CLAUDE.md` §3 para todas las
+preguntas que vengan.
 
 Afecta a: `CLAUDE.md` §3, `docs/plan.md` §12 y `docs/estrategia.md` §11.

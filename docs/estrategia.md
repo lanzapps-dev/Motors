@@ -397,9 +397,9 @@ viaje con su foto y grabar la prueba, también la del aliado.
 ## 11 · Las preguntas.
 
 Para hacer la página de una sola vez. **La (a) es siempre la recomendada.**
-Se le hacen una por una, en este orden (16 dic: «hazme una por una con las
-opciones recomendadas como siempre»), y cada respuesta se apunta aquí y en
-`docs/decisiones.md` el mismo día.
+Se le hacen una por una, en este orden y con opciones para seleccionar (16
+dic: «hazme una por una con las opciones recomendadas como siempre»), y cada
+respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 
 ### Los aliados.
 
