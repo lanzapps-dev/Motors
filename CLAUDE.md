@@ -87,8 +87,8 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 5. La página web — **su estrategia, en propuesta desde el 16 dic**
    (`docs/estrategia.md`): lo que dice del origen, los motores propios y los
    aliados certificados; el registro, separar, el seguimiento y el encargo;
-   y 36 preguntas que esperan al dueño. Con sus respuestas, se construye una
-   vez.
+   sus 36 preguntas, contestadas el 16 dic, y las dudas que quedan (§12),
+   que se le hacen una por una. Con todo contestado, se construye una vez.
 6. El CRM.
 7. La app.
 8. Publicar todo.

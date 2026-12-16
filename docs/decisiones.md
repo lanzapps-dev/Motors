@@ -26,7 +26,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   también las de abajo que tocan la página: la lista de marcas, la consulta,
   solo diésel, el VIN, los remanufacturados, la frase y lo que falta del
   negocio. Se le hacen una por una, y con sus respuestas la página se
-  construye una vez.
+  construye una vez. El 16 dic contestó las 36 y pidió que se analizara
+  todo y se le hicieran las dudas que quedan —del negocio, la página, las
+  cuentas y el CRM—: están en `docs/estrategia.md` §12.
 - **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
   Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
   todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
@@ -1391,3 +1393,23 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
 - **Pasarela de pagos y cuenta a nombre del negocio:** «Las dos»: ya
   están las dos. Los números de las cuentas no se escriben en ningún
   archivo.
+
+---
+
+## 16 dic 2026 · Las dudas que quedan
+
+Al ver apuntado el dato 9 de la estrategia, pidió:
+
+> «ahora analiza todo y si tienes mas dudas me las haces, sobre el negocio y
+> luego me las puedes hacer sobre la funcionalidad de la pagina el usuario de
+> clientes, o el crm donde vamos a recibir todas las consultas separaciones y
+> todo el proceso de ventas»
+
+Leído todo, las dudas están en `docs/estrategia.md` §12: los tres datos que
+faltan de §11, lo que sale de lo ya decidido —para que lo corrija si no es así—
+y 29 preguntas, del negocio, de la página, de las cuentas y del CRM. Se le hacen
+una por una, como siempre, y cada respuesta se apunta aquí.
+
+Afecta a: `docs/estrategia.md` §12 y, con lo que conteste, la página, las
+cuentas, el CRM y la app.
+

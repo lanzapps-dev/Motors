@@ -642,6 +642,185 @@ desde el 16 dic, para seleccionar donde se pueda.
 
 ---
 
+## 12 · Las dudas que quedan.
+
+**Pedido del dueño del 16 dic**, al ver apuntado el dato 9 de §11:
+
+> «ahora analiza todo y si tienes mas dudas me las haces, sobre el negocio y
+> luego me las puedes hacer sobre la funcionalidad de la pagina el usuario de
+> clientes, o el crm donde vamos a recibir todas las consultas separaciones y
+> todo el proceso de ventas»
+
+Leído todo —esta estrategia con sus 36 respuestas y sus datos, el plan, la luz
+de cada motor, los repuestos y las decisiones—, queda esto: los tres datos que
+faltan de §11 (las marcas, los países y cuántos aliados); lo que sale solo de lo
+ya decidido, para que lo corrija si no es así; y 29 dudas, primero las del
+negocio y después las de la página, las cuentas y el CRM. Se le hacen una por
+una y para seleccionar, como siempre: la (a) es la recomendada, salvo en los
+datos, que no la llevan. Cada respuesta se apunta aquí y en `docs/decisiones.md`
+el mismo día, y al final §2 a §10 se reescriben una vez, con todo.
+
+### Lo que sale de lo ya decidido.
+
+No va una por una porque se deduce de sus respuestas: se le enseña junto, y lo
+que no sea así se cambia.
+
+- **El 5 % del mecánico sale de la separación**: separa con el 10 % y paga el
+  mismo resto, y el vendedor recibe siempre su 85 % (pregunta 11).
+- **El envío se paga con la separación**, en el mismo pago, y se devuelve si se
+  arrepiente antes de que salga (pregunta 13).
+- **Lo que viene en camino se queda separado hasta que llega, y una semana
+  más**, para verlo encender y despacharlo (preguntas 14 y 20).
+- **La garantía es la misma para todos**: de 1 a 3 meses, por escrito y solo en
+  los que encienden (4 dic), también en los remanufacturados y en los de los
+  aliados; la hoja de vida dice qué piezas se cambiaron (preguntas 4 y 36).
+- **Con el motor viejo como parte de pago**, la separación es el 15 % del precio
+  entero, y lo que vale el viejo se descuenta del resto (pregunta 32).
+- **Lo de un aliado lo enseña él**: su video y la videollamada antes de
+  despacharlo (pregunta 2). Lo nuestro, la bodega.
+- **Los encargos son de la importadora**, y los contesta la gente de Florida
+  desde el CRM, con el reloj de las 48 horas hábiles (pregunta 24). Al
+  contestar, el equipo escribe cuánto costaría ese motor disponible, y la página
+  calcula el 20 % menos (pregunta 25).
+- **Los formularios, cortos** (pregunta 7: «tu mira cuales» y «no los
+  compliquemos»): el mecánico, su nombre, su ciudad, cuántos años lleva y las
+  marcas que más trabaja; el taller, su nombre, su ciudad y su dirección,
+  cuántos trabajan ahí y las marcas que atiende. Los dueños de camiones no
+  llenan nada (5b).
+- **«Mira tu motor», gratis y sin registrarse** (11 dic).
+- **Los papeles de cada motor**, los que dice su testigo, se descargan desde
+  «Mis motores».
+- **Lo de la importadora dice «De Motorigen»** y, en su ficha, quién lo vende y
+  lo factura, con su NIT, como pide la ley (§9; pregunta 17).
+- **El precio que se ve es el que se paga**, todo incluido, y lo pone cada
+  vendedor (11c).
+- **El mecánico ve de los clientes de su enlace** solo el nombre, la ciudad y el
+  motor.
+- **Cada venta sigue los pasos decididos**: consulta, separado, lo ve encender,
+  despachado, entregado y pagado, y la garantía activa si la tiene.
+
+### Del negocio.
+
+37. **¿Cómo se ven los precios de un motor?** Los aliados suelen tener tres: sin
+    probar, prendido y con garantía (pregunta 11). (a) Hasta tres en cada motor,
+    en los de los aliados y en los nuestros: el cliente escoge, y la luz dice
+    cómo está hoy. (b) Hasta tres solo en los de los aliados; los nuestros
+    llevan uno. (c) Uno solo, el de cómo está hoy: si después se prueba o se le
+    da garantía, el precio cambia.
+38. **¿Cómo se paga el resto?** (a) Al vendedor, como él lo reciba —una
+    transferencia a la cuenta que verificó en Motorigen o efectivo en su
+    bodega—, y los dos confirman en la página que se pagó: así arranca la
+    garantía y se le paga al mecánico. (b) Siempre por la página, y la pasarela
+    se lo pasa al vendedor, cobrando su comisión sobre todo el valor. (c) Solo
+    por transferencia a la cuenta verificada, con el comprobante en la página.
+39. **¿Cuándo ve el cliente el teléfono y la dirección de un aliado?** (a) Al
+    separar. Antes ve su ciudad, su sello y su luz, y pregunta por el WhatsApp
+    de Motorigen: así no le compran por fuera, y la comisión no se pierde. (b)
+    Siempre, desde el principio, confiando en que el aliado pague su comisión.
+40. **¿Y si un aliado vende por fuera un motor que ya estaba separado?** (a) Al
+    cliente se le devuelve todo y se le ofrece otro; el aliado paga la comisión
+    igual y, a la segunda vez, pierde el sello. (b) Al cliente se le devuelve
+    todo, y el aliado pierde el sello a la primera. (c) Al cliente se le
+    devuelve todo, y al aliado, una advertencia.
+41. **Si el motor de un aliado llega distinto de lo dicho y el cliente pide que
+    le devuelvan todo, envío incluido, ¿quién lo paga?** (a) El aliado:
+    Motorigen le devuelve al cliente de una vez y se lo cobra al aliado. (b)
+    Motorigen, como costo de la confianza.
+42. **Un motor de un aliado va a otra ciudad: ¿quién lo despacha y cobra el
+    envío?** (a) La transportadora de Motorigen, con la misma tabla, el mismo
+    seguro y el viaje a la vista; vale el 20 % de mecánicos y talleres. (b) El
+    aliado, con la suya y su precio, que la página dice antes de separar.
+43. **Hoy, cuando un motor llega a otra ciudad, ¿cómo se asegura que el cliente
+    pague el resto antes de bajarlo?** Es un dato: no lleva recomendada. (a) El
+    conductor espera a que se confirme el pago. (b) La transportadora cobra
+    contraentrega y gira el dinero. (c) Hoy se paga todo antes de despacharlo.
+44. **¿Qué fecha de llegada se promete en lo que viene en camino y en lo
+    encargado?** Si se pasa, la ley le da al cliente derecho a que le devuelvan
+    todo (§9). (a) La de cada motor, que calcula el equipo, con dos semanas de
+    margen. (b) Siempre ocho semanas desde la compra. (c) Siempre seis.
+45. **Si quien encargó se arrepiente después de que se compró su motor, ¿qué
+    pasa con su 30 %?** (a) Lo pierde, porque cubre la compra y el viaje: se le
+    dice antes de pagar, y lo revisa el abogado. (b) Se le devuelve cuando el
+    motor se venda a otro, menos el viaje. (c) Se le devuelve todo.
+46. **¿Cómo se recibe el motor viejo como parte de pago?** (a) El vendedor lo
+    valora con fotos antes; lo recoge el camión que lleva el nuevo, y su valor,
+    menos ese viaje, se descuenta del resto. (b) El cliente lo lleva a la
+    bodega, y ahí se valora.
+47. **¿Cómo les llegan hoy los clientes?** Es un dato, y puede ser más de uno:
+    el voz a voz del gremio, WhatsApp, Facebook y Marketplace, Instagram o
+    TikTok, Google u otro.
+
+### La página.
+
+48. **Después de los nuestros, ¿en qué orden salen los motores de los aliados?**
+    (a) Del más barato puesto en su ciudad —el precio más el envío—: así
+    compiten de verdad (11b). (b) Del más cerca al más lejos. (c) El cliente
+    escoge; de entrada, el más cerca.
+49. **¿Cuándo se crea la cuenta del cliente?** (a) Al separar o encargar: su
+    número y un código por WhatsApp, sin contraseña; antes, todo se ve sin
+    cuenta. (b) Antes, con un registro aparte. (c) Con correo y contraseña.
+50. **¿Mecánicos y talleres ven lo que llega antes que los demás?** (a) Sí, 24
+    horas antes: es uno de sus beneficios, con su precio y «Avísame cuando
+    llegue». (b) No: todos al tiempo. (c) Sí, 48 horas antes.
+51. **¿Los motores vendidos se quedan a la vista?** (a) Una semana, con
+    «Vendido», y su hoja de vida siempre, por su QR: se ve que se vende, sin
+    inventar nada. (b) Salen de la vitrina al venderse; la hoja de vida sigue
+    por su QR.
+
+### Las cuentas: del cliente, del mecánico y del aliado.
+
+52. **¿Cuánto dura el enlace de un mecánico?** Lo que compre un cliente que
+    llegó por él le deja su 5 % (pregunta 10). (a) 30 días desde que el cliente
+    lo abre, y se renueva si lo vuelve a abrir. (b) Para siempre: ese cliente
+    queda suyo. (c) Solo esa visita.
+53. **¿Cada cuánto se les paga a mecánicos y talleres lo de su enlace?** (a)
+    Cada semana, los viernes, lo de los motores ya entregados y pagados. (b) Al
+    día siguiente de cada entrega. (c) Cada mes.
+54. **¿Un taller puede tener a varias personas en su cuenta?** (a) Sí: el dueño
+    del taller invita a sus mecánicos con su número, y ve todo lo del taller.
+    (b) No: una cuenta, un número.
+55. **¿Cómo se mantiene al día lo que publica un aliado?** Si vende por fuera y
+    no lo quita, alguien separa un motor que ya no está. (a) Cada semana
+    confirma con un toque lo que sigue; lo que no confirma se oculta hasta que
+    lo haga. (b) Se confía en que lo quite al venderlo.
+56. **Cuando separan un motor de un aliado, ¿cuánto tiene él para confirmar que
+    lo tiene?** (a) 2 horas hábiles; si no confirma, al cliente se le devuelve
+    todo y se le ofrece otro. (b) 24 horas. (c) Sin tiempo fijo.
+
+### El CRM: las consultas, las separaciones y la venta.
+
+57. **¿Quiénes van a usar el CRM?** Es un dato, y puede ser más de uno: el
+    dueño, los vendedores, la bodega y las pruebas, la gente de Florida, la
+    contabilidad u otros.
+58. **¿Cómo se reparten las consultas que llegan?** (a) Por turno, una a cada
+    vendedor, y el dueño lo ve todo. (b) Las ve todo el equipo, y la toma el
+    primero. (c) Por ciudad o por zona.
+59. **¿Con qué número de WhatsApp atiende Motorigen?** (a) El del negocio de
+    hoy, que los clientes ya conocen, conectado al CRM sin dejar de usarlo en el
+    celular. (b) Uno nuevo, solo para Motorigen.
+60. **¿Un asistente contesta primero por WhatsApp?** (a) Sí: contesta al momento
+    lo que dice la página —qué hay, el precio, cómo separar— y pasa a una
+    persona en lo demás. (b) No: solo personas. (c) Más adelante.
+61. **¿Cuál es el horario de atención?** Es un dato: de él salen las horas
+    hábiles de los encargos y de los aliados. (a) Lunes a viernes, de 8 a 6. (b)
+    Lunes a sábado, de 8 a 6. (c) Otro.
+62. **A quien preguntó y no separó, ¿se le escribe después?** (a) Sí: un mensaje
+    al día siguiente y otro a la semana, con lo que preguntó y lo que hay; si
+    dice que no, nunca más. (b) Solo el vendedor, a mano, si quiere. (c) No.
+63. **Quien separa por transferencia, ¿cuándo queda separado?** (a) Al subir el
+    comprobante: el motor queda «Pago por revisar» y el equipo lo confirma en
+    horas hábiles; si el pago no llega, se libera. (b) Solo cuando el equipo ve
+    el dinero en la cuenta.
+64. **¿Quién pone y quién puede bajar los precios de lo nuestro?** (a) Solo el
+    dueño: los vendedores venden al precio de la página. (b) El dueño, y los
+    vendedores pueden bajar hasta un tope que él fija. (c) El dueño y un
+    encargado.
+65. **¿El CRM hace las facturas de la importadora?** (a) No: la importadora
+    sigue con su programa de facturación, y el CRM guarda la factura de cada
+    venta. (b) Sí, conectado a su programa.
+
+---
+
 ## Fuentes.
 
 - [Ley 1480 de 2011, el Estatuto del Consumidor](http://www.secretariasenado.gov.co/senado/basedoc/ley_1480_2011.html),

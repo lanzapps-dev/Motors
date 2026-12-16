@@ -349,7 +349,7 @@ donde la van a abrir.
   conseguimos—, separar con un solo botón y pagar el resto al recibirlo, el
   viaje de lo que viene en cinco estaciones, el encargo con su tiempo para
   confirmar, el registro con su tipo de usuario y los aliados certificados.
-  Espera las respuestas del dueño a sus 36 preguntas.
+  Las 36 preguntas, contestadas el 16 dic; las dudas que quedan, en su §12.
 - **La portada cuenta un viaje**: el de un motor real del inventario, de su
   origen a su camión —llega, se prueba frente a la cámara, recibe su placa,
   viaja y se instala—, contado al bajar por la página y con sus datos de
@@ -460,8 +460,8 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
 | 3 | El logo | Elegido el 16 dic, entre tres conceptos: la placa de origen; ese día aprobó también la luz de cada motor y el color (`docs/estado.md`). Faltan el abogado de marcas y los archivos finales. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
-| 5 | La página web | Las respuestas a las preguntas de su estrategia (`docs/estrategia.md` §11), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
-| 6 | El CRM | Quién del equipo usa qué. |
+| 5 | La página web | Las respuestas a las preguntas de su estrategia (`docs/estrategia.md` §11, ya contestadas, y §12), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
+| 6 | El CRM | Quién del equipo usa qué, y sus dudas (`docs/estrategia.md` §12). |
 | 7 | La app | Las cuentas de Apple y Google de la empresa. |
 | 8 | Publicar todo | Las cuentas de los servicios a nombre de la empresa. |
 
@@ -540,7 +540,8 @@ todas en `docs/estrategia.md` §11):
 - De dónde salen: subastas, proveedores de usados, fábricas (la hoja de vida).
 - A qué países envían hoy y en qué orden se llega a los demás (la página).
 - Si reciben el motor viejo como parte de pago (la página y el CRM).
-- Cómo llegan hoy los clientes (el mercadeo).
+- Cómo llegan hoy los clientes (el mercadeo): es la pregunta 47 de
+  `docs/estrategia.md`.
 - Una marca, de cualquier rubro, que el dueño admire por cómo se ve (el logo).
 - Si siguen los remanufacturados: el 4 dic marcó «Remanufacturado» como un
   estado y el 11 dic dijo «son usados todos» (las marquitas, la hoja de
