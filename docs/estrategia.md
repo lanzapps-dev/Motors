@@ -828,6 +828,7 @@ que no sea así se cambia.
 60. **¿Un asistente contesta primero por WhatsApp?** (a) Sí: contesta al momento
     lo que dice la página —qué hay, el precio, cómo separar— y pasa a una
     persona en lo demás. (b) No: solo personas. (c) Más adelante.
+    **Escogió la (a), el 16 dic.**
 61. **¿Cuál es el horario de atención?** Es un dato: de él salen las horas
     hábiles de los encargos y de los aliados. (a) Lunes a viernes, de 8 a 6. (b)
     Lunes a sábado, de 8 a 6. (c) Otro.

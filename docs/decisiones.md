@@ -1512,3 +1512,6 @@ Las 29 dudas:
   cada vendedor, y él lo ve todo.
 - **59. El número de WhatsApp:** «El de hoy», la recomendada: el que los
   clientes ya conocen, conectado al CRM sin dejar de usarlo en el celular.
+- **60. El asistente de WhatsApp:** «Sí, y pasa a una persona», la
+  recomendada: contesta al momento lo que dice la página —qué hay, el
+  precio, cómo separar— y pasa a una persona en lo demás.
