@@ -500,6 +500,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     (a) Sí, en pesos: la ley dice que se paga el precio anunciado, y el
     riesgo del dólar va dentro del precio. (b) Se fija al llegar, con el
     dólar de ese día, si el abogado lo permite.
+    **Contestó con sus palabras el 16 dic: todo en pesos, fijo al separar.**
 16. **¿Cómo se paga?**
     (a) Por una pasarela de pagos (el servicio que cobra en línea) con PSE,
     tarjeta, Nequi y Bre-B, y también por transferencia; siempre a cuentas a

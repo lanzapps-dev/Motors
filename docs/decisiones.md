@@ -1241,3 +1241,14 @@ preguntas. Lo que escogió, con las palabras de la opción:
     alcanza para verlo por videollamada o en la bodega, y despacharlo. Si
     se vence, el motor se libera y se le devuelve la separación. Mientras
     tanto sale como «Separado» en la lista y nadie más lo puede separar.
+15. **¿El precio queda fijo el día en que se separa?** No escogió;
+    escribió:
+
+    > «todo en pesos, mejor, mientras que se anuncia en pesos cuando lo
+    > lancemos en otros paises pues se ajustan los precios al mercado de
+    > ese pais y no del dolar»
+
+    Se entendió: todo en pesos, el precio que se anuncia, y queda fijo; el
+    riesgo del dólar va dentro del precio. Cuando la página llegue a otros
+    países, los precios se ponen según el mercado de cada país, no según el
+    dólar. Toca también la pregunta 33.
