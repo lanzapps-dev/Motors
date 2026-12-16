@@ -633,6 +633,7 @@ desde el 16 dic, para seleccionar donde se pueda.
   lo que paga el cliente al separar (contestado el 16 dic, pregunta 11).
 - Si ya tienen pasarela de pagos y cuentas a nombre de la empresa (solo sí
   o no: los números de las cuentas no van aquí).
+  **Las dos, ya están (16 dic).**
 - La lista de marcas y modelos que manejan, para el radar.
 - A qué países envían hoy.
 - Si ya hay negocios que serían los primeros aliados: cuántos y en qué

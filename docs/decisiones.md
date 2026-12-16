@@ -1388,3 +1388,6 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
   días a la mayoría de ciudades.
 - **El descuento del envío para mecánicos y talleres:** escribió «20%»: el
   20 % menos en el envío (la recomendada era el mismo 5 %).
+- **Pasarela de pagos y cuenta a nombre del negocio:** «Las dos»: ya
+  están las dos. Los números de las cuentas no se escriben en ningún
+  archivo.
