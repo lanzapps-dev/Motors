@@ -1327,3 +1327,8 @@ preguntas. Lo que escogió, con las palabras de la opción:
     escribe el serial o el VIN, o sube la foto de la placa, y la página
     reconoce la marca. Debajo, las marcas que se consultan; las de poca
     información, en gris, como él propuso el 15 dic.
+31. **¿Siguen los remanufacturados?** «También remanufacturados» (la
+    recomendada era solo usados): entran, con su etiqueta aparte y quién lo
+    reconstruyó. Cambia lo dicho el 11 dic («todo es usado»): el motor dice
+    si es usado o remanufacturado, y ya no basta con que «Usado» salga de
+    la ficha (`docs/estado.md` §3).

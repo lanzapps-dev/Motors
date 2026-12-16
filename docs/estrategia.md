@@ -583,6 +583,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     **Escogió la (a), el 16 dic.**
 31. **¿Siguen los remanufacturados?** (a) No: todos son usados, como dijo
     el 11 dic. (b) Sí, también.
+    **Escogió la (b), el 16 dic.**
 32. **¿Se recibe el motor viejo como parte de pago?** (a) No en la página;
     si lo hacen, con el asesor. (b) Sí: se ofrece al separar y el equipo
     dice cuánto vale.
