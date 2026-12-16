@@ -538,6 +538,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
     allá y se confirma al llegar. (b) No: se prueban al llegar, y mientras
     vienen la luz está apagada. (c) A veces: la luz se prende solo aquí, y
     lo de allá se dice como un dato.
+    **Escogió la (a), el 16 dic.**
 22. **¿Y si llega peor de lo que se sabía cuando se separó o se encargó?**
     (a) El cliente decide: se lo lleva con su luz nueva y su precio nuevo, o
     se le devuelve todo. (b) Se le devuelve todo, sin escoger.

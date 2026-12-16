@@ -1277,3 +1277,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     recomendada: con su luz apagada («Por probar»), su origen, la fecha en
     que llega y su precio; se separan con el 15 %, y se pueden vender antes
     de que lleguen.
+21. **¿Se prueban en EE. UU. antes de embarcarlos?** «Sí, si allá hay
+    quién», la recomendada: con nuestras reglas, el video sin cortes y el
+    serial a la vista; la luz se prende allá y se confirma al llegar, para
+    vender con más confianza mientras viene.
