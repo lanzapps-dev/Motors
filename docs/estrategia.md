@@ -729,6 +729,7 @@ que no sea así se cambia.
     igual y, a la segunda vez, pierde el sello. (b) Al cliente se le devuelve
     todo, y el aliado pierde el sello a la primera. (c) Al cliente se le
     devuelve todo, y al aliado, una advertencia.
+    **Escogió la (a), el 16 dic.**
 41. **Si el motor de un aliado llega distinto de lo dicho y el cliente pide que
     le devuelvan todo, envío incluido, ¿quién lo paga?** (a) El aliado:
     Motorigen le devuelve al cliente de una vez y se lo cobra al aliado. (b)

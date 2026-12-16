@@ -1440,3 +1440,7 @@ Las 29 dudas:
 - **39. El teléfono y la dirección de un aliado:** «Al separar», la
   recomendada. Antes, el cliente ve su ciudad, su sello y su luz, y pregunta
   por el WhatsApp de Motorigen: así no le compran por fuera.
+- **40. Si un aliado vende por fuera un motor separado:** «Paga la comisión
+  igual», la recomendada. Al cliente se le devuelve todo y se le ofrece
+  otro; el aliado paga la comisión igual y, a la segunda vez, pierde el
+  sello.
