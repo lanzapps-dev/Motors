@@ -101,7 +101,7 @@ las que dijo «No»). **Todos los datos son de muestra**: el serial 00000000, el
 VIN de diecisiete ceros, los precios en X, las lecturas, el NIT, los negocios
 («Negocio de muestra 1, 2 y 3»), las ciudades y las distancias. Y todo es
 diésel —Cummins e Isuzu—, lo recomendado mientras él decide si se abre la
-gasolina.
+gasolina. El 16 dic escogió solo diésel (`docs/estrategia.md`, pregunta 28).
 
 | Imagen | Qué enseña |
 |---|---|
@@ -110,7 +110,7 @@ gasolina.
 | 13 · La hoja de vida | El ISX15 con luz verde: la luz en un semáforo, con su regla; los testigos en grande; el video de la prueba; el informe del motor; y el camión de donde salió, con su VIN y lo que dice NMVTIS. |
 | 14 · El buscador de seriales | Por la foto de la placa, el serial o el VIN: lo que dice el motor, lo que dice el VIN del camión, cada dato con su fuente, y el motor de la bodega que se le parece. |
 | 15 · Los repuestos | Con la opción A de `docs/repuestos.md`: quién tiene un turbo para el ISX15 cerca de Bogotá, del más cerca al más lejos, cada pieza con su luz y cada negocio con su sello de certificado; y nuestra bodega, con envío. |
-| 16 · En el celular | La vitrina para quien no se ha registrado —la luz y el tablero, sin el precio—, la hoja de vida con su semáforo y los repuestos cerca. |
+| 16 · En el celular | La vitrina para quien no se ha registrado —la luz y el tablero, sin el precio, que desde el 16 dic lo ve todo el mundo—, la hoja de vida con su semáforo y los repuestos cerca. |
 
 Lo que se resolvió al dibujarla, que el texto de §3 no decía:
 

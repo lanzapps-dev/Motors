@@ -22,9 +22,13 @@ Y la tercera, el 15 dic: si con el serial se ve también el historial o la
 referencia, y si no, «mejor solo diésel» (§7). Y la cuarta, el mismo día: si
 se podrá revisar también la información de los Caterpillar y los Volvo (§8).
 
-**Estado: propuesta; espera la decisión del dueño.** Se construye en la etapa
-de la página web (`docs/plan.md` §6), y antes de lanzarlo lo revisa el abogado
-(§11 del plan).
+**Estado: lo pidió el 15 dic, con el radar** («quiero que tambien sea un
+buscador como un radar de motores»), **y el 16 dic decidió cómo se consulta**:
+en una sola casilla —el serial, el VIN o la foto de la placa—, solo diésel, con
+el VIN del camión cuando se sabe y, para empezar, Cummins, Isuzu, Caterpillar y
+Detroit Diesel (`docs/estrategia.md`, preguntas 28 a 30 y dato 10). Se construye
+en la etapa de la página web (`docs/plan.md` §6), y antes de lanzarlo lo revisa
+el abogado (§11 del plan).
 
 ---
 
@@ -86,10 +90,10 @@ Una sola caja en la página: **«Escriba el serial o el VIN.»**
    marquitas. Ahí está el negocio: el buscador le dice al mecánico qué motor
    necesita, y le enseña los nuestros.
 
-**Cómo gana público:** lo básico, gratis y sin registrarse. El informe
-completo, por WhatsApp; los precios, solo para talleres registrados, como ya
-se decidió (4 dic). Y cada consulta dice qué motores busca el gremio: lo que
-conviene traer.
+**Cómo gana público:** lo básico, gratis y sin registrarse. El informe completo,
+por WhatsApp; ~~los precios, solo para talleres registrados, como ya se decidió
+(4 dic)~~ los precios, para todos, desde el 16 dic (`docs/estrategia.md` §4). Y
+cada consulta dice qué motores busca el gremio: lo que conviene traer.
 
 ---
 
@@ -217,11 +221,14 @@ en persona.
   del carro.
 - **Se propone, para la hoja de vida**: pedir siempre el VIN del vehículo de
   donde sale cada motor que se compra en EE. UU. Con él, la hoja de vida
-  puede traer el informe de NMVTIS de ese vehículo. Espera el sí del dueño.
+  puede traer el informe de NMVTIS de ese vehículo. ~~Espera el sí del
+  dueño.~~ Lo aprobó el 16 dic, cuando se sabe (`docs/estrategia.md`,
+  pregunta 29).
 - **Lo que decide si entra la gasolina es el negocio.** El 11 dic el dueño
   dijo «mejor un solo nicho» y que la gasolina podía entrar más adelante, en
   repuestos; y el logo, elegido el 16 dic, lleva «MOTORES DIÉSEL
-  IMPORTADOS». Se le pregunta (15 dic, `docs/decisiones.md`).
+  IMPORTADOS». Se le preguntó (15 dic, `docs/decisiones.md`), y el 16 dic
+  escogió solo diésel (`docs/estrategia.md`, pregunta 28).
 
 ## 8 · Caterpillar y Volvo.
 
@@ -274,6 +281,11 @@ se certificó allá, con otras normas (§6).
 - **En la hoja de vida de cada motor que traemos, de cualquier marca**: la
   foto de la placa y la de la etiqueta y, si el dueño dice que sí, el VIN del
   camión de donde salió (§7).
+
+**Lo que decidió el 16 dic.** El radar arranca con Cummins, Isuzu, Caterpillar y
+Detroit Diesel; las marcas de Europa y de China no se publican, y Volvo quizás
+más adelante («estas no las publiquemos, quizas volvo pero no es mucho»;
+`docs/estrategia.md`, dato 10).
 
 ---
 

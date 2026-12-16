@@ -8,22 +8,21 @@ abogado confirme el nombre.
 
 - `propuesta/` — el logo en SVG, un formato de dibujo que se ve nítido en
   cualquier tamaño: `motorigen-horizontal.svg`, `motorigen-vertical.svg`,
-  `motorigen-compacto.svg`, `motorigen-simbolo.svg` y `motorigen-nombre.svg`.
-  Y `usos/`, una imagen por uso: la hoja del logo, la placa sobre el motor, el
-  celular, la camisa, la puerta del taller aliado, la página web y la caja de
-  importación. Y del 7 al 10, la primera línea de color y sus pantallas: la
-  vitrina, la hoja de vida de un motor y el celular (`docs/linea.md`), a la
-  que el dueño dijo «No» el 12 dic (`docs/estado.md`). Y del 11 al 16, la
-  segunda versión, con la luz de cada motor y sus cuatro testigos, que pidió
-  ver el 15 dic y aprobó el 16: la luz, la vitrina, la hoja de vida, el
-  buscador de seriales, los repuestos cerca y el celular (`docs/estado.md`
-  §5). Y el 17 y el 18,
-  solo en imagen, el inicio de la página y del app con el radar de motores
-  y la consulta por serial (`docs/decisiones.md`, 15 dic). Y del 19 al 24,
-  los tres conceptos de logo que se le dieron a elegir —la placa de origen,
-  la elegida; el bloque y la marca de embarque—, cada uno en su hoja, y los
-  tres en la caja, en el motor y en la pantalla (`docs/logo.md`, «Los tres
-  conceptos»).
+  `motorigen-compacto.svg`, `motorigen-simbolo.svg` y `motorigen-nombre.svg`. Y
+  `usos/`, una imagen por uso: la hoja del logo, la placa sobre el motor, el
+  celular, la camisa, la puerta del taller aliado (vieja desde el 16 dic), la
+  página web y la caja de importación. Y del 7 al 10, la primera línea de color
+  y sus pantallas: la vitrina, la hoja de vida de un motor y el celular
+  (`docs/linea.md`), a la que el dueño dijo «No» el 12 dic (`docs/estado.md`). Y
+  del 11 al 16, la segunda versión, con la luz de cada motor y sus cuatro
+  testigos, que pidió ver el 15 dic y aprobó el 16: la luz, la vitrina, la hoja
+  de vida, el buscador de seriales, los repuestos cerca y el celular
+  (`docs/estado.md` §5). Y el 17 y el 18, solo en imagen, el inicio de la página
+  y del app con el radar de motores y la consulta por serial
+  (`docs/decisiones.md`, 15 dic). Y del 19 al 24, los tres conceptos de logo que
+  se le dieron a elegir —la placa de origen, la elegida; el bloque y la marca de
+  embarque—, cada uno en su hoja, y los tres en la caja, en el motor y en la
+  pantalla (`docs/logo.md`, «Los tres conceptos»).
 - `herramientas/` — los programas que dibujan todo eso:
   - `logo_svg.py` dibuja el logo con las letras de `letras/` convertidas en
     trazos y lo guarda en `propuesta/`.

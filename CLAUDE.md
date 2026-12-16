@@ -85,11 +85,11 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    C, la marca de embarque—, del 19 al 24 en `marca/propuesta/usos/`
    (`docs/logo.md`, «Los tres conceptos»).
 4. El manual de marca.
-5. La página web — **su estrategia, en propuesta desde el 16 dic**
-   (`docs/estrategia.md`): lo que dice del origen, los motores propios y los
-   aliados certificados; el registro, separar, el seguimiento y el encargo;
-   sus 36 preguntas, contestadas el 16 dic, y las dudas que quedan (§12),
-   que se le hacen una por una. Con todo contestado, se construye una vez.
+5. La página web — **su estrategia, decidida el 16 dic** (`docs/estrategia.md`):
+   lo nuestro primero y, si no lo tenemos, los aliados certificados y el
+   encargo; hasta tres precios por motor; separar, pagar el resto al recibirlo y
+   el seguimiento; las cuentas y el CRM. Contestadas todas sus preguntas menos
+   la 41; con eso, se construye una vez.
 6. El CRM.
 7. La app.
 8. Publicar todo.
@@ -143,7 +143,12 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   menos en el envío. En los de un aliado, el precio lo pone él y Motorigen
   cobra el 15 %, que el cliente paga al separar (`docs/estrategia.md`,
   preguntas 9, 11 y 25, y sus datos). ~~Solo para los talleres registrados
-  (4 dic).~~
+  (4 dic).~~ Cada motor lleva hasta tres precios: sin probar, prendido y
+  con garantía (pregunta 37).
+- **Lo nuestro primero** (16 dic: «primero vendemos lo de nosotros, aunque no
+  este alla»). Si Motorigen tiene el motor —en la bodega, en otra ciudad o en
+  camino—, se vende el nuestro con su transporte; los aliados y el encargo salen
+  solo cuando no lo tenemos (`docs/estrategia.md` §2).
 - **Las marcas ajenas solo describen.** No son distribuidores autorizados de
   ninguna marca (4 dic: «No»): Cummins, Isuzu y las demás se nombran para
   decir qué motor es o a qué camión le sirve; nunca en el nombre ni en el
@@ -182,12 +187,13 @@ etapa de la página web.
   cómo se ve, en seis pantallas (§5).
 - `docs/repuestos.md` — los repuestos por motor y quién los tiene cerca (idea
   del dueño, 12 dic): la propuesta, los vendedores certificados, lo que pide
-  la ley y la pregunta de quién vende en la página.
-- `docs/estrategia.md` — la estrategia de la página (16 dic, en propuesta):
-  una búsqueda con tres respuestas, lo que dice del origen, los propios y
-  los aliados, el registro y los precios, separar y pagar al recibir, el
-  viaje de lo que viene, el encargo, lo que dice la ley del consumidor, lo
-  que le pide al CRM y las 36 preguntas al dueño.
+  la ley y la pregunta de quién vende en la página, contestada el 16 dic.
+- `docs/estrategia.md` — la estrategia de la página, decidida el 16 dic: lo
+  nuestro primero y, si no lo tenemos, los aliados certificados y el encargo; lo
+  que dice del origen; el registro, los tres precios y las cuentas; separar y
+  pagar al recibir; el viaje de lo que viene; lo que dice la ley del consumidor;
+  lo que le pide al CRM; y las preguntas y las dudas al dueño (§11 y §12),
+  contestadas menos la 41.
 - `docs/cliente.md` — el cliente que hay que atraer: dónde busca, de qué
   desconfía, qué le pide el tránsito, la garantía de la ley y qué le da
   seriedad (11 dic).
@@ -201,5 +207,6 @@ etapa de la página web.
 - `docs/buscador-de-seriales.md` — la idea del dueño del 11 dic: qué dice el
   serial de cada marca, de dónde sale cada dato y qué se puede montar; y, del
   15 dic, el historial y la referencia por el serial, en diésel y en
-  gasolina (§7), y Caterpillar y Volvo (§8).
+  gasolina (§7), y Caterpillar y Volvo (§8); cómo se consulta, decidido el
+  16 dic.
 - `README.md` — la portada del repositorio en GitHub.

@@ -48,8 +48,8 @@ la recorre entera: **la esquina cortada**.
    se nota y la palabra se lee entera; de cerca, el que se fija encuentra el
    origen dentro del motor.
 4. **La placa.** Una lámina con la misma esquina cortada. Con el nombre
-   dentro, es el logo de la placa de cada motor, del aviso del taller aliado y
-   de la bodega.
+   dentro, es el logo de la placa de cada motor, del aviso del aliado
+   certificado —hasta el 16 dic, del taller aliado— y de la bodega.
 5. **El símbolo: la placa con la O del origen calada.** Dos esquinas cortadas,
    una dentro de la otra. Es el ícono de la app y el de la página, la foto de
    perfil de las redes y el sello que se graba en metal.
@@ -118,7 +118,8 @@ En `marca/propuesta/usos/`, una imagen por uso:
    el buscador por serial o VIN, un motor con sus marquitas y «Ver la hoja
    de vida»; el ícono de la tienda y la foto de perfil, redonda.
 3. **En la camisa**: bordado en el pecho, y el símbolo solo en la manga.
-4. **En la puerta del taller aliado**: la placa que recibe cada taller
+4. **En la puerta del taller aliado** (16 dic: ahora, del aliado certificado,
+   una bodega; `docs/estrategia.md` §8): la placa que recibe cada taller
    verificado (`docs/plan.md`, los talleres aliados).
 5. **En la página y en la pestaña**: el símbolo en la pestaña, la barra con
    la compacta, y la portada con la frase y el buscador.

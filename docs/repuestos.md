@@ -1,6 +1,7 @@
 # Repuestos por motor, y quién los tiene cerca.
 
-**Idea del dueño del 12 dic 2026, en propuesta** (`docs/decisiones.md`):
+**Idea del dueño del 12 dic 2026; quién vende, decidido el 16 dic**
+(`docs/decisiones.md`; `docs/estrategia.md`, preguntas 1, 35 y 66):
 
 > «Y la página como debe recomendar que tenemos vendedores certificados en su
 > zona que ofrecen lo que está buscando o algo así relacionado»
@@ -33,13 +34,13 @@ recomendada nueva: los aliados venden también motores, con nuestras reglas.
    (`docs/estado.md`), su ciudad, a cuánto está y «Escribirle por WhatsApp».
 3. **Su zona** se pregunta una vez —la ciudad— o se calcula, más o menos, por
    la conexión, y se puede cambiar. No se pide la ubicación exacta.
-4. **El vendedor certificado** es un negocio que Motorigen verificó: su NIT,
-   su registro en la Cámara de Comercio (el RUES), una visita a su local y su
+4. **El vendedor certificado** es un negocio que Motorigen verificó: su NIT, su
+   registro en la Cámara de Comercio (el RUES), una visita a su local y su
    compromiso de fotos reales y del estado dicho con la misma luz. Recibe un
-   sello para su puerta, como la placa del taller aliado (uso 4 de
-   `marca/propuesta/usos/`), con un QR que abre su página en motorigen.com,
-   para que nadie se haga pasar por él. Solo opinan quienes le compraron, y
-   pierde el sello si rompe las reglas.
+   sello para su puerta, como la placa del uso 4 de `marca/propuesta/usos/`, que
+   era del taller aliado hasta el 16 dic, con un QR que abre su página en
+   motorigen.com, para que nadie se haga pasar por él. Solo opinan quienes le
+   compraron, y pierde el sello si rompe las reglas.
 5. **Nada inventado.** La página dice «vendedores certificados en su zona»
    solo donde los hay. Donde no: «Todavía no hay uno en su zona», con el envío
    desde nuestra bodega y «Avíseme».
@@ -67,12 +68,14 @@ aprueba la idea, entra en `docs/plan.md` §11.
   ciudad. Más control, pero no dice quién tiene el repuesto cerca.
 
 **Desde el 16 dic, esta pregunta va en `docs/estrategia.md` (pregunta 1)**,
-con lo que dijo el dueño de los aliados.
+con lo que dijo el dueño de los aliados. La contestó ese día: los aliados
+venden lo suyo —motores y repuestos— con nuestras reglas, y salen solo
+cuando no tenemos lo que se busca (preguntas 1 y 66).
 
-**Lo que se decide en la etapa de la página** (`docs/plan.md` §6): cómo se
-paga un repuesto de un vendedor certificado —lo más seguro es pagar por la
-página y que el vendedor reciba el dinero cuando el repuesto llega— y la lista
-de piezas de cada motor.
+**Lo que se decide en la etapa de la página** (`docs/plan.md` §6): la lista de
+piezas de cada motor. ~~Cómo se paga un repuesto de un vendedor certificado~~ lo
+decidió el 16 dic: como un motor, se separa en la página y el resto se le paga
+al vendedor al recibirlo (`docs/estrategia.md`, preguntas 35 y 38).
 
 ---
 

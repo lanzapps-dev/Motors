@@ -8,6 +8,11 @@ como la primera versión; lo que se quede de ella —el grafito, el aluminio y e
 azul petróleo de los botones— se confirma con él. El 16 dic aprobó la luz de
 cada motor, que se dibujó con ellos: se quedan.
 
+**Lo de antes del 16 dic.** Lo que sus pantallas dicen del precio taller, de
+«apartarlo» y de los talleres aliados cambió ese día: el precio lo ve todo el
+mundo, con el de mecánicos y talleres debajo; se dice «separar»; y los aliados
+son bodegas certificadas, no talleres (`docs/estrategia.md`).
+
 La pidió al aprobar el logo: «como se vería la parte de venderles, y también la
 parte donde va cada motor y dice si está prendido o si no se ha probado si tiene
 garantía todo eso que pensamos para ver cómo la línea le mete algo de color». Se

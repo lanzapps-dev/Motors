@@ -16,8 +16,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **La estrategia de la página, con todas las preguntas** (16 dic, abajo).
-  Pidió definirla entera antes de construir —lo que dice la página del
+- **La estrategia de la página: decidida el 16 dic** (abajo), menos la
+  pregunta 41, y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
+  pidió definirla entera antes de construir —lo que dice la página del
   origen, los motores propios y los aliados certificados, el registro con su
   tipo de usuario, los descuentos de los talleres, separar y pagar al
   recibir, el seguimiento de lo que viene y el encargo— y que se le hagan
@@ -33,9 +34,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 - **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
   Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
   todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
-  hacerlo de verdad faltan la lista de marcas y modelos que manejan y su
-  respuesta de cómo se consulta un serial: una sola casilla, la
-  recomendada; primero la marca, o solo el serial. Revisar las bases de
+  hacerlo de verdad ya están, del 16 dic, las marcas —Cummins, Isuzu,
+  Caterpillar y Detroit Diesel— y la consulta en una sola casilla
+  (`docs/estrategia.md`, dato 10 y pregunta 30). Revisar las bases de
   cada marca, gratis o pagando la cuenta, queda en pausa hasta que él lo
   pida.
 - **El logo: elegido el 16 dic, la A, la placa de origen** («si creo que la
@@ -44,7 +45,9 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   con la luz de cada motor (abajo). Lo que queda: los archivos finales en
   `marca/logo/`, después del abogado de marcas (`docs/logo.md`, «Lo que
   sigue»).
-- **Solo diésel, o también gasolina** (15 dic, abajo). Preguntó si con el
+- ~~**Solo diésel, o también gasolina**~~ Solo diésel, y el VIN cuando se
+  sabe: lo decidió el 16 dic (`docs/estrategia.md`, preguntas 28 y 29). Era
+  (15 dic, abajo): Preguntó si con el
   serial se ve el historial o la referencia de los motores de los vehículos
   y, si no, «mejor solo diésel». La respuesta: ninguna base pública guarda
   el historial de un motor por su número, y la gasolina tiene su camino por
@@ -65,7 +68,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   su zona, con vendedores certificados. La propuesta: `docs/repuestos.md`.
   El 16 dic dijo que hay motores propios «pero tambien aliados distribuidores
   certificados por motorigen», y la pregunta de quién vende pasó a
-  `docs/estrategia.md` (pregunta 1).
+  `docs/estrategia.md` (pregunta 1), contestada ese día: los aliados venden
+  lo suyo, motores y repuestos, con nuestras reglas.
 - ~~**La frase de la marca, «Original desde su origen.»**~~ Se queda, también
   con los remanufacturados: lo decidió el 16 dic (`docs/estrategia.md`,
   pregunta 36).
@@ -80,7 +84,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   `docs/buscador-de-seriales.md`; y, del 15 dic, el historial y la
   referencia por el serial, en diésel y en gasolina (§7), y Caterpillar y
   Volvo (§8).
-- **Lo que falta del negocio**, que se pregunta en su etapa: desde cuándo
+- ~~**Lo que falta del negocio**~~ Contestado entero el 16 dic
+  (`docs/estrategia.md` §11 y §12). Era, en su etapa: desde cuándo
   traen motores, de dónde salen, a qué países envían hoy, si reciben el motor
   viejo como parte de pago, cómo llegan hoy los clientes y si siguen los
   remanufacturados: el 4 dic marcó «Remanufacturado» como un estado de los
@@ -1148,13 +1153,13 @@ preguntas. Lo que escogió, con las palabras de la opción:
     > publicidad, la responsabilidad el uso de la plataforma, la seguridad de
     > los pagos la comision del pago, no se si sea suficiente»
 
-    Se entendió: el cliente ve el precio que pone el aliado y separa con el 15
-    %, que es la comisión de Motorigen; el aliado recibe el 85 %. Así compiten
-    entre ellos: el que lo pone caro vende después que los demás, los precios
-    bajan y el cliente gana. Preguntó si el 15 % alcanza para la publicidad, la
-    responsabilidad, la plataforma, la seguridad de los pagos y la comisión de
-    la pasarela: se le contestó en el chat con la cuenta de cada 100 pesos, y se
-    le preguntó por el IVA (11c).
+    Se entendió: el cliente ve el precio que pone el aliado y separa con el
+    15 %, que es la comisión de Motorigen; el aliado recibe el 85 %. Así
+    compiten entre ellos: el que lo pone caro vende después que los demás, los
+    precios bajan y el cliente gana. Preguntó si el 15 % alcanza para la
+    publicidad, la responsabilidad, la plataforma, la seguridad de los pagos y
+    la comisión de la pasarela: se le contestó en el chat con la cuenta de cada
+    100 pesos, y se le preguntó por el IVA (11c).
 
     **11c. La comisión y el IVA:** se le recomendó primero el 15 % con el IVA
     incluido. Preguntó «el servicio que prestamos tiene iva? y los motores
@@ -1533,3 +1538,10 @@ Las 29 dudas:
   el CRM guarda la factura de cada venta y hace el recibo de la separación.
 
 Las 33, contestadas el 16 dic, menos la 41, que se cerró sin respuesta.
+
+**Qué sigue:** preguntó «tu que opinas?» entre la estrategia en limpio, la
+recomendada, y el manual de marca. Se le recomendó la estrategia primero —el
+manual dibuja lo que ella define: los tres precios, los grupos de los aliados,
+«Pago por revisar», el recibo— y se escribió el mismo día: §2 a §10 de
+`docs/estrategia.md`, con el plan, `CLAUDE.md`, el README y los demás documentos
+al día. Después, el manual de marca.

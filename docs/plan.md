@@ -12,7 +12,8 @@ etapa 2 (el dueño: «lo primero es encontrar un nombre»).
 
 - Traen motores diésel importados de Estados Unidos, Europa y China: sobre
   todo Cummins de camión y también otras referencias, como los de los NKR y
-  NPR. Venden también partes de motor, cajas y diferenciales, y después otras
+  NPR, y también motores de generador, como el KTA38 (16 dic: solo el motor).
+  Venden también partes de motor, cajas y diferenciales, y después otras
   cosas. Los repuestos se venden si el cliente los necesita y los hay; por
   ahora todo es diésel, y más adelante pueden entrar repuestos de vehículos
   de gasolina. Todo es usado (11 dic: «son usados todos»); el 16 dic entraron
@@ -31,7 +32,7 @@ etapa 2 (el dueño: «lo primero es encontrar un nombre»).
   Colombia y en EE. UU.
 - Empiezan en Colombia y van a Latinoamérica: Panamá, Costa Rica, Nicaragua,
   Venezuela y a donde se pueda llevar. También les compran en EE. UU. (11
-  dic).
+  dic). Hoy envían solo dentro de Colombia (16 dic).
 - Es un negocio de confianza que se mueve por el voz a voz del gremio, y esa
   confianza hay que ganársela.
 - Quieren que el cliente se registre, pague en línea y después vea la
@@ -68,7 +69,7 @@ el número del bloque— o escribiendo el serial. Dice todo lo que se sabe de é
 | **Importación** | Que entró legal, con la fecha de su declaración de importación. La copia se le entrega al comprador; en público no va, porque dice cuánto costó. |
 | **La prueba** | El video del motor encendido, grabado por nosotros en la bodega, sin cortes y con el serial en el mismo cuadro, y las lecturas que permita el banco de pruebas (compresión, presión de aceite, temperatura, fugas). En un remanufacturado, además, las piezas nuevas y el trabajo hecho. |
 | **Garantía** | Si la tiene —solo los que se vieron encender, de 1 a 3 meses—, qué cubre en palabras simples y, desde la venta, hasta cuándo va. Si no la tiene, lo dice igual de claro. |
-| **Estado de la venta** | Disponible, apartado, vendido o instalado. |
+| **Estado de la venta** | Disponible, en camino, separado, vendido o instalado. |
 | **El viaje** | Después de la venta, cada paso del envío con su ubicación, hasta el taller o el cliente. |
 | **La instalación** | Qué taller lo instaló y cuándo. Ahí arranca la garantía, si la tiene. |
 
@@ -123,21 +124,23 @@ se dicen con la luz y sus cuatro testigos.
   cliente pide una videollamada y ve SU motor arrancar, con el serial en
   pantalla. Para quien compra desde Panamá o Costa Rica, es lo que cierra la
   venta.
-- **Apartado con su nombre.** Al pagar el anticipo, la hoja de vida dice
-  «Apartado» y al cliente le llega la foto de su motor con una etiqueta con su
+- **Separado con su nombre.** Al pagar la separación, la hoja de vida dice
+  «Separado» y al cliente le llega la foto de su motor con una etiqueta con su
   nombre y su ciudad.
-- **Pago por etapas.** Anticipo para apartarlo, saldo después de verlo probado
-  y envío con seguimiento. Siempre con recibo. El 16 dic el dueño pidió que
-  quien compra en otra ciudad lo separe y pague el resto al llegar: la
-  propuesta, en `docs/estrategia.md` §5.
+- **Pago por etapas.** La separación, para que quede a su nombre; el resto, al
+  recibirlo, después de verlo encender, y el envío con seguimiento. Siempre con
+  recibo (decidido el 16 dic: `docs/estrategia.md` §5).
 - **Garantía que se activa al instalarlo**, en los motores que la tienen. El
   taller sube la lista de la instalación (fotos del radiador lavado, el aceite
   y los filtros nuevos…) y la garantía queda activa con su fecha. Desde el
   primer día queda claro qué hizo cada uno.
-- **Talleres aliados.** Una red de talleres verificados en cada ciudad y país
+- ~~**Talleres aliados.** Una red de talleres verificados en cada ciudad y país
   que instalan, atienden la garantía y recomiendan. Son la cara local de la
   marca sin abrir sedes, y le contestan a quien compra lejos la pregunta de
-  siempre: «¿y si falla allá, quién me responde?».
+  siempre: «¿y si falla allá, quién me responde?».~~ El 16 dic cambió: los
+  talleres no se recomiendan («no sabemos de la man o de obra de nadie»), y los
+  aliados son bodegas que también importan y venden con nuestras reglas,
+  certificadas por Motorigen (`docs/estrategia.md` §8).
 - **Opiniones solo de compradores.** Solo opina quien compró, y su opinión va
   atada a ese serial. Nada inventado: ni una opinión, ni una cifra, ni una foto
   que no sea del motor de verdad.
@@ -160,7 +163,7 @@ cada uno:
 | Quedar mal con su cliente | Las marquitas y la hoja de vida: sabe exactamente lo que recomienda, y su cliente lo puede comprobar con el serial. |
 | Que no respondan la garantía | La garantía escrita, con su fecha, en la hoja de vida: se activa al instalar el motor y se reclama desde la cuenta del taller. |
 | Que no sea el de la foto | El video grabado en nuestra bodega con el serial en el cuadro, y la placa con su QR: el que llega es el del video. |
-| Que no llegue a tiempo | «Apartado con su nombre» y el viaje paso a paso, con su ubicación. |
+| Que no llegue a tiempo | «Separado con su nombre» y el viaje paso a paso, con su ubicación. |
 
 **Por qué se registra.** Nadie se registra por llenar un formulario: se
 registra porque recibe algo que quiere ya. El registro es por WhatsApp, con el
@@ -169,14 +172,15 @@ los mecánicos.
 
 | Quién | Qué recibe al registrarse |
 |---|---|
-| **El taller y el mecánico** (el foco) | **El precio taller**: los precios solo los ven los talleres registrados (4 dic), después de verificarlos. **Lo primero que llega**, antes que nadie. **Avísame cuando llegue** el motor o la pieza que espera un cliente suyo. **Taller aliado**: sale en el mapa y le llegan clientes. |
-| **El camionero** (también puede usarla) | Ve los motores con sus marquitas y su hoja de vida, sin el precio. «Pedir precio» lo pone en contacto con el equipo o con un taller aliado de su ciudad. **Mi motor**: su pedido, su envío y su garantía en el celular. |
+| **El taller y el mecánico** (el foco) | **Su precio**: debajo del de todos, el 5 % menos, y el envío, el 20 % menos (16 dic). **Lo primero que llega**, 24 horas antes que los demás. **Avísame cuando llegue** el motor o la pieza que espera un cliente suyo. **Su enlace**: el 5 % de lo que compren sus clientes. ~~El precio taller, solo para los registrados (4 dic); el taller aliado en el mapa.~~ |
+| **El camionero** (también puede usarla) | Ve los motores con sus marquitas, su hoja de vida y sus precios, sin registrarse; su cuenta nace al separar (16 dic). **Mi motor**: su pedido, su envío y su garantía en el celular. ~~Sin el precio, con «Pedir precio» (4 dic).~~ |
 
 **Cómo se llena el registro**, todo pensado para los talleres:
 
-1. **El taller aliado.** Cada taller verificado recibe su placa de «Taller
-   aliado» para la puerta, su enlace propio y su precio especial. Es el canal
-   de confianza que ya existe en el gremio, con una razón para recomendar.
+1. **El mecánico inscrito.** Cada mecánico y cada taller que se inscribe recibe
+   su precio, su enlace propio y lo que llega primero; desde el 16 dic, los
+   talleres no se recomiendan ni llevan placa de «Taller aliado». Es el canal de
+   confianza que ya existe en el gremio, con una razón para recomendar.
 2. **Las marquitas le ahorran la pregunta.** El mecánico ve en un segundo si el
    motor enciende, si está completo, si tiene garantía y qué papeles lleva,
    sin llamar a preguntar.
@@ -197,15 +201,16 @@ los mecánicos.
 
 **Los repuestos por motor y quién los tiene cerca** (idea del dueño, 12 dic):
 buscar la pieza según el motor y ver quién la tiene disponible en su zona, con
-vendedores certificados. La propuesta y la pregunta de quién vende en la
-página: `docs/repuestos.md`, por decidir.
+vendedores certificados. La propuesta, en `docs/repuestos.md`; quién vende lo
+decidió el 16 dic: también los aliados certificados, con nuestras reglas
+(`docs/estrategia.md`, pregunta 1).
 
-**El registro, los descuentos y los aliados** (16 dic, en propuesta): el
-dueño pidió que al registrarse cada quien elija qué tipo de usuario es, un
-panel para los talleres y los mecánicos con sus descuentos, y aliados
-distribuidores certificados por Motorigen. Toca lo decidido el 4 dic sobre
-quién ve los precios: la propuesta y sus preguntas, en `docs/estrategia.md`
-(§4, §8 y §11).
+**El registro, los descuentos y los aliados** (16 dic): el dueño pidió que al
+registrarse cada quien elija qué tipo de usuario es, un panel para los talleres
+y los mecánicos con sus descuentos, y aliados distribuidores certificados por
+Motorigen. Lo decidió ese día: mecánicos y talleres se inscriben si quieren, el
+precio lo ve todo el mundo con el suyo debajo, y los aliados son bodegas
+certificadas (`docs/estrategia.md` §4 y §8).
 
 ---
 
@@ -300,7 +305,7 @@ dic** y el 15 dijo que todavía no está confirmada. El color, propuesto el
 - **Un símbolo que nazca del negocio: la placa.** La placa del motor, la que
   lleva su serial, une el producto con la marca: el logo vive en la placa de
   cada motor, en la hoja de vida, en el ícono de la app y en la puerta de cada
-  taller aliado.
+  ~~taller aliado~~ aliado certificado (16 dic).
 - **El nombre bien dibujado**, con una letra de licencia libre, para que la
   marca sea entera del dueño.
 - Que funcione **en pequeño** (el ícono de una pestaña del navegador), **en un
@@ -334,8 +339,8 @@ sinceros y generando confianza tambien». Lleva:
 - La voz. Recomiendo hablarle al cliente **de usted**: en el gremio es respeto,
   en Colombia y en Centroamérica.
 - Las plantillas: mensajes de WhatsApp, cotización, factura, certificado de
-  garantía, publicaciones, camisas, el vehículo de reparto y el aviso del
-  taller aliado.
+  garantía, publicaciones, camisas, el vehículo de reparto, el aviso del
+  ~~taller aliado~~ aliado certificado y el recibo de la separación (16 dic).
 
 ---
 
@@ -344,12 +349,11 @@ sinceros y generando confianza tambien». Lleva:
 Dinámica y moderna, y rápida en un celular con mala señal en carretera, que es
 donde la van a abrir.
 
-- **La estrategia** (16 dic, en propuesta: `docs/estrategia.md`): una
-  búsqueda con tres respuestas —lo tenemos, viene en camino y se lo
-  conseguimos—, separar con un solo botón y pagar el resto al recibirlo, el
-  viaje de lo que viene en cinco estaciones, el encargo con su tiempo para
-  confirmar, el registro con su tipo de usuario y los aliados certificados.
-  Las 36 preguntas, contestadas el 16 dic; las dudas que quedan, en su §12.
+- **La estrategia** (decidida el 16 dic: `docs/estrategia.md`): una búsqueda, y
+  lo nuestro primero —si no lo tenemos, los aliados certificados y el encargo—;
+  hasta tres precios por motor; separar con un solo botón y pagar el resto al
+  recibirlo; el viaje de lo que viene en cinco estaciones; la inscripción de
+  mecánicos y talleres, y las cuentas.
 - **La portada cuenta un viaje**: el de un motor real del inventario, de su
   origen a su camión —llega, se prueba frente a la cámara, recibe su placa,
   viaja y se instala—, contado al bajar por la página y con sus datos de
@@ -359,13 +363,15 @@ donde la van a abrir.
   referencia —marca, modelo con su dibujo, año y versión— o cerca de su
   ciudad, y consultar un serial, con las marcas que todavía conocemos poco
   en gris. Cómo se junta con el viaje en la portada se define con el dueño.
+  Arranca con Cummins, Isuzu, Caterpillar y Detroit Diesel, y los de
+  generador se buscan también por su potencia (16 dic).
 - **Los motores y las piezas**: el inventario, con las marquitas de cada uno a
   la vista y filtros por ellas (encendido, con garantía, para repuestos…), por
   marca, modelo y dónde está, y el video de su prueba.
-- **Los precios** los ven solo los talleres registrados (4 dic). Los demás ven
-  el motor, sus marquitas y su hoja de vida, y piden el precio. El 16 dic el
-  dueño habló de descuentos para talleres y mecánicos, y se le pregunta quién
-  ve el precio (`docs/estrategia.md`, pregunta 8).
+- **Los precios** los ve todo el mundo (16 dic): hasta tres por motor —sin
+  probar, prendido y con garantía—, cada uno con el de mecánicos y talleres
+  debajo (`docs/estrategia.md` §3 y §4). ~~Solo los talleres registrados (4
+  dic).~~
 - **La hoja de vida** de cada motor, a la que lleva su QR.
 - **El buscador de seriales, «Mira tu motor»** (idea del dueño, 11 dic): con
   el serial del motor, el VIN del camión o la foto de su placa, lo que se
@@ -373,17 +379,18 @@ donde la van a abrir.
   parecen. Gratis, para ganarse al gremio. Qué dice el número de cada marca,
   de dónde sale cada dato y lo que no se puede: `docs/buscador-de-seriales.md`.
 - **¿Qué camión tiene?**: marca, modelo y año, y los motores que le sirven.
-- **Talleres aliados**: el mapa, y «Hágase aliado».
+- **Aliados certificados**: el mapa, y «Hágase aliado» (16 dic: son bodegas,
+  no talleres).
 - **Cómo trabajamos**: cómo compramos, probamos y enviamos, con fotos reales; la
   garantía en palabras simples; los envíos por país.
 - **La empresa**: su razón social, su NIT, su dirección y la bodega que se puede
   visitar.
-- **Mi cuenta**, entrando con WhatsApp: mi taller o mi camión, mis alertas, mis
-  pedidos y mis garantías.
-- **Pagar** el anticipo y el saldo de un motor: PSE, tarjetas, Nequi o Bre-B en
-  Colombia, y en dólares para afuera. La pasarela de pagos (el servicio que
-  cobra) se elige en esta etapa. Cómo se separa y cuándo se paga el resto, en
-  propuesta: `docs/estrategia.md` §5.
+- **Mi cuenta**, entrando con WhatsApp: mis motores y mis garantías y, el
+  mecánico y el taller, su precio, su enlace y su equipo (`docs/estrategia.md`
+  §4).
+- **Separar y pagar**: la separación por la pasarela —PSE, tarjeta, Nequi o
+  Bre-B— o por transferencia, y el resto al vendedor al recibirlo; la pasarela y
+  la cuenta ya están (16 dic). Cómo, en `docs/estrategia.md` §5.
 - Una página por modelo de motor y por camión, para salir en Google.
 
 **Con qué:** Next.js (las páginas), Supabase (los datos, las cuentas y los
@@ -398,23 +405,25 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 - **Inventario y pruebas**: el alta de cada motor o pieza (serial, fotos,
   origen, importación), sus marquitas, su prueba (video y lecturas), su precio
   taller y su estado; y la placa con su QR, lista para grabar o imprimir.
-- **Talleres y clientes**: quién se registró, con su taller o su camión; la
-  verificación de los talleres, que les abre el precio.
-- **Ventas**, una por motor: cotización → apartado (anticipo) → lo ve encender
-  → saldo → despacho → entrega → instalación → garantía activa, si la tiene.
+- **Mecánicos, talleres y clientes**: quién se inscribió y su revisión, sus
+  enlaces y los pagos de cada viernes (16 dic).
+- **Ventas**, una por motor: consulta → separado → lo ve encender → despachado →
+  entregado y pagado → garantía activa, si la tiene (16 dic).
 - **WhatsApp**, en el mismo sistema: las conversaciones y los avisos de cada
-  paso («llegó su motor», «está apartado», «va en camino», «su garantía está
-  activa»).
+  paso («llegó su motor», «está separado», «va en camino», «su garantía está
+  activa»), con el número de hoy y un asistente que contesta primero (16 dic).
 - **Envíos**: la transportadora, la guía y cada paso con foto y ubicación.
 - **Garantías**: el reclamo con fotos y videos, el diagnóstico y lo que se
   resolvió.
-- **Cobros y facturas**: lo pagado y la factura electrónica de la DIAN.
-- **Quién ve qué**: el dueño, ventas, bodega y pruebas, logística y
-  contabilidad.
-- **Lo que pide la estrategia de la página** (16 dic, en propuesta): los dos
-  precios de cada motor, los encargos con su reloj, el viaje de cada motor,
-  las separaciones, la verificación, los aliados y las quejas
-  (`docs/estrategia.md` §10).
+- **Cobros y facturas**: lo pagado y el recibo de la separación, que hace el
+  CRM; las facturas las hace la importadora con su programa, y el CRM las guarda
+  (16 dic).
+- **Quién ve qué**: el dueño, los vendedores, la bodega y las pruebas, y la
+  gente de Florida (16 dic).
+- **Lo que pide la estrategia de la página** (decidida el 16 dic): los tres
+  precios de cada motor, las separaciones, los encargos con su reloj, el viaje
+  de cada motor, los mecánicos, los aliados y las quejas (`docs/estrategia.md`
+  §10).
 
 ---
 
@@ -425,7 +434,8 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
   foto de la placa o el número—.
 - **Para el taller (y el camionero)**: lo de su cuenta, con avisos en el
   celular («llegó el motor que busca»), escanear la placa de cualquier motor,
-  la garantía a la mano y el taller aliado más cercano.
+  la garantía a la mano. ~~Y el taller aliado más cercano~~: desde el 16 dic
+  no hay taller aliado.
 - **Para el equipo, el modo bodega**: escanear la placa, grabar la prueba con el
   celular —el serial en el cuadro—, poner las marquitas, subir las lecturas y
   marcar cada paso del envío con foto y ubicación. Así la hoja de vida se llena
@@ -460,8 +470,8 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
 | 3 | El logo | Elegido el 16 dic, entre tres conceptos: la placa de origen; ese día aprobó también la luz de cada motor y el color (`docs/estado.md`). Faltan el abogado de marcas y los archivos finales. |
 | 4 | El manual de marca | Aprobarlo, y fotos reales del equipo y la bodega si quieres que salgan. |
-| 5 | La página web | Las respuestas a las preguntas de su estrategia (`docs/estrategia.md` §11, ya contestadas, y §12), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y los precios taller. |
-| 6 | El CRM | Quién del equipo usa qué, y sus dudas (`docs/estrategia.md` §12). |
+| 5 | La página web | La estrategia, decidida el 16 dic menos la pregunta 41 (`docs/estrategia.md`), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y sus precios, hasta tres por motor. |
+| 6 | El CRM | Decidido el 16 dic quién lo usa y cómo (`docs/estrategia.md` §10). |
 | 7 | La app | Las cuentas de Apple y Google de la empresa. |
 | 8 | Publicar todo | Las cuentas de los servicios a nombre de la empresa. |
 
@@ -486,7 +496,8 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
   La norma es la Resolución 12379 de 2012, art. 20, num. 4
   (`docs/cliente.md` §3).
 - **Las dos empresas.** Hay una en Colombia y otra en EE. UU. (4 dic): cuál
-  vende, cobra y factura en cada país.
+  vende, cobra y factura en cada país. El 16 dic: lo nuestro lo vende y lo
+  factura la importadora, y Motorigen cobra su comisión.
 - **La venta en línea.** El Estatuto del Consumidor (Ley 1480 de 2011): el
   derecho de retracto en las ventas a distancia (art. 47: cinco días hábiles
   desde la entrega; lo modificó la Ley 2439 de 2024), la reversión del pago y
@@ -512,7 +523,7 @@ El código no lo resuelve, y todo cambia lo que la página puede prometer:
 - **Separar, encargar y vender lo de los aliados** (16 dic): la separación y
   su devolución, el resto pagado al recibir, el precio fijo de lo que viene,
   el encargo y el dinero de los aliados. Lo que ya dice la ley del
-  consumidor, leído ese día, y lo que va al abogado y al contador:
+  consumidor, leído ese día, y lo que va al abogado:
   `docs/estrategia.md` §9.
 
 ---
@@ -533,8 +544,8 @@ gana el taller, qué le preocupa al mecánico, quién ve los precios, qué los
 hace distintos, si «Motors» es el nombre, cómo debe sonar el nombre, cómo le
 dicen al motor en el gremio y qué debe pensar el mecánico al ver la marca.
 
-**Por preguntar, en su etapa** (desde el 16 dic, las que tocan la página están
-todas en `docs/estrategia.md` §11):
+**Por preguntar, en su etapa** (contestadas el 16 dic en `docs/estrategia.md`,
+salvo la marca que admire, que el logo elegido ya no necesita):
 
 - Desde cuándo traen motores (la página y el manual).
 - De dónde salen: subastas, proveedores de usados, fábricas (la hoja de vida).
