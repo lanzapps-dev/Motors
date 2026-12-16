@@ -553,6 +553,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 
 24. **¿En cuánto tiempo se le confirma si se le consigue?**
     (a) 48 horas hábiles. (b) 24. (c) 72. La que se pueda cumplir siempre.
+    **Escogió la (a), el 16 dic.**
 25. **¿Encargar cuesta algo?**
     (a) Nada hasta que se le confirma: la separación se paga solo si acepta
     el motor que se le consiguió. (b) Un valor por buscar, que se descuenta

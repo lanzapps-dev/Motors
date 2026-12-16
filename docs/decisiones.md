@@ -1289,3 +1289,6 @@ preguntas. Lo que escogió, con las palabras de la opción:
     Comprado · Embarcado · En aduana · En bodega · Entregado, cada uno con
     su fecha y una foto cuando la hay, en el panel de quien lo separó o lo
     encargó.
+24. **¿En cuánto tiempo se le confirma si se le consigue?** «48 horas
+    hábiles», la recomendada: un plazo que se puede cumplir siempre; y
+    mientras tanto, la página le muestra lo que tienen los aliados.
