@@ -614,7 +614,7 @@ desde el 16 dic, para seleccionar donde se pueda.
   desarmaderos o proveedores de usados (sin nombres).
   **De los cuatro, 16 dic.**
 - Si tienen bodega o gente en EE. UU., y en qué estado.
-  **Bodega y gente, 16 dic.**
+  **Bodega y gente, en Florida; 16 dic.**
 - Qué traen de Europa y de China: motores o solo partes, y de qué marcas.
 - En qué ciudad está la bodega de Colombia, y si se puede visitar.
 - Por qué puerto llegan, y cuánto tarda hoy un motor de EE. UU. a la bodega.

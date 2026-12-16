@@ -1373,3 +1373,4 @@ Las 36, contestadas el 16 dic. Siguen los datos que solo él sabe
 - **Bodega o gente en EE. UU.:** «Bodega y gente»: una bodega y quien
   compra y prueba allá. Así se cumple la pregunta 21: los motores se
   prueban allá antes de embarcarlos.
+  La bodega está en Florida.
