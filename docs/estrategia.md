@@ -414,6 +414,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
    (a) El aliado, desde su panel: un solo video con el serial en el cuadro,
    que Motorigen revisa antes de publicarlo. (b) Un técnico de Motorigen va
    y lo prueba. (c) El aliado sube su video, sin revisión.
+   **Escogió la (a), el 16 dic.**
 3. **¿Cómo se le paga al aliado, y qué gana Motorigen?**
    (a) El cliente paga por la página, a una cuenta de Motorigen; el aliado
    recibe su dinero cuando el cliente recibe el motor, menos una comisión

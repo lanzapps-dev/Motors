@@ -988,3 +988,6 @@ preguntas. Lo que escogió, con las palabras de la opción:
    la recomendada: sus motores y sus repuestos, con la misma luz, la prueba
    grabada con el serial a la vista y su hoja de vida, y cada motor dice de
    quién es. Contesta la pregunta de `docs/repuestos.md` §3: la B.
+2. **¿Quién prueba el motor de un aliado?** «El aliado, y revisamos», la
+   recomendada: desde su panel graba un solo video del motor encendido, con
+   el serial a la vista, y Motorigen lo revisa antes de publicarlo.
