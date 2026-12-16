@@ -771,6 +771,7 @@ que no sea así se cambia.
     (a) Del más barato puesto en su ciudad —el precio más el envío—: así
     compiten de verdad (11b). (b) Del más cerca al más lejos. (c) El cliente
     escoge; de entrada, el más cerca.
+    **Contestó el 16 dic: con garantía, probados y sin probar; del más barato.**
 49. **¿Cuándo se crea la cuenta del cliente?** (a) Al separar o encargar: su
     número y un código por WhatsApp, sin contraseña; antes, todo se ve sin
     cuenta. (b) Antes, con un registro aparte. (c) Con correo y contraseña.

@@ -1479,3 +1479,8 @@ Las 29 dudas:
   lleva el nuevo, y su valor, menos ese viaje, se descuenta del resto.
 - **47. Cómo les llegan hoy los clientes:** por el voz a voz del gremio y
   por Facebook y Marketplace.
+- **48. El orden de lo de los aliados:** escribió «hay que mostrar primero el
+  que mas barato pero dividido primero los que tienen garantia luego los que
+  se entregan probados y luego los que no se han probado». Tres grupos, en
+  ese orden —con garantía, probados y sin probar—, y en cada uno, del más
+  barato al más caro.
