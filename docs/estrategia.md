@@ -494,6 +494,7 @@ respuesta se apunta aquí y en `docs/decisiones.md` el mismo día.
 14. **¿Cuánto se queda separado un motor disponible?**
     (a) Una semana, para verlo encender y despacharlo. (b) Dos semanas. (c)
     Lo que diga el equipo en cada caso.
+    **Escogió la (a), el 16 dic.**
 15. **¿El precio queda fijo el día en que se separa?** Importa en lo que
     viene en camino y en lo encargado, que se compra en dólares.
     (a) Sí, en pesos: la ley dice que se paga el precio anunciado, y el

@@ -1237,3 +1237,7 @@ preguntas. Lo que escogió, con las palabras de la opción:
     abogado: en una venta a distancia, la ley pone a cargo del cliente el envío
     de vuelta y pide devolverle lo demás que pagó (art. 47 de la Ley 1480); el
     envío de ida puede caer ahí.
+14. **¿Cuánto se queda separado un motor?** «Una semana», la recomendada:
+    alcanza para verlo por videollamada o en la bodega, y despacharlo. Si
+    se vence, el motor se libera y se le devuelve la separación. Mientras
+    tanto sale como «Separado» en la lista y nadie más lo puede separar.
