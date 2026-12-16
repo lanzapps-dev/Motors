@@ -784,6 +784,7 @@ que no sea así se cambia.
     «Vendido», y su hoja de vida siempre, por su QR: se ve que se vende, sin
     inventar nada. (b) Salen de la vitrina al venderse; la hoja de vida sigue
     por su QR.
+    **Escogió la (a), el 16 dic.**
 
 ### Las cuentas: del cliente, del mecánico y del aliado.
 

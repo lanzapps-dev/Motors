@@ -1491,3 +1491,5 @@ Las 29 dudas:
 - **50. Lo que llega, primero para mecánicos y talleres:** «Sí, 24 horas
   antes», la recomendada: un beneficio de inscribirse, con su precio y
   «Avísame cuando llegue».
+- **51. Los vendidos:** «Una semana, con «Vendido»», la recomendada, y su
+  hoja de vida siempre, por su QR: se ve que se vende, sin inventar nada.
