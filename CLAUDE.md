@@ -95,10 +95,12 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 ## 3 · Cómo se trabaja con el dueño
 
 - **Las decisiones se preguntan y se apuntan.** Lo que es suyo decidir se le
-  pregunta en el chat, por tandas y con opciones, la recomendada primero (4
-  dic: «las preguntas me las puedes ir lanzando aca como hacemos siempre»);
-  nunca se decide por él. Cada respuesta va el mismo día, con sus palabras, a
-  `docs/decisiones.md`, y se publica en `main`.
+  pregunta en el chat, una por una y con opciones, la recomendada primero
+  (4 dic: «las preguntas me las puedes ir lanzando aca como hacemos
+  siempre»; 16 dic, al recibir 36 juntas: «hazme una por una con las
+  opciones recomendadas como siempre»); nunca se decide por él. Cada
+  respuesta va el mismo día, con sus palabras, a `docs/decisiones.md`, y se
+  publica en `main`.
 - **En lo creativo** (el nombre, el logo, los textos, el diseño), lo que dice
   son ideas y objeciones, no un texto para montar tal cual. Ante una objeción
   se mira el conjunto, se le propone **una** solución pensada —en texto, sin

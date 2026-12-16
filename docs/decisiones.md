@@ -25,7 +25,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   datos que solo él tiene, están en `docs/estrategia.md` (§11), y recogen
   también las de abajo que tocan la página: la lista de marcas, la consulta,
   solo diésel, el VIN, los remanufacturados, la frase y lo que falta del
-  negocio. Con sus respuestas, la página se construye una vez.
+  negocio. Se le hacen una por una, y con sus respuestas la página se
+  construye una vez.
 - **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
   Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
   todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
@@ -952,3 +953,19 @@ tocan la página. Con sus respuestas, la página se construye una vez.
 Afecta a: `docs/estrategia.md` (nuevo), `docs/estado.md`, `docs/plan.md`
 (§1, §2, §6, §7, §10, §11 y §12), `docs/repuestos.md`, `docs/logo.md`,
 `docs/linea.md`, `marca/LEEME.md`, `CLAUDE.md` y `README.md`.
+
+---
+
+## 16 dic 2026 · Las preguntas, una por una
+
+**Lo que dijo**, al recibir juntas las 36 preguntas de la estrategia de la
+página y sus doce datos:
+
+> «hazme una por una con las opciones recomendadas como siempre»
+
+**Lo que se hizo:** se le hacen una por una, en el orden de
+`docs/estrategia.md` §11, cada una con sus opciones y la recomendada
+primero; cada respuesta se apunta aquí el mismo día, y con ella se corrige la
+estrategia. Queda así en `CLAUDE.md` §3 para todas las preguntas que vengan.
+
+Afecta a: `CLAUDE.md` §3, `docs/plan.md` §12 y `docs/estrategia.md` §11.
