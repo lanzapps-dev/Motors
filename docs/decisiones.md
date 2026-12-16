@@ -1425,3 +1425,5 @@ Los tres datos que faltaban de §11:
   después, cada uno con su mercado (pregunta 33).
 - **Cuántos aliados hay hoy (dato 12):** «Uno por ciudad»: tres, en Cúcuta,
   Cali y Bogotá. «Aliados certificados» se dice solo donde los hay (§8).
+- **Lo que sale de lo ya decidido** (las 14 de §12): «Sí, todo así», la
+  recomendada.

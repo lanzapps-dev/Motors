@@ -667,6 +667,7 @@ el mismo día, y al final §2 a §10 se reescriben una vez, con todo.
 
 No va una por una porque se deduce de sus respuestas: se le enseña junto, y lo
 que no sea así se cambia.
+  **Las 14, confirmadas el 16 dic.**
 
 - **El 5 % del mecánico sale de la separación**: separa con el 10 % y paga el
   mismo resto, y el vendedor recibe siempre su 85 % (pregunta 11).
