@@ -16,17 +16,13 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
-- **El inicio de la página: tres opciones, para elegir** (17 dic, abajo):
-  A, el tablero; B, el origen; C, la vitrina, en `marca/propuesta/inicio/`
-  —`index.html`, para verlas animadas y cambiar entre ellas, en el computador
-  y en el celular, y una imagen de cada una—. Se le preguntó cuál, con la A
-  recomendada, y pidió verlas primero («dejeme ver mas o menos como se
-  veria»): están también en un enlace privado,
-  https://claude.ai/artifact/FzcyDNRt7f7Q6CubzxAN55.
+- **El inicio de la página: la A, el tablero, escogida el 17 dic** (abajo):
+  de noche, con el radar que gira despacio al lado del buscador, sobre
+  `marca/propuesta/inicio/`. Se construye con la página.
 - **Las quince dudas del CRM y de la cuenta del cliente** (17 dic): las
   preguntas 70 a 84 de `docs/estrategia.md` §13 —el inventario, los
-  vendedores, los aliados y la cuenta—, una por una y para seleccionar, después
-  de que elija el inicio.
+  vendedores, los aliados y la cuenta—, una por una y para seleccionar, desde
+  el 17 dic, ya escogido el inicio.
 - **La consulta del serial: decidida el 17 dic** (abajo): lo primero, gratis en
   la página; el informe, por WhatsApp, con un mensaje que envía el cliente, y el
   aviso de llegada solo a quien dijo «Sí» (`docs/buscador-de-seriales.md` §9).
@@ -1725,3 +1721,15 @@ Las tres quedaron, además, en un enlace privado, para verlas como una página d
 verdad en el celular o en el computador:
 https://claude.ai/artifact/FzcyDNRt7f7Q6CubzxAN55. Se le vuelve a preguntar
 cuando las haya visto.
+
+Se le volvió a preguntar el mismo día, con el enlace, en la ventana de
+preguntas, y escogió:
+
+> «A · El tablero (Recomendada)»
+
+**El inicio es la A, el tablero**: de noche, como el tablero de un camión, con
+el radar que gira despacio al lado del buscador y la prueba de luces de cada
+motor al aparecer. Se construye con la página (etapa 5), desde la opción A de
+`marca/herramientas/inicio_opciones.py`; su título de portada —de 44 a 64 px
+en el computador y 42 en el celular— entra entonces a
+`marca/tokens/motorigen.json` y a la tabla de tamaños del manual.

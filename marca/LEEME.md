@@ -23,8 +23,8 @@ abogado confirme el nombre.
   se le dieron a elegir —la placa de origen, la elegida; el bloque y la marca de
   embarque—, cada uno en su hoja, y los tres en la caja, en el motor y en la
   pantalla (`docs/logo.md`, «Los tres conceptos»). Y `inicio/`, las tres
-  opciones del inicio que pidió el 17 dic —A, el tablero; B, el origen; C, la
-  vitrina—: `index.html`, una sola página con las tres, para verlas animadas
+  opciones del inicio que pidió el 17 dic —A, el tablero, la elegida ese día;
+  B, el origen; C, la vitrina—: `index.html`, una sola página con las tres, para verlas animadas
   en el computador y en el celular, y `opcion-a.png`, `opcion-b.png` y
   `opcion-c.png`, su primera pantalla (`docs/decisiones.md`, 17 dic).
 - `manual/` — **el manual de marca**, hecho el 16 dic 2026 como se aprobó

@@ -6,9 +6,9 @@ el archivo se borra.
 
 - **El orden que pidió el dueño el 17 dic** (`docs/decisiones.md`, «Tres
   opciones del inicio, y las dudas antes del código»):
-  1. Tres opciones del inicio, con algo animado y poco: dibujadas el 17 dic en
-     `marca/propuesta/inicio/` —A, el tablero; B, el origen; C, la vitrina—;
-     falta que elija una.
+  1. ~~Tres opciones del inicio, con algo animado y poco~~: **escogió la A, el
+     tablero, el 17 dic**. Al construir la página, su título de portada entra
+     a `marca/tokens/motorigen.json` y a la tabla de tamaños del manual.
   2. Las dudas del CRM: vendedores, aliados y ellos mismos, en el inventario y
      las ventas, una por una y para seleccionar: escritas el 17 dic, las
      preguntas 70 a 81 de `docs/estrategia.md` §13; falta hacérselas.
