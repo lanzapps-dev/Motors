@@ -1626,3 +1626,13 @@ ocurre.
 
 **Lo que se le propone, y espera su sí:** la consulta, a cambio de un mensaje
 de WhatsApp (`docs/buscador-de-seriales.md` §9).
+
+**Preguntó**, ante la propuesta: «pero no es mejor que nos escriban primero para
+evitar bloqueos de whatsapp?». **Se le contestó** que así está pensada: el botón
+abre el WhatsApp de la persona con el mensaje ya escrito, y es ella quien lo
+envía; Motorigen solo le contesta en ese chat, en las 24 horas que WhatsApp deja
+contestar libremente. Lo único que sale primero de Motorigen son los dos
+seguimientos que decidió el 16 dic (pregunta 62) y el aviso de que llegó un
+motor como el suyo, solo a quien tocó «Sí»: por el WhatsApp oficial (la API de
+Meta, `docs/plan.md`), con plantillas, los mensajes que WhatsApp revisa antes.
+Un número se bloquea cuando escribe a quien no lo pidió y lo reportan.
