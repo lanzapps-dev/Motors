@@ -1648,3 +1648,33 @@ la consulta queda como se le propuso (`docs/buscador-de-seriales.md` §9).
 Afecta a: la página (`docs/estrategia.md` §2 y §4), el CRM, que guarda cada
 consulta (§10), y `CLAUDE.md` §4, con la regla de que nos escriben ellos
 primero.
+
+---
+
+## 17 dic 2026 · Tres opciones del inicio, y las dudas antes del código
+
+Con la consulta decidida, se le preguntó cómo seguir, en la ventana de
+preguntas («Sigo con la página web», la recomendada, o «Antes leo la
+estrategia»), y escribió:
+
+> «dejame ver 3 opciones de home, en algunas cosas quiero que sea animado, pero
+> no mucho para que siga viendose serio, esto debe ser algo muy puntual antes de
+> escribir todo el codigo, luego dime si tienes mas dudas en el crm como cosas
+> que harian los vendedores o los aliados o nosotros mismos en temas de
+> inventario en temas de ventas para que construyas todo ya teniendo todo claro
+> y no perder tiempo, igual que las dudas que tengas del usuario de los
+> clientes, como se ve que ven todo bien estructurado antes del codigo para que
+> cuando ya construyas este casi listo para lanzamiento, y empezar a hacer el
+> contenido con el que vamos a vender»
+
+**Lo que pidió, en su orden:**
+
+1. **Tres opciones del inicio**, con algo animado, poco, para que siga viéndose
+   serio. Algo puntual, antes de escribir todo el código.
+2. **Las dudas del CRM**: lo que harían los vendedores, los aliados y ellos
+   mismos con el inventario y las ventas.
+3. **Las dudas de la cuenta del cliente**: cómo se ve y qué ve, bien
+   estructurado antes del código.
+4. **Construir todo** ya con todo claro, para que quede casi listo para el
+   lanzamiento.
+5. **El contenido con el que se va a vender.**

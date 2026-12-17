@@ -1,0 +1,14 @@
+# Lo que está a medias.
+
+Lo que una sesión deja a medias para otra (`CLAUDE.md` §3). Se lee antes que
+nada; lo que se termina se tacha aquí y va a su sitio, y cuando no queda nada,
+el archivo se borra.
+
+- **El orden que pidió el dueño el 17 dic** (`docs/decisiones.md`, «Tres
+  opciones del inicio, y las dudas antes del código»):
+  1. Tres opciones del inicio, con algo animado y poco: se están dibujando.
+  2. Las dudas del CRM: vendedores, aliados y ellos mismos, en el inventario y
+     las ventas, una por una y para seleccionar.
+  3. Las dudas de la cuenta del cliente: cómo se ve y qué ve.
+  4. Construir todo, casi listo para el lanzamiento.
+  5. El contenido con el que se va a vender.
