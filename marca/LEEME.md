@@ -22,7 +22,11 @@ abogado confirme el nombre.
   (`docs/decisiones.md`, 15 dic). Y del 19 al 24, los tres conceptos de logo que
   se le dieron a elegir —la placa de origen, la elegida; el bloque y la marca de
   embarque—, cada uno en su hoja, y los tres en la caja, en el motor y en la
-  pantalla (`docs/logo.md`, «Los tres conceptos»).
+  pantalla (`docs/logo.md`, «Los tres conceptos»). Y `inicio/`, las tres
+  opciones del inicio que pidió el 17 dic —A, el tablero; B, el origen; C, la
+  vitrina—: `index.html`, una sola página con las tres, para verlas animadas
+  en el computador y en el celular, y `opcion-a.png`, `opcion-b.png` y
+  `opcion-c.png`, su primera pantalla (`docs/decisiones.md`, 17 dic).
 - `manual/` — **el manual de marca**, hecho el 16 dic 2026 como se aprobó
   (`docs/manual.md`): `index.html`, para verlo en el navegador, y
   `motorigen-manual.pdf`, el mismo en 28 hojas A4 acostadas, en dos partes —la
@@ -55,6 +59,13 @@ abogado confirme el nombre.
     `manual_marca.py` (la marca) y `manual_dia.py` (el día a día y las
     plantillas).
   - `manual_pdf.cjs` saca del manual el PDF y cada plantilla en PNG.
+  - `inicio_opciones.py` arma las tres opciones del inicio en una sola página,
+    con su mando y las letras dentro, con las piezas de `manual_piezas.py`,
+    `pantallas_luz.py` y `pantallas_radar.py`.
+  - `inicio_opciones.cjs` la fotografía quieta, en el computador y en el
+    celular, y revisa que nada se salga de su ancho.
+  - `inicio_imagenes.cjs` saca la primera pantalla de cada opción, e
+    `inicio_imagenes.py` arma con ellas una imagen por opción.
 - `letras/` — la letra Barlow (Barlow Semi Condensed y Barlow) con su
   licencia, la SIL Open Font License 1.1 (`OFL.txt`): se puede usar, modificar
   y repartir, también en un logo comercial, sin pagar.
@@ -147,4 +158,27 @@ captura de cada página, para mirarlas):
 
 ```bash
 node manual_pdf.cjs
+```
+
+Las tres opciones del inicio, después de cambiar algo en `inicio_opciones.py`:
+
+```bash
+python3 inicio_opciones.py
+```
+
+Revisar que nada se salga (con una carpeta al final, además, una foto de cada
+opción entera):
+
+```bash
+node inicio_opciones.cjs /tmp/motorigen-inicio-revision
+```
+
+Y sus imágenes, en `propuesta/inicio/`:
+
+```bash
+node inicio_imagenes.cjs /tmp/motorigen-inicio
+```
+
+```bash
+python3 inicio_imagenes.py /tmp/motorigen-inicio
 ```

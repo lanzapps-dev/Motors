@@ -6,7 +6,9 @@ el archivo se borra.
 
 - **El orden que pidió el dueño el 17 dic** (`docs/decisiones.md`, «Tres
   opciones del inicio, y las dudas antes del código»):
-  1. Tres opciones del inicio, con algo animado y poco: se están dibujando.
+  1. Tres opciones del inicio, con algo animado y poco: dibujadas el 17 dic en
+     `marca/propuesta/inicio/` —A, el tablero; B, el origen; C, la vitrina—;
+     falta que elija una.
   2. Las dudas del CRM: vendedores, aliados y ellos mismos, en el inventario y
      las ventas, una por una y para seleccionar.
   3. Las dudas de la cuenta del cliente: cómo se ve y qué ve.

@@ -95,7 +95,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    el seguimiento; las cuentas y el CRM. Contestadas todas sus preguntas —la
    41, el 17 dic—; con eso, se construye una vez. Y la consulta del serial, a
    cambio de un mensaje de WhatsApp que envía el cliente (17 dic,
-   `docs/buscador-de-seriales.md` §9).
+   `docs/buscador-de-seriales.md` §9). Y el 17 dic, antes del código, tres
+   opciones del inicio para elegir —A, el tablero; B, el origen; C, la
+   vitrina— en `marca/propuesta/inicio/`.
 6. El CRM.
 7. La app.
 8. Publicar todo.
@@ -219,7 +221,8 @@ etapa de la página web.
   del 7 al 10 las pantallas de la primera línea, del 11 al 16 las de la luz
   y, el 17 y el 18, el inicio de la página y del app con el radar y la
   consulta; y del 19 al 24, los tres conceptos de logo, con la A elegida,
-  hasta que estén los finales), `manual/` (el manual de marca: la página, el
+  hasta que estén los finales; e `inicio/`, las tres opciones del inicio, del
+  17 dic), `manual/` (el manual de marca: la página, el
   PDF, las plantillas en PNG y los textos de WhatsApp), `tokens/` (la fuente
   de la marca: los colores, la luz, las letras y las medidas, de la que leen
   la página, el CRM y la app), `herramientas/` (los programas que los

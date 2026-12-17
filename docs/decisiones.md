@@ -16,6 +16,11 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
+- **El inicio de la página: tres opciones, para elegir** (17 dic, abajo):
+  A, el tablero; B, el origen; C, la vitrina, en `marca/propuesta/inicio/`
+  —`index.html`, para verlas animadas y cambiar entre ellas, en el computador
+  y en el celular, y una imagen de cada una—. Se le pregunta cuál, con la A
+  recomendada.
 - **La consulta del serial: decidida el 17 dic** (abajo): lo primero, gratis en
   la página; el informe, por WhatsApp, con un mensaje que envía el cliente, y el
   aviso de llegada solo a quien dijo «Sí» (`docs/buscador-de-seriales.md` §9).
@@ -1678,3 +1683,29 @@ estrategia»), y escribió:
 4. **Construir todo** ya con todo claro, para que quede casi listo para el
    lanzamiento.
 5. **El contenido con el que se va a vender.**
+
+**Las tres opciones del inicio**, dibujadas el mismo día en
+`marca/propuesta/inicio/`: `index.html` es una sola página con las tres y su
+mando —cambiar de opción, verla en el computador o en el celular y repetir la
+animación—, y `opcion-a.png`, `opcion-b.png` y `opcion-c.png`, su primera
+pantalla. Las tres cuentan lo mismo, en el orden decidido
+(`docs/estrategia.md` §7) y con datos de muestra; cambia cómo se ve y qué se
+mueve. Todo se mueve poco y una sola vez, menos el radar de la A:
+
+- **A · El tablero.** De noche, como el tablero de un camión. El radar, al
+  lado del buscador, gira despacio, y cada punto se enciende cuando el haz pasa
+  por él; cada motor de la vitrina hace la prueba de luces al aparecer: se
+  encienden sus cuatro testigos y después su luz.
+- **B · El origen.** De día y con aire, con el título grande. Debajo del
+  buscador, el viaje de un motor —Comprado, Embarcado, En aduana, En bodega y
+  Entregado— se dibuja una vez, de Florida a Medellín, donde se prende su luz.
+  El radar pasa a la franja siguiente, «Lo nuestro, primero.».
+- **C · La vitrina.** Blanca y directa: debajo del buscador, los motores
+  —Disponibles, En camino y Encargar—, y cada uno prende su luz al aparecer;
+  el radar, en una tarjeta pequeña al lado del título; y en la consulta, el
+  serial se escribe solo.
+
+Con el movimiento reducido del teléfono o del computador, nada se mueve: todo
+aparece ya en su final. Si elige la A o la B, el título de la portada es más
+grande que el «título» del manual (40 px en pantalla), y esa medida se añade a
+`marca/tokens/motorigen.json`.
