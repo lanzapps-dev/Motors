@@ -210,7 +210,9 @@ etapa de la página web.
   que dice del origen; el registro, los tres precios y las cuentas; separar y
   pagar al recibir; el viaje de lo que viene; lo que dice la ley del consumidor;
   lo que le pide al CRM; y las preguntas y las dudas al dueño (§11 y §12),
-  todas contestadas (la 41, el 17 dic).
+  todas contestadas (la 41, el 17 dic). Y las quince dudas del CRM y de la
+  cuenta del cliente, del 17 dic (§13, preguntas 70 a 84), con lo que va sin
+  preguntar.
 - `docs/manual.md` — la etapa 4: la propuesta del manual de marca, aprobada y
   hecha el 16 dic, en dos partes —la marca y el día a día—, y lo que se le
   preguntó.

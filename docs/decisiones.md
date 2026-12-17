@@ -23,6 +23,10 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   recomendada, y pidió verlas primero («dejeme ver mas o menos como se
   veria»): están también en un enlace privado,
   https://claude.ai/artifact/FzcyDNRt7f7Q6CubzxAN55.
+- **Las quince dudas del CRM y de la cuenta del cliente** (17 dic): las
+  preguntas 70 a 84 de `docs/estrategia.md` §13 —el inventario, los
+  vendedores, los aliados y la cuenta—, una por una y para seleccionar, después
+  de que elija el inicio.
 - **La consulta del serial: decidida el 17 dic** (abajo): lo primero, gratis en
   la página; el informe, por WhatsApp, con un mensaje que envía el cliente, y el
   aviso de llegada solo a quien dijo «Sí» (`docs/buscador-de-seriales.md` §9).

@@ -44,6 +44,7 @@ el 17, y cada punto lleva el número de su pregunta; sus palabras, en
 | Que si tenemos el motor, se venda el nuestro con su transporte | §2 |
 | Los motores de generador, como el KTA38 | §2 |
 | Cómo funcionan la página, las cuentas y el CRM | §4, §5 y §10 |
+| Las dudas del CRM y de la cuenta del cliente, antes de construir (17 dic) | §13 |
 
 ---
 
@@ -1019,6 +1020,102 @@ las dudas son 33:
     modelo, y también por potencia, en kVA o kW, que es como lo pide quien tiene
     una planta. (b) Solo por marca y modelo.
     **Escogió la (a), el 16 dic.**
+
+## 13 · Las dudas del CRM y de la cuenta.
+
+El 17 dic pidió, antes de construir: «dime si tienes mas dudas en el crm como
+cosas que harian los vendedores o los aliados o nosotros mismos en temas de
+inventario en temas de ventas para que construyas todo ya teniendo todo claro y
+no perder tiempo, igual que las dudas que tengas del usuario de los clientes».
+Se revisaron las 69 que ya contestó, para no repetir ninguna, y quedan quince.
+Se le hacen una por una, con opciones para seleccionar; **la (a) es siempre la
+recomendada**, y cada respuesta se apunta aquí y en `docs/decisiones.md` el
+mismo día.
+
+### El inventario: lo que hacemos nosotros.
+
+70. **¿Quién crea cada motor en el CRM?** (a) Quien lo compra, el día que lo
+    compra —el dueño o Florida—, con su serial y su origen; la bodega lo
+    completa al llegar, con las fotos, la prueba y la luz. Así se vende desde
+    que viene en camino. (b) Solo el dueño. (c) La bodega, al llegar; lo que
+    viene en camino no se ve hasta entonces.
+71. **¿El CRM guarda lo que costó cada motor?** (a) Sí —la compra, el viaje y
+    la aduana—, y solo lo ve el dueño, con la ganancia de cada venta. (b) Sí, y
+    lo ven el dueño y Florida. (c) No: eso se lleva por fuera.
+72. **¿Quién marca cada estación del viaje?** (a) Cada quien la suya, con su
+    foto: Florida, «Comprado» y «Embarcado»; el dueño, «En aduana»; la bodega,
+    «En bodega»; y «Entregado», el cliente y el vendedor, como ya se decidió.
+    (b) Solo el dueño.
+
+### Las ventas: lo que hacen los vendedores.
+
+73. **¿Cómo se le vende a quien compra por teléfono o en la bodega?** (a) El
+    vendedor arma la separación en el CRM y le manda al cliente, por WhatsApp,
+    el enlace para pagarla, como en la página: quedan igual el recibo, el viaje
+    y su cuenta. (b) El vendedor separa el motor a mano y apunta el pago. (c)
+    Todo se separa en la página.
+74. **Cuando vuelve a escribir un cliente, ¿a quién le llega?** (a) Al vendedor
+    que lo atendió: cada cliente es de un vendedor, cada vendedor ve los suyos y
+    el dueño ve todos. (b) Al de turno, y todos ven todo.
+75. **Si el vendedor no le contesta a un cliente, ¿qué pasa?** (a) A los 30
+    minutos, en horario de atención, pasa al siguiente vendedor, y el dueño lo
+    ve. (b) Se queda con él, en rojo para el dueño.
+76. **¿Los vendedores ganan comisión por venta?** (a) Sí: un porcentaje que
+    fija el dueño, de cada venta entregada y pagada, y cada uno ve la suya en el
+    CRM. (b) No: el CRM cuenta las ventas de cada uno, y la paga va por fuera.
+77. **Si el cliente pide más rebaja de la que deja el tope, ¿qué hace el
+    vendedor?** (a) Se la pide al dueño desde el CRM, y el dueño dice sí o no
+    con un toque, también desde WhatsApp. (b) Nada: el tope es el tope.
+78. **¿Quién confirma que llegó un pago?** (a) Solo el dueño: lo que llega al
+    banco y lo que se recibe en efectivo en la bodega, que el vendedor apunta
+    con la foto del recibo. (b) El dueño y un encargado que él nombre. (c) El
+    vendedor de esa venta.
+79. **Cuando reclaman la garantía de un motor nuestro, ¿quién lo atiende?** (a)
+    El vendedor de esa venta lo recibe con las fotos y los videos, la bodega
+    hace el diagnóstico y el dueño decide. (b) Solo el dueño. (c) La bodega.
+80. **¿Qué le llega al dueño cada día?** (a) Un resumen por WhatsApp a las 8:
+    lo vendido y lo separado ayer, los pagos por revisar, lo que se libera hoy,
+    lo que llega y lo que está en rojo. (b) Nada: lo ve en el CRM cuando entra.
+    (c) Un resumen cada lunes.
+
+### Los aliados.
+
+81. **Cuando un aliado le debe a Motorigen —la comisión de una venta por fuera,
+    o un motor que llegó distinto—, ¿cómo se le cobra?** (a) El CRM le manda el
+    cobro con su enlace para pagar; si no paga en 5 días hábiles, sus motores se
+    ocultan hasta que pague. (b) Se le cobra a mano, y el CRM lo guarda como
+    pendiente.
+
+### La cuenta del cliente.
+
+82. **¿Lo que alguien consultó por el serial queda en su cuenta?** (a) Sí: lo
+    que consultó con su número sale en «Mis consultas», con su informe —también
+    lo de antes de tener cuenta—; al mecánico le sirve para sus clientes, y es
+    una razón más para inscribirse. (b) No: el informe queda en su WhatsApp.
+83. **Quien compra por el enlace de un mecánico, ¿ve que llegó por él?** (a) Sí:
+    su separación dice quién se lo recomendó, y puede pedirle que se lo instale;
+    el 5 % del mecánico no se nombra, porque el cliente paga lo mismo. (b) No:
+    solo lo sabe el mecánico.
+84. **¿El cliente puede guardar motores para verlos después?** (a) No hace
+    falta: lo que hay se separa, y lo que no hay tiene «Avísame cuando llegue»;
+    mirar sigue sin pedir cuenta. (b) Sí, con un toque y con su cuenta, y se le
+    avisa si se separa o cambia de precio.
+
+### Lo que va sin preguntar.
+
+Lo pide la ley o sale de lo ya decidido; si algo no le gusta, se cambia:
+
+- **Los datos de las personas** (la Ley 1581 de 2012, de protección de datos):
+  al crear la cuenta, la autorización con su texto y la política de datos a un
+  toque; y en «Mi cuenta», «Borrar mi cuenta», que borra todo menos lo que la
+  ley pida guardar de sus compras. Va al abogado, con lo demás de §9.
+- **Las partes, las cajas y los diferenciales** entran como los motores
+  (pregunta 35), uno por uno o por juego: un juego de inyectores es una sola
+  pieza en el inventario, con su luz.
+- **La luz de cada motor** la pone la bodega con su prueba, y el motor sale en
+  la página cuando el dueño le pone los precios (pregunta 64).
+- **El equipo entra al CRM** con su correo y su contraseña; el cliente, con su
+  número y el código por WhatsApp (pregunta 49).
 
 ---
 

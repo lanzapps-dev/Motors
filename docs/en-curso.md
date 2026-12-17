@@ -10,7 +10,9 @@ el archivo se borra.
      `marca/propuesta/inicio/` —A, el tablero; B, el origen; C, la vitrina—;
      falta que elija una.
   2. Las dudas del CRM: vendedores, aliados y ellos mismos, en el inventario y
-     las ventas, una por una y para seleccionar.
-  3. Las dudas de la cuenta del cliente: cómo se ve y qué ve.
+     las ventas, una por una y para seleccionar: escritas el 17 dic, las
+     preguntas 70 a 81 de `docs/estrategia.md` §13; falta hacérselas.
+  3. Las dudas de la cuenta del cliente: cómo se ve y qué ve: las preguntas 82
+     a 84 del mismo §13; falta hacérselas.
   4. Construir todo, casi listo para el lanzamiento.
   5. El contenido con el que se va a vender.
