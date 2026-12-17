@@ -16,9 +16,12 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 
 ## Por decidir
 
+- **La consulta del serial: decidida el 17 dic** (abajo): lo primero, gratis en
+  la página; el informe, por WhatsApp, con un mensaje que envía el cliente, y el
+  aviso de llegada solo a quien dijo «Sí» (`docs/buscador-de-seriales.md` §9).
 - **El manual de marca: aprobado el 16 dic** (abajo), en dos partes —la marca y
   el día a día— y de usted (`docs/manual.md`). Hecho ese día en
-  `marca/manual/`.
+  `marca/manual/`, y el 17 dic: «me gusta el manual».
 - **La estrategia de la página: decidida el 16 dic** (abajo) —la pregunta 41,
   el 17— y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
   pidió definirla entera antes de construir —lo que dice la página del
@@ -1636,3 +1639,12 @@ seguimientos que decidió el 16 dic (pregunta 62) y el aviso de que llegó un
 motor como el suyo, solo a quien tocó «Sí»: por el WhatsApp oficial (la API de
 Meta, `docs/plan.md`), con plantillas, los mensajes que WhatsApp revisa antes.
 Un número se bloquea cuando escribe a quien no lo pidió y lo reportan.
+
+**Lo que decidió**, en la ventana de preguntas: el aviso de que llegó un motor
+como el consultado, **solo a quien dijo «Sí»**, la recomendada; la otra era
+dejarlo solo en el canal de «Llegadas de la semana». Con su pregunta contestada,
+la consulta queda como se le propuso (`docs/buscador-de-seriales.md` §9).
+
+Afecta a: la página (`docs/estrategia.md` §2 y §4), el CRM, que guarda cada
+consulta (§10), y `CLAUDE.md` §4, con la regla de que nos escriben ellos
+primero.

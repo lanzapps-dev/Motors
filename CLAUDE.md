@@ -93,7 +93,9 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
    lo nuestro primero y, si no lo tenemos, los aliados certificados y el
    encargo; hasta tres precios por motor; separar, pagar el resto al recibirlo y
    el seguimiento; las cuentas y el CRM. Contestadas todas sus preguntas —la
-   41, el 17 dic—; con eso, se construye una vez.
+   41, el 17 dic—; con eso, se construye una vez. Y la consulta del serial, a
+   cambio de un mensaje de WhatsApp que envía el cliente (17 dic,
+   `docs/buscador-de-seriales.md` §9).
 6. El CRM.
 7. La app.
 8. Publicar todo.
@@ -154,6 +156,10 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
   letras y las medidas, de `marca/tokens/motorigen.json`, y cada pantalla,
   plantilla o papel los lee de ahí. El verde, el amarillo y el rojo son solo de
   la luz de cada motor.
+- **Nos escriben ellos primero** (17 dic: «no es mejor que nos escriban primero
+  para evitar bloqueos de whatsapp?»). Motorigen contesta en el chat que abrió
+  el cliente; escribe primero solo en los dos seguimientos (pregunta 62) y en el
+  aviso de llegada a quien dijo «Sí», por el WhatsApp oficial y con plantillas.
 - **Lo nuestro primero** (16 dic: «primero vendemos lo de nosotros, aunque no
   este alla»). Si Motorigen tiene el motor —en la bodega, en otra ciudad o en
   camino—, se vende el nuestro con su transporte; los aliados y el encargo salen
@@ -223,5 +229,5 @@ etapa de la página web.
   serial de cada marca, de dónde sale cada dato y qué se puede montar; y, del
   15 dic, el historial y la referencia por el serial, en diésel y en
   gasolina (§7), y Caterpillar y Volvo (§8); cómo se consulta, decidido el
-  16 dic.
+  16 dic; y la consulta a cambio de un mensaje de WhatsApp (§9, 17 dic).
 - `README.md` — la portada del repositorio en GitHub.

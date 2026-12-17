@@ -291,7 +291,7 @@ más adelante («estas no las publiquemos, quizas volvo pero no es mucho»;
 
 ## 9 · La consulta, a cambio de un mensaje de WhatsApp.
 
-**Propuesta del 17 dic 2026, que espera el sí del dueño.** Él pidió que la
+**Propuesta y decidida el 17 dic 2026.** Él pidió que la
 consulta traiga base de datos: antes del resultado, un dato o que sigan a
 Motorigen, rápido y útil también para el camionero que no tiene Instagram
 (`docs/decisiones.md`, 17 dic).
@@ -312,10 +312,18 @@ es por donde se le vende después.
    informe: una tarjeta, como las del manual, para guardarla o mandársela a su
    cliente. Con el código, la página se lo enseña también.
 
+**Nos escriben ellos primero** (17 dic: «no es mejor que nos escriban primero
+para evitar bloqueos de whatsapp?»). El botón no manda nada desde Motorigen:
+abre el WhatsApp de la persona con el mensaje ya escrito, y lo envía ella.
+Motorigen le contesta en ese chat, en las 24 horas que WhatsApp deja contestar
+libremente.
+
 **Después, en el mismo chat y con botones, sin escribir:**
 
 - «¿Usted es…?» Mecánico · Taller · Camionero · Planta eléctrica.
-- «¿Le avisamos cuando llegue un motor como este?» Sí · No.
+- «¿Le avisamos cuando llegue un motor como este?» Sí · No. El aviso le llega
+  solo a quien tocó «Sí», por el WhatsApp oficial y con plantilla, un mensaje
+  que WhatsApp revisa antes (17 dic).
 - La invitación al canal de WhatsApp de «Llegadas de la semana»
   (`docs/plan.md` §3), sin obligación.
 

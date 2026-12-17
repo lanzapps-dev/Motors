@@ -56,6 +56,11 @@ una sola casilla que entiende también el VIN y la foto de la placa (pregunta
 30), o cerca de una ciudad. Los de generador se buscan también por su potencia,
 en kVA o kW, que es como los pide quien tiene una planta (pregunta 69).
 
+**La consulta del serial** dice gratis la marca, el modelo y si tenemos uno así;
+el informe —el año, la potencia y de dónde viene— llega por WhatsApp, con un
+mensaje ya escrito que envía el cliente: nos escribe él primero, y queda su
+número (17 dic; `docs/buscador-de-seriales.md` §9).
+
 **Qué se vende.** Motores diésel de camión y de generador, como el KTA38, y nada
 más (preguntas 28 y 68); del de generador, solo el motor (pregunta 67). Usados y
 remanufacturados (pregunta 31), con sus cajas, diferenciales y partes por el
@@ -158,8 +163,9 @@ una semana (pregunta 51).
 ## 4 · El registro, los precios y las cuentas.
 
 **Mirar no pide cuenta.** Todo se ve sin registrarse: el motor, su luz, su hoja
-de vida y sus precios (pregunta 8). La cuenta del cliente nace al separar o
-encargar, con su número y un código por WhatsApp, sin contraseña (pregunta 49).
+de vida y sus precios (pregunta 8). El informe de la consulta del serial llega
+por WhatsApp, sin cuenta (§2). La cuenta del cliente nace al separar o encargar,
+con su número y un código por WhatsApp, sin contraseña (pregunta 49).
 
 **Mecánicos y talleres se inscriben si quieren** (pregunta 49), y es lo que les
 da sus beneficios (5b). El formulario es corto y sin documentos (pregunta 7: «no
@@ -483,6 +489,10 @@ allá.
   62).
 - Hoy los clientes llegan por el voz a voz del gremio y por Facebook y
   Marketplace (pregunta 47): el CRM apunta por dónde llegó cada uno.
+- **Las consultas del serial** (17 dic): cada una con su número y su nombre de
+  WhatsApp, el motor consultado, qué es —mecánico, taller, camionero o planta
+  eléctrica— y si quiere el aviso de llegada; y lo que más se consulta, que es
+  lo que conviene traer (`docs/buscador-de-seriales.md` §9).
 
 **Cada venta**, una por motor, con sus pasos: consulta, separado, lo ve
 encender, despachado, entregado y pagado —con las dos confirmaciones— y la
