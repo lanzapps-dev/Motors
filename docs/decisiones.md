@@ -1597,3 +1597,32 @@ apunta lo que se le cobra a cada uno (§10).
 
 Después pidió ver el manual («ahora dejame ver el manual»), y se le envió el
 PDF.
+
+---
+
+## 17 dic 2026 · «Me gusta el manual», y la consulta a cambio de un dato
+
+Se le preguntó cómo seguir cuando mirara el manual, en la ventana de preguntas
+(«Sigo con la página web», la recomendada, o «Cambiar algo del manual»), y
+escribió:
+
+> «me gusta el manual, pero hay algo que es importante y es que ofrecemos a los
+> talleres que la mayoria no sabe de donde vienen los repuestos de que año son
+> ni la potencia, y eso nos trae es base de datos, alq uerer consultar lo del
+> motor que tienen o que les estan vendiendo, debemos hacer que antes de eso
+> llenen un formulario o que nos sigan algo para hacer comunidad sea en
+> whatsapp, facebook o instagram o que nos escriba datos y hay si les de el
+> resultado de las consultas o por whatsapp. que se te ocurre que no se demore
+> mucho y que sea en realidad de valor ya que muchos no tienen instagram,
+> pueden ser camioneros»
+
+**Lo que decidió:** **el manual, aprobado como está** («me gusta el manual»).
+
+**Lo que pidió:** que la consulta del serial —de dónde viene el motor, de qué
+año es y su potencia, lo que la mayoría de los talleres no sabe— traiga base de
+datos: antes del resultado, un dato o que sigan a Motorigen, sin que se demore
+y que sirva también al camionero que no tiene Instagram. Preguntó qué se nos
+ocurre.
+
+**Lo que se le propone, y espera su sí:** la consulta, a cambio de un mensaje
+de WhatsApp (`docs/buscador-de-seriales.md` §9).

@@ -289,6 +289,52 @@ más adelante («estas no las publiquemos, quizas volvo pero no es mucho»;
 
 ---
 
+## 9 · La consulta, a cambio de un mensaje de WhatsApp.
+
+**Propuesta del 17 dic 2026, que espera el sí del dueño.** Él pidió que la
+consulta traiga base de datos: antes del resultado, un dato o que sigan a
+Motorigen, rápido y útil también para el camionero que no tiene Instagram
+(`docs/decisiones.md`, 17 dic).
+
+**Por qué WhatsApp, y no un formulario ni un «síganos».** Lo tiene todo el
+gremio, también el camionero. Seguir una página no se puede comprobar y no deja
+el número; un mensaje de WhatsApp sí: es el número de verdad, sin escribirlo, y
+es por donde se le vende después.
+
+**Cómo va, en tres toques:**
+
+1. Escribe el serial o el VIN, o sube la foto de la placa.
+2. La página le dice lo primero, gratis, para que vea que funciona: la marca y
+   el modelo, y si tenemos uno así. Lo que vale —el año, la potencia y de dónde
+   viene— va en el informe, por WhatsApp.
+3. «Recibir el informe» abre su WhatsApp con el mensaje ya escrito y un código
+   («Quiero el informe del serial 00000000 · K7P2»). Lo envía, y le llega el
+   informe: una tarjeta, como las del manual, para guardarla o mandársela a su
+   cliente. Con el código, la página se lo enseña también.
+
+**Después, en el mismo chat y con botones, sin escribir:**
+
+- «¿Usted es…?» Mecánico · Taller · Camionero · Planta eléctrica.
+- «¿Le avisamos cuando llegue un motor como este?» Sí · No.
+- La invitación al canal de WhatsApp de «Llegadas de la semana»
+  (`docs/plan.md` §3), sin obligación.
+
+**Lo que queda en el CRM:** su número y su nombre de WhatsApp, el motor que
+consultó, qué es y si quiere avisos. Cada consulta dice además qué motores
+busca el gremio: lo que conviene traer (§3).
+
+**El informe dice lo que se sabe y de dónde sale** (§1): lo que no se sabe con
+el serial, lo dice y da el camino. Nunca un año adivinado.
+
+**Lo que cuida:** un tope de consultas por número al día, para que nadie se
+lleve la base; y junto al botón, el aviso de datos personales (Ley 1581 de
+2012), que revisa el abogado.
+
+**Lo que no cambia:** mirar los motores sigue sin pedir nada (pregunta 8 de
+`docs/estrategia.md`).
+
+---
+
 ## Fuentes.
 
 Consultadas el 11 dic 2026:
