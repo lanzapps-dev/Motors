@@ -19,8 +19,10 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 - **El inicio de la página: tres opciones, para elegir** (17 dic, abajo):
   A, el tablero; B, el origen; C, la vitrina, en `marca/propuesta/inicio/`
   —`index.html`, para verlas animadas y cambiar entre ellas, en el computador
-  y en el celular, y una imagen de cada una—. Se le pregunta cuál, con la A
-  recomendada.
+  y en el celular, y una imagen de cada una—. Se le preguntó cuál, con la A
+  recomendada, y pidió verlas primero («dejeme ver mas o menos como se
+  veria»): están también en un enlace privado,
+  https://claude.ai/artifact/FzcyDNRt7f7Q6CubzxAN55.
 - **La consulta del serial: decidida el 17 dic** (abajo): lo primero, gratis en
   la página; el informe, por WhatsApp, con un mensaje que envía el cliente, y el
   aviso de llegada solo a quien dijo «Sí» (`docs/buscador-de-seriales.md` §9).
@@ -1709,3 +1711,13 @@ Con el movimiento reducido del teléfono o del computador, nada se mueve: todo
 aparece ya en su final. Si elige la A o la B, el título de la portada es más
 grande que el «título» del manual (40 px en pantalla), y esa medida se añade a
 `marca/tokens/motorigen.json`.
+
+Se le preguntó cuál, en la ventana de preguntas —la A, la recomendada; la A con
+el radar dando una sola vuelta; la B o la C—, y contestó:
+
+> «dejeme ver mas o menos como se veria»
+
+Las tres quedaron, además, en un enlace privado, para verlas como una página de
+verdad en el celular o en el computador:
+https://claude.ai/artifact/FzcyDNRt7f7Q6CubzxAN55. Se le vuelve a preguntar
+cuando las haya visto.

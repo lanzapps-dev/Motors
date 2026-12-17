@@ -1405,6 +1405,11 @@ def armar():
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="robots" content="noindex">'
             f'<title>Motorigen · el inicio, en tres opciones</title>'
+            # Lo que leen la búsqueda de claude.ai y quien abra el enlace sin verlo
+            f'<meta name="claude:search" content="Tres propuestas para la página de inicio de Motorigen, una tienda '
+            f'de motores diésel importados, en una sola página. Se cambia entre la A, un tablero de noche con un '
+            f'radar que gira; la B, de día, con el viaje de un motor dibujado; y la C, una vitrina blanca con los '
+            f'motores primero, en el computador o en el celular. Es una maqueta de sitio web con datos de muestra.">'
             f'<style>{letras()}{RAIZ}{CSS_LUZ}{CSS}</style></head><body>{mando}'
             f'<main class="escenario" data-equipo="computador"><div class="marco"></div></main>'
             f'{plantillas}{explicas}<script>{JS}</script></body></html>')
