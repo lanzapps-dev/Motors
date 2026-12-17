@@ -21,9 +21,9 @@ Al aprobar la luz de cada motor (`docs/estado.md`), dijo:
 
 Es texto, como él pidió: primero la estrategia, y después la página, de una vez
 (`docs/plan.md` §6). Lo que se lee abajo es lo que decidió al contestar las
-preguntas de §11 y las dudas de §12, todas el 16 dic, y cada punto lleva el
-número de su pregunta; sus palabras, en `docs/decisiones.md`. Queda sin
-contestar la 41, y lo que va al abogado (§9).
+preguntas de §11 y las dudas de §12, todas el 16 dic menos la 41, que contestó
+el 17, y cada punto lleva el número de su pregunta; sus palabras, en
+`docs/decisiones.md`. Queda lo que va al abogado (§9).
 
 ---
 
@@ -389,8 +389,9 @@ y pregunta por el WhatsApp de Motorigen; el teléfono y la dirección del aliado
 los ve al separar (pregunta 39).
 
 **Si su motor llega distinto de lo dicho** y el cliente pide que le devuelvan
-todo, envío incluido, quién lo paga —el aliado o Motorigen— quedó sin contestar
-el 16 dic (pregunta 41).
+todo, envío incluido, lo paga el aliado: Motorigen le devuelve al cliente de una
+vez, para que no espere, y se lo cobra al aliado, con el viaje de vuelta del
+motor, porque el error es de quien lo describió (pregunta 41, 17 dic).
 
 **Cómo se certifica**, como se propuso para los repuestos (`docs/repuestos.md`
 §1): su NIT, su registro en la Cámara de Comercio (el RUES), una visita a su
@@ -503,8 +504,9 @@ garantía activa, si la tiene.
 - **Mecánicos y talleres**: su inscripción y su revisión, sus enlaces con lo que
   trae cada uno, y los pagos de cada viernes.
 - **Los aliados**: su certificación, su inventario con la confirmación de cada
-  semana, las separaciones por confirmar en 24 horas, sus pruebas por revisar y
-  sus faltas.
+  semana, las separaciones por confirmar en 24 horas, sus pruebas por revisar,
+  sus faltas y lo que se le cobra cuando un motor suyo llega distinto de lo
+  dicho (pregunta 41).
 - **Las facturas**: las hace la importadora con su programa, y el CRM guarda la
   de cada venta (pregunta 65).
 - **Las quejas**, con su número de radicado (§9).
@@ -855,7 +857,8 @@ que no sea así se cambia.
     le devuelvan todo, envío incluido, ¿quién lo paga?** (a) El aliado:
     Motorigen le devuelve al cliente de una vez y se lo cobra al aliado. (b)
     Motorigen, como costo de la confianza.
-    **Quedó sin contestar el 16 dic: la cerraron dos mensajes suyos.**
+    ~~Quedó sin contestar el 16 dic: la cerraron dos mensajes suyos.~~
+    **Contestó el 17 dic: (a), el aliado.**
 42. **Un motor de un aliado va a otra ciudad: ¿quién lo despacha y cobra el
     envío?** (a) La transportadora de Motorigen, con la misma tabla, el mismo
     seguro y el viaje a la vista; vale el 20 % de mecánicos y talleres. (b) El

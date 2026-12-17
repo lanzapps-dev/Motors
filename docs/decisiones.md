@@ -19,8 +19,8 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
 - **El manual de marca: aprobado el 16 dic** (abajo), en dos partes —la marca y
   el día a día— y de usted (`docs/manual.md`). Hecho ese día en
   `marca/manual/`.
-- **La estrategia de la página: decidida el 16 dic** (abajo), menos la
-  pregunta 41, y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
+- **La estrategia de la página: decidida el 16 dic** (abajo) —la pregunta 41,
+  el 17— y escrita en limpio en `docs/estrategia.md`. Cómo se llegó:
   pidió definirla entera antes de construir —lo que dice la página del
   origen, los motores propios y los aliados certificados, el registro con su
   tipo de usuario, los descuentos de los talleres, separar y pagar al
@@ -33,7 +33,7 @@ pregúntame con las opciones y siempre guárdalo en tu memoria»):
   construye una vez. El 16 dic contestó las 36 y pidió que se analizara
   todo y se le hicieran las dudas que quedan —del negocio, la página, las
   cuentas y el CRM—: están en `docs/estrategia.md` §12, contestadas el mismo
-  día, menos la 41.
+  día, menos la 41, que contestó el 17 dic.
 - **El radar de motores y la consulta, solo en imagen** (15 dic, abajo).
   Pidió ver cómo se vería el inicio de la página y del app, sin construirlo
   todavía: está en las imágenes 17 y 18 de `marca/propuesta/usos/`. Para
@@ -1540,7 +1540,8 @@ Las 29 dudas:
   genera si un recibo del apartado». La importadora factura con su programa;
   el CRM guarda la factura de cada venta y hace el recibo de la separación.
 
-Las 33, contestadas el 16 dic, menos la 41, que se cerró sin respuesta.
+Las 33, contestadas el 16 dic, menos la 41, que se cerró sin respuesta (**la
+contestó el 17 dic**: «El aliado»; abajo).
 
 **Qué sigue:** preguntó «tu que opinas?» entre la estrategia en limpio, la
 recomendada, y el manual de marca. Se le recomendó la estrategia primero —el
@@ -1572,3 +1573,27 @@ ventana de preguntas:
 Afecta a: el manual, que se hace ahora, una vez, en `marca/manual/` (**hecho el
 mismo 16 dic**); y a todos los textos para el cliente, de usted (`CLAUDE.md`
 §4).
+
+---
+
+## 17 dic 2026 · La pregunta 41: lo paga el aliado
+
+Con el manual hecho, se le preguntó cómo seguir, en la ventana de preguntas.
+Escogió «Antes cerramos la pregunta 41», y no «Sigo con la página web», la
+recomendada, ni «Antes reviso el manual».
+
+**La pregunta 41.** Si el motor de un aliado certificado llega distinto de lo
+dicho —por ejemplo, sin turbo cuando decía completo— y el cliente pide que le
+devuelvan todo, envío incluido, ¿quién lo paga? Escogió **«El aliado»**, la
+recomendada: Motorigen le devuelve al cliente de una vez, para que no espere, y
+se lo cobra al aliado, con el viaje de vuelta del motor, porque el error es de
+quien lo describió. La otra era que lo pagara Motorigen, como costo de la
+confianza.
+
+Con ella, las preguntas de la estrategia de la página quedan todas contestadas.
+
+Afecta a: las reglas de los aliados (`docs/estrategia.md` §8) y el CRM, que
+apunta lo que se le cobra a cada uno (§10).
+
+Después pidió ver el manual («ahora dejame ver el manual»), y se le envió el
+PDF.

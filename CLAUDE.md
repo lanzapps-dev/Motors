@@ -92,8 +92,8 @@ muy dinamica y moderna, el crm, luego la app y publicar todo»:
 5. La página web — **su estrategia, decidida el 16 dic** (`docs/estrategia.md`):
    lo nuestro primero y, si no lo tenemos, los aliados certificados y el
    encargo; hasta tres precios por motor; separar, pagar el resto al recibirlo y
-   el seguimiento; las cuentas y el CRM. Contestadas todas sus preguntas menos
-   la 41; con eso, se construye una vez.
+   el seguimiento; las cuentas y el CRM. Contestadas todas sus preguntas —la
+   41, el 17 dic—; con eso, se construye una vez.
 6. El CRM.
 7. La app.
 8. Publicar todo.
@@ -202,7 +202,7 @@ etapa de la página web.
   que dice del origen; el registro, los tres precios y las cuentas; separar y
   pagar al recibir; el viaje de lo que viene; lo que dice la ley del consumidor;
   lo que le pide al CRM; y las preguntas y las dudas al dueño (§11 y §12),
-  contestadas menos la 41.
+  todas contestadas (la 41, el 17 dic).
 - `docs/manual.md` — la etapa 4: la propuesta del manual de marca, aprobada y
   hecha el 16 dic, en dos partes —la marca y el día a día—, y lo que se le
   preguntó.

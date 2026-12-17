@@ -476,7 +476,7 @@ El sistema con que trabaja el equipo, donde nace todo lo que se ve afuera:
 | 2 | El nombre | Hecho el 11 dic: **Motorigen**. Falta el abogado de marcas (§11) y registrar los dominios y las redes (`docs/nombre.md`, «El elegido»). |
 | 3 | El logo | Elegido el 16 dic, entre tres conceptos: la placa de origen; ese día aprobó también la luz de cada motor y el color (`docs/estado.md`). Faltan el abogado de marcas y los archivos finales. |
 | 4 | El manual de marca | Hecho el 16 dic (`marca/manual/`). Faltan las fotos reales —de los motores, el equipo y la bodega— y, al imprimir, el Pantone con su muestra. |
-| 5 | La página web | La estrategia, decidida el 16 dic menos la pregunta 41 (`docs/estrategia.md`), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y sus precios, hasta tres por motor. |
+| 5 | La página web | La estrategia, decidida el 16 dic y la pregunta 41 el 17 (`docs/estrategia.md`), y los motores de verdad (fotos, videos, seriales, marquitas), la garantía y sus precios, hasta tres por motor. |
 | 6 | El CRM | Decidido el 16 dic quién lo usa y cómo (`docs/estrategia.md` §10). |
 | 7 | La app | Las cuentas de Apple y Google de la empresa. |
 | 8 | Publicar todo | Las cuentas de los servicios a nombre de la empresa. |
